@@ -36,7 +36,7 @@ Two limits are written into the form:
 - It applies only to the extent the insured performs work under a written contract that requires the waiver.
 - It doesn't benefit anyone not named in the schedule.
 
-Some state rating bureaus publish their own versions. Monopolistic state funds have their own rules.
+Some state rating bureaus publish their own versions. [Monopolistic state funds](https://coijournal.com/reports/monopolistic-workers-comp-states/) have their own rules.
 
 ## What doesn't a waiver of subrogation do?
 

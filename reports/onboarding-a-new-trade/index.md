@@ -27,7 +27,7 @@ Once a trade is mobilized, holding it off site costs schedule. That pressure is 
 
 **3. The endorsements.** Additional insured (ongoing and completed operations), primary and noncontributory, waivers, per project aggregate and notice, each matched to the policy number on the certificate. EPIC's phrase for why: a COI is not enough.
 
-**4. Workers comp proof.** A policy on the certificate, a state fund certificate in monopolistic states, or a documented exemption. Verify in a public lookup where one exists. See our brief on [workers comp lookups](https://coijournal.com/reports/workers-comp-coverage-lookups/).
+**4. Workers comp proof.** A policy on the certificate, a state fund certificate in [monopolistic states](https://coijournal.com/reports/monopolistic-workers-comp-states/), or a documented exemption. Verify in a public lookup where one exists. See our brief on [workers comp lookups](https://coijournal.com/reports/workers-comp-coverage-lookups/).
 
 **5. License and registration.** Sentry includes proof of licensing in its pre-signing checks.
 

@@ -27,7 +27,7 @@ FAR 28.307-2 sets the floor. The contract schedule can raise it, and agency supp
 | Coverage | FAR 28.307-2 minimum |
 |---|---|
 | Workers comp | As required by applicable federal and state statutes |
-| Employer's liability | $100,000, except in states with exclusive or monopolistic funds |
+| Employer's liability | $100,000, except in states with exclusive or [monopolistic funds](https://coijournal.com/reports/monopolistic-workers-comp-states/) |
 | General liability | Bodily injury of at least $500,000 per occurrence; property damage only in special circumstances set by the agency |
 | Auto liability | $200,000 per person and $500,000 per occurrence bodily injury; $20,000 per occurrence property damage |
 
