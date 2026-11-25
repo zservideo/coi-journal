@@ -6,7 +6,15 @@
   <atom:link href="https://coijournal.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Construction insurance compliance, reported. Published by Forsured.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 24 Nov 2026 11:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 25 Nov 2026 11:30:00 GMT</lastBuildDate>
+  <item>
+    <title>Tying pay applications to insurance compliance</title>
+    <link>https://coijournal.com/reports/pay-applications-and-insurance-compliance/</link>
+    <guid isPermaLink="true">https://coijournal.com/reports/pay-applications-and-insurance-compliance/</guid>
+    <pubDate>Wed, 25 Nov 2026 11:30:00 GMT</pubDate>
+    <category>White paper</category>
+    <description>A COI Journal white paper on linking trade pay applications to insurance compliance: contract terms, the review step before payment, and keeping it fair.</description>
+  </item>
   <item>
     <title>Monopolistic workers comp states: why the certificate looks different and what to ask for</title>
     <link>https://coijournal.com/reports/monopolistic-workers-comp-states/</link>
