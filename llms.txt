@@ -8,6 +8,7 @@
 
 ## Reports and white papers (Resource Center, https://coijournal.com/resources/)
 
+- [R-39: A data model for project requirements](https://coijournal.com/reports/project-requirements-data-model/index.md): A COI Journal white paper proposing a simple data model for project insurance requirements: projects, tiers, lines, endorsements, parties and the source clause.
 - [R-38: Tying pay applications to insurance compliance](https://coijournal.com/reports/pay-applications-and-insurance-compliance/index.md): A COI Journal white paper on linking trade pay applications to insurance compliance: contract terms, the review step before payment, and keeping it fair.
 - [R-37: What a defensible COI file looks like](https://coijournal.com/reports/defensible-coi-file/index.md): A COI Journal white paper on what a defensible contractor COI file contains: requirements, certificates, endorsements, review notes, follow-ups and retention.
 - [R-36: Onboarding a new trade: the day-one compliance file](https://coijournal.com/reports/onboarding-a-new-trade/index.md): A COI Journal white paper on the compliance file a GC should have before a new trade starts work: signed subcontract, certificate, endorsements, licenses and a diary.

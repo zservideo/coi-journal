@@ -6,7 +6,15 @@
   <atom:link href="https://coijournal.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Construction insurance compliance, reported. Published by Forsured.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 30 Nov 2026 11:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:30:00 GMT</lastBuildDate>
+  <item>
+    <title>A data model for project requirements</title>
+    <link>https://coijournal.com/reports/project-requirements-data-model/</link>
+    <guid isPermaLink="true">https://coijournal.com/reports/project-requirements-data-model/</guid>
+    <pubDate>Tue, 01 Dec 2026 11:30:00 GMT</pubDate>
+    <category>White paper</category>
+    <description>A COI Journal white paper proposing a simple data model for project insurance requirements: projects, tiers, lines, endorsements, parties and the source clause.</description>
+  </item>
   <item>
     <title>California's anti-indemnity rules and what they do to additional insured coverage</title>
     <link>https://coijournal.com/reports/california-anti-indemnity-additional-insured/</link>
