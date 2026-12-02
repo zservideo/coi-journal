@@ -48,7 +48,7 @@ Insurance Code 11580.04 addresses additional insured endorsements directly. [Its
 - **Don't expect AI coverage to fill the gap the statute creates.** Where the law limits indemnity, the matching insurance is limited too.
 - **Keep California requirements current.** Requirements written before 2013 may ask for indemnity and insurance the statute now voids.
 - **Still collect the endorsements.** Additional insured coverage for the trade's own negligence, [completed operations](https://coijournal.com/dictionary/completed-operations/), primary and noncontributory wording and waivers all still matter. See our white paper on [additional insured endorsements](https://coijournal.com/reports/additional-insured-endorsements/).
-- **Get counsel to write the clause.** The exclusions and case law are where the answers live. Texas limits the same requirements through its own statute; see our brief on the Texas anti-indemnity act.
+- **Get counsel to write the clause.** The exclusions and case law are where the answers live. Texas limits the same requirements through its own statute; see our brief on [the Texas anti-indemnity act](https://coijournal.com/reports/texas-anti-indemnity-additional-insured/).
 
 ## Common questions
 

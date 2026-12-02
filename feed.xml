@@ -6,7 +6,15 @@
   <atom:link href="https://coijournal.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Construction insurance compliance, reported. Published by Forsured.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 01 Dec 2026 11:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 11:30:00 GMT</lastBuildDate>
+  <item>
+    <title>Texas's anti-indemnity act and additional insured coverage on construction contracts</title>
+    <link>https://coijournal.com/reports/texas-anti-indemnity-additional-insured/</link>
+    <guid isPermaLink="true">https://coijournal.com/reports/texas-anti-indemnity-additional-insured/</guid>
+    <pubDate>Wed, 02 Dec 2026 11:30:00 GMT</pubDate>
+    <category>Analyst brief</category>
+    <description>A COI Journal analyst brief on Texas Insurance Code Chapter 151: how it limits indemnity and additional insured coverage, and its employee and wrap-up exceptions.</description>
+  </item>
   <item>
     <title>A data model for project requirements</title>
     <link>https://coijournal.com/reports/project-requirements-data-model/</link>

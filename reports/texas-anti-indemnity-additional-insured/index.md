@@ -1,0 +1,82 @@
+# Texas's anti-indemnity act and additional insured coverage on construction contracts
+
+Analyst brief R-30, COI Journal Resource Center. Texas voids construction contract terms that make one party pay for another's fault. Section 151.104 extends that rule to additional insured requirements, with two exceptions every GC should know.
+
+Texas Insurance Code Chapter 151 voids construction contract clauses that require indemnity for claims where the indemnitee is at fault, and section 151.104 voids additional insured requirements to the extent they provide the same prohibited coverage. Employee injury claims and wrap-up programs are excepted, and residential work like single family houses falls outside the act.
+
+Question: How does Texas Insurance Code Chapter 151 limit indemnity and additional insured requirements in construction contracts?
+
+By COI Journal News Staff. December 2, 2026. Docket COIJ-26-0031. Published by Forsured.
+
+## Key findings
+
+- Chapter 151 voids construction contract provisions to the extent they require indemnity for claims caused by the indemnitee's own fault, with exceptions.
+- Section 151.104 makes an additional insurance provision void to the extent it requires coverage the subchapter prohibits for an indemnity agreement.
+- The employee claim exception in 151.103 preserves indemnity for bodily injury or death of the indemnitor's own employees, or those of its agents or subcontractors of any tier.
+- Consolidated insurance programs, or wrap-ups, are carved out of 151.104 to the extent a policy lists, adds or deletes named insureds.
+
+## What does the Texas anti-indemnity act prohibit?
+
+Texas's construction anti-indemnity act, in [Chapter 151 of the Insurance Code](https://statutes.capitol.texas.gov/Docs/IN/htm/IN.151.htm), voids as against public policy any construction contract provision to the extent it requires indemnity for claims where the indemnitee is at fault, with certain exceptions. [Porter Hedges](https://www.porterhedges.com/texas-construction-law/the-sweeping-application-of-the-texas-construction-anti-indemnity-act) calls the prohibition absolute, compared with the older fair notice doctrine that let carefully drafted clauses survive.
+
+The definition of construction contract is broad. Per Porter Hedges, it includes remodeling, maintenance or repair of improvements to real property, other than a single family house, townhouse, duplex or land development directly related to them.
+
+## How does section 151.104 limit additional insured requirements?
+
+[Section 151.104](https://codes.findlaw.com/tx/insurance-code/ins-sect-151-104/) is the part that touches certificates. It makes a provision in a construction contract that requires additional insured coverage void and unenforceable to the extent it requires or provides coverage the subchapter prohibits for an agreement to indemnify, hold harmless or defend.
+
+In practice: a Texas subcontract can't use an [additional insured](https://coijournal.com/dictionary/additional-insured/) requirement to get coverage for the GC's own fault that the indemnity clause couldn't get directly.
+
+## What are the exceptions to Texas Chapter 151?
+
+- **Employee claims ([151.103](https://codes.findlaw.com/tx/insurance-code/ins-sect-151-103/)).** The prohibition doesn't apply to a provision requiring indemnity for bodily injury or death of an employee of the indemnitor, its agent, or its subcontractor of any tier. Jobsite injuries to the trade's own people are the most common claim against GCs, so this exception carries a lot of weight.
+- **Wrap-ups (151.104(b)).** The section doesn't apply to a policy or endorsement issued under a consolidated insurance program to the extent it lists, adds or deletes named insureds. See our brief on [wrap-ups and COIs](https://coijournal.com/reports/wrap-ups-and-cois/).
+
+*Texas Chapter 151 at a glance*
+| Provision | What it does |
+|---|---|
+| Chapter 151 generally | Voids indemnity provisions to the extent they cover claims where the indemnitee is at fault, with exceptions |
+| Section 151.104 | Voids additional insured requirements to the extent they provide coverage the indemnity rules prohibit |
+| Section 151.103 | Exception for bodily injury or death of an employee of the indemnitor, its agent or its subcontractor of any tier |
+| Section 151.104(b) | Exception for consolidated insurance programs that list, add or delete named insureds |
+| Residential carve-out | Single family houses, townhouses, duplexes and related land development fall outside the construction contract definition |
+
+## What should a GC do on Texas projects?
+
+1. **Have counsel review Texas subcontract insurance clauses** against Chapter 151, especially older templates.
+2. **Keep collecting additional insured endorsements.** Coverage for the trade's share of fault, completed operations and employee injury claims all still matter. See [additional insured endorsements](https://coijournal.com/reports/additional-insured-endorsements/).
+3. **Know which projects are residential.** The single family, townhouse and duplex carve-out changes the analysis.
+4. **Read the endorsement, not the certificate.** Carriers write Texas-specific wordings, and the ACORD 25 won't show them.
+5. **Don't assume other states match.** California limits the same requirements differently; see our brief on [California's anti-indemnity rules](https://coijournal.com/reports/california-anti-indemnity-additional-insured/).
+
+## Common questions
+
+### What is the Texas anti-indemnity act?
+
+The Texas construction anti-indemnity act, in Chapter 151 of the Insurance Code, voids as against public policy any construction contract provision to the extent it requires indemnity for claims where the indemnitee is at fault, with certain exceptions. Porter Hedges calls the prohibition absolute, compared with the older fair notice doctrine that let carefully drafted clauses survive.
+
+### Does Chapter 151 limit additional insured requirements?
+
+Yes. Section 151.104 makes a construction contract provision requiring additional insured coverage void and unenforceable to the extent it requires or provides coverage that the subchapter prohibits for an indemnity agreement. A Texas subcontract can't use an additional insured requirement to get coverage for the GC's own fault that the indemnity clause couldn't get directly.
+
+### What are the exceptions to the Texas anti-indemnity act?
+
+Two matter most for certificates. Section 151.103 excepts indemnity for bodily injury or death of an employee of the indemnitor, its agent or its subcontractor of any tier. Section 151.104(b) excepts policies or endorsements issued under a consolidated insurance program, a wrap-up, to the extent they list, add or delete named insureds.
+
+### Does the Texas anti-indemnity act apply to residential construction?
+
+Largely not. Per Porter Hedges, the act's broad definition of construction contract excludes a single family house, townhouse, duplex or land development directly related to them. Know which of your Texas projects are residential, because the carve-out changes the analysis of both indemnity and additional insured clauses.
+
+### Should a Texas GC still require additional insured endorsements?
+
+Yes. Additional insured coverage for the trade's share of fault, completed operations and employee injury claims all still matter in Texas. Have counsel review Texas subcontract insurance clauses against Chapter 151, especially older templates, and read each trade's endorsement, because carriers write Texas-specific wordings the ACORD 25 won't show.
+
+## How we wrote this
+
+Based on Texas Insurance Code sections 151.103 and 151.104 as published by FindLaw (current as of January 1, 2026) and a 2023 Porter Hedges analysis by Amy K. Wolfshohl. Ask counsel about specific contracts. General information, not legal advice.
+
+## Sources
+
+- [Texas Insurance Code section 151.104: Unenforceable Additional Insurance Provision](https://codes.findlaw.com/tx/insurance-code/ins-sect-151-104/), FindLaw
+- [Texas Insurance Code section 151.103: Exception for Employee Claim](https://codes.findlaw.com/tx/insurance-code/ins-sect-151-103/), FindLaw
+- [The Sweeping Application of the Texas Construction Anti-Indemnity Act](https://www.porterhedges.com/texas-construction-law/the-sweeping-application-of-the-texas-construction-anti-indemnity-act), Porter Hedges LLP
