@@ -1,0 +1,48 @@
+{
+  "slug": "blanket-vs-scheduled-additional-insured",
+  "type": "evergreen",
+  "reader": "GC compliance lead or project manager",
+  "questions": [
+    "What is the difference between a blanket and a scheduled additional insured endorsement, and which one should a GC accept from a trade?"
+  ],
+  "target_keywords": [
+    "blanket additional insured endorsement",
+    "scheduled additional insured endorsement",
+    "CG 20 33 vs CG 20 10",
+    "CG 20 38",
+    "automatic additional insured status",
+    "blanket additional insured certificate"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://www.propertycasualty360.com/fcs/2013/04/13/the-plight-of-blanket-additional-insureds/",
+      "title": "The plight of blanket additional insureds (PropertyCasualty360)",
+      "notes": "Collected from search results Dec 3, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.irmi.com/articles/expert-commentary/how-well-does-that-blanket-cover-you",
+      "title": "How well does that blanket cover you (IRMI)",
+      "notes": "Collected from search results Dec 3, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.iamagazine.com/?p=3909",
+      "title": "COI requests: is there a blanket additional insured endorsement? (IA Magazine)",
+      "notes": "Collected from search results Dec 3, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Turns the blanket versus scheduled choice into what a GC should collect, including the owner privity gap.",
+  "plan": {
+    "table": "Scheduled versus blanket",
+    "internal_links": [
+      "/reports/additional-insured-endorsements/",
+      "/reports/certificate-is-not-coverage/",
+      "/reports/subcontract-insurance-requirements/",
+      "/reports/iso-additional-insured-editions/"
+    ],
+    "external_links": [
+      "https://www.insurancejournal.com/magazines/mag-features/2015/06/15/371046.htm",
+      "https://www.irmi.com/articles/expert-commentary/additional-insured-status-automatic-or-wet-blanket",
+      "https://www.irmi.com/articles/expert-commentary/making-your-bed-blanket-additional-insured-endorsements-and-the-underlying-agreement"
+    ]
+  }
+}

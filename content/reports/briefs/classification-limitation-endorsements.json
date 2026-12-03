@@ -1,0 +1,47 @@
+{
+  "slug": "classification-limitation-endorsements",
+  "type": "evergreen",
+  "reader": "GC compliance lead or risk manager",
+  "questions": [
+    "What is a classification limitation endorsement on a contractor's general liability policy, and how can it leave a trade, and the GC, uncovered?"
+  ],
+  "target_keywords": [
+    "classification limitation endorsement",
+    "limitation of coverage to designated operations",
+    "CG 21 44 designated operations",
+    "contractor class code coverage",
+    "classification limitation general liability"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://www.floridaconstructionlegalupdates.com/tag/insurance-application/",
+      "title": "Specified or designated operations endorsement (Florida Construction Legal Updates)",
+      "notes": "Collected from search results Dec 3, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.propertycasualty360.com/fcs/2008/07/24/general-liability-coverage-at-designated-premises-422-16057/",
+      "title": "General liability coverage at designated premises (PropertyCasualty360)",
+      "notes": "Collected from search results Dec 3, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.irmi.com/term/insurance-definitions/contractors-limitation-endorsement",
+      "title": "Contractors limitation endorsement (IRMI glossary)",
+      "notes": "Collected from search results Dec 3, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Explains the classification limitation against ISO's designated forms, with cases and a scope check for GCs.",
+  "plan": {
+    "table": "Two ways a policy limits coverage to listed work",
+    "internal_links": [
+      "/reports/exclusions-that-gut-trade-coverage/",
+      "/reports/prequalification-and-insurance/",
+      "/reports/certificate-is-not-coverage/",
+      "/reports/reading-a-coi-against-requirements/"
+    ],
+    "external_links": [
+      "https://www.amwins.com/resources-and-insights/market-insights/article/contractor-s-general-liability-11-common-coverage-limitation-endorsements",
+      "https://roughnotes.com/rnmagazine/2010/march2010/2010_03p064.htm",
+      "https://www.insurancejournal.com/magazines/mag-features/2024/04/15/769320.htm"
+    ]
+  }
+}

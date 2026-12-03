@@ -1,0 +1,49 @@
+{
+  "slug": "umbrella-excess-additional-insured",
+  "type": "evergreen",
+  "reader": "GC risk manager or compliance lead",
+  "questions": [
+    "When a GC is an additional insured on a trade's general liability policy, is it also covered by the trade's umbrella or excess policy?"
+  ],
+  "target_keywords": [
+    "additional insured umbrella policy",
+    "does additional insured apply to umbrella",
+    "follow form excess additional insured",
+    "primary and noncontributory umbrella",
+    "excess policy additional insured coverage",
+    "umbrella waiver of subrogation"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://www.constructiondive.com/spons/when-follow-form-doesnt-follow-form-how-contractors-can-avoid-hidden-ex/825230/",
+      "title": "When follow form doesn't follow form (Construction Dive, sponsored)",
+      "notes": "Collected from search results Dec 3, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://natlawreview.com/article/primary-and-non-contributory-coverage-additional-insured-check-excess-and-umbrella",
+      "title": "Primary and non-contributory coverage for additional insured (National Law Review)",
+      "notes": "Collected from search results Dec 3, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.irmi.com/articles/expert-commentary/additional-insured-endorsements-a-potential-minefield-%28part-3%29",
+      "title": "Additional insured endorsements: a potential minefield, part 3 (IRMI)",
+      "notes": "Collected from search results Dec 3, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Shows the three questions that decide whether a GC reaches a trade's umbrella, with two court outcomes and contract changes.",
+  "plan": {
+    "table": "What decides whether a GC gets the trade's umbrella",
+    "internal_links": [
+      "/reports/primary-and-noncontributory-proof/",
+      "/reports/waiver-of-subrogation-endorsements/",
+      "/reports/subcontract-insurance-requirements/",
+      "/reports/reading-a-coi-against-requirements/"
+    ],
+    "external_links": [
+      "https://www.irmi.com/articles/expert-commentary/additional-insured-coverage-under-excess-policies",
+      "https://btlaw.com/en/insights/blogs/primary-and-non-contributory-coverage-for-additional-insured-check-excess-and-umbrella-policies",
+      "https://www.carltonfields.com/insights/blogs/propertycasualtyfocus/migrated/second-circuit-gives-lesson-in-interplay-between-construction-contracts-and-cglumbrella-policies",
+      "https://www.irmi.com/articles/expert-commentary/additional-insured-issues-2016-part-two"
+    ]
+  }
+}
