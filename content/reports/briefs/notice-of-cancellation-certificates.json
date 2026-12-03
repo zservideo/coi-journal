@@ -1,0 +1,50 @@
+{
+  "slug": "notice-of-cancellation-certificates",
+  "type": "evergreen",
+  "reader": "GC compliance lead or project manager",
+  "questions": [
+    "Does a certificate of insurance guarantee that a GC will be notified if a trade's policy is canceled, and if not, how can a GC get notice?"
+  ],
+  "target_keywords": [
+    "notice of cancellation certificate of insurance",
+    "ACORD 25 cancellation wording",
+    "30 day notice of cancellation",
+    "notice of cancellation endorsement",
+    "certificate holder notice of cancellation",
+    "in accordance with the policy provisions"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://getjones.com/guide/notice-of-cancellation",
+      "title": "Notice of cancellation (Jones)",
+      "notes": "Collected from search results Dec 3, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.getbcs.com/blog/2011/08/02/how-to-obtain-a-30-day-notice-of-cancellation-despite-the-new-acord-form",
+      "title": "How to obtain a 30 day notice of cancellation despite the new ACORD form (BCS)",
+      "notes": "Collected from search results Dec 3, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.independentagent.com/vu_resource/acord-and-notice-of-cancellation-members-subscribers-only/",
+      "title": "ACORD and notice of cancellation (IIABA, members only)",
+      "notes": "Collected from search results Dec 3, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Separates what the certificate says from where a notice right actually lives, with regulator positions.",
+  "plan": {
+    "table": "Notice of cancellation, then and now",
+    "internal_links": [
+      "/reports/coverage-lapse-mid-project/",
+      "/reports/certificate-holder-box/",
+      "/reports/subcontract-insurance-requirements/",
+      "/reports/per-project-requirements-and-renewals/"
+    ],
+    "external_links": [
+      "https://www.dfs.ny.gov/system/files/documents/2025/12/acord-25-2025-12-liability.pdf",
+      "https://na.iiaba.net/vu/Pages/featured-resources/certificates-public/certificates-cancellation.aspx",
+      "https://www.dfs.ny.gov/insurance/ogco2006/rg060211.htm",
+      "https://dlr.sd.gov/insurance/producers/certificates_of_insurance.aspx",
+      "https://enr.com/articles/print/21662-commentary-beware-of-recent-changes-in-certificates-of-insurance"
+    ]
+  }
+}

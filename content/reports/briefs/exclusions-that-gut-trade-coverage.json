@@ -1,0 +1,52 @@
+{
+  "slug": "exclusions-that-gut-trade-coverage",
+  "type": "evergreen",
+  "reader": "GC risk manager or compliance lead",
+  "questions": [
+    "Which general liability exclusions and limitation endorsements can leave a trade contractor, and the GC relying on it, without coverage even when the certificate looks fine?"
+  ],
+  "target_keywords": [
+    "contractor general liability exclusions",
+    "residential exclusion contractor",
+    "EIFS exclusion CG 21 86",
+    "action over exclusion",
+    "CG 22 94 exclusion",
+    "height exclusion contractor",
+    "subsidence exclusion"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://www.enr.com/articles/6129-some-insurance-exclusions-may-surprise-contractors?page=2",
+      "title": "Some insurance exclusions may surprise contractors (ENR)",
+      "notes": "Collected from search results Dec 3, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.constructionbusinessowner.com/insurance/risk-management/3-key-exclusions-hidden-many-standard-construction-insurance-policies",
+      "title": "3 key exclusions hidden in many standard construction insurance policies (Construction Business Owner)",
+      "notes": "Collected from search results Dec 3, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://upcounsel.com/construction-contract-exclusions",
+      "title": "Contractor insurance: key exclusions and protections (UpCounsel)",
+      "notes": "Collected from search results Dec 3, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Maps each exclusion to the trades and building types it hits, and to what a GC should collect.",
+  "plan": {
+    "table": "Exclusions that can remove a trade's coverage",
+    "internal_links": [
+      "/reports/certificate-is-not-coverage/",
+      "/reports/new-york-labor-law-240-insurance/",
+      "/reports/prequalification-and-insurance/",
+      "/reports/subcontract-insurance-requirements/",
+      "/reports/defensible-coi-file/"
+    ],
+    "external_links": [
+      "https://www.cfma.org/articles/signing-off-on-a-general-liability-policyquestion-beware-of-exclusions",
+      "https://www.amwins.com/resources-and-insights/market-insights/article/contractor-s-general-liability-11-common-coverage-limitation-endorsements",
+      "https://www.irmi.com/articles/expert-commentary/construction-defect-trend-produces-coverage-restricting-endorsements",
+      "https://jencapgroup.com/insights/construction/understanding-eifs-contractors-insurance/",
+      "https://www.insurancejournal.com/magazines/mag-features/2009/06/15/158395.htm"
+    ]
+  }
+}
