@@ -40,7 +40,7 @@ The debate hasn't gone away. In a March 2026 [Commercial Observer opinion piece]
 
 A small, expensive market changes what trades buy and how it's written:
 
-- **More surplus lines carriers.** No guaranty fund behind them. See surplus lines carriers on certificates.
+- **More surplus lines carriers.** No guaranty fund behind them. See [surplus lines carriers on certificates](https://coijournal.com/reports/surplus-lines-carriers-on-certificates/).
 - **High deductibles and self-insured retentions.** A $2 million retention on a trade's policy means the first $2 million of a claim depends on the trade's balance sheet.
 - **Narrower forms.** Labor law exclusions, action over exclusions, height limits and classification limits appear more often. A certificate never shows them. See [rented, falsified, excluded](https://coijournal.com/reports/rented-falsified-excluded/).
 - **Additional insured wording that matters more.** If the GC's protection for a worker injury depends on the trade's policy, the AI endorsement, its primary and noncontributory wording and any contractual liability coverage carry the weight. See our briefs on [primary and noncontributory](https://coijournal.com/reports/primary-and-noncontributory-proof/) and [additional insured endorsements](https://coijournal.com/reports/additional-insured-endorsements/).
