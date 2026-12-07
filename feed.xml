@@ -6,7 +6,15 @@
   <atom:link href="https://coijournal.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Construction insurance compliance, reported. Published by Forsured.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 04 Dec 2026 11:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 11:30:00 GMT</lastBuildDate>
+  <item>
+    <title>Building a COI program from scratch in 90 days</title>
+    <link>https://coijournal.com/reports/coi-program-in-90-days/</link>
+    <guid isPermaLink="true">https://coijournal.com/reports/coi-program-in-90-days/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:30:00 GMT</pubDate>
+    <category>White paper</category>
+    <description>A COI Journal white paper laying out a 90-day plan for a GC to build a contractor COI program: requirements, intake, review, follow-up, renewals and reporting.</description>
+  </item>
   <item>
     <title>Surplus lines carriers on certificates: what non-admitted means for a GC</title>
     <link>https://coijournal.com/reports/surplus-lines-carriers-on-certificates/</link>
