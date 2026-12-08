@@ -56,7 +56,7 @@ Some proof can't exist until there's a contract. Additional insured endorsements
 - Certificates from the same trade that don't agree with each other.
 - A broker who won't send endorsements.
 - Height, residential or classification exclusions on a trade whose scope runs into them.
-- A carrier below your rating floor. See carrier ratings.
+- A carrier below your rating floor. See [carrier ratings](https://coijournal.com/reports/carrier-ratings-in-requirements/).
 
 ## Common questions
 

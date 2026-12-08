@@ -42,7 +42,7 @@ If an admitted insurer becomes insolvent, state guaranty funds pay covered claim
 ## What should a GC check on a surplus lines carrier?
 
 1. **Read your requirements.** Do they accept non-admitted carriers? Many do, with a rating floor. If yours are silent, decide.
-2. **Check the carrier's financial strength rating** against your floor. [AM Best](https://www.bankrate.com/insurance/am-best/) is the rating most requirements name. See our brief on carrier ratings.
+2. **Check the carrier's financial strength rating** against your floor. [AM Best](https://www.bankrate.com/insurance/am-best/) is the rating most requirements name. See our brief on [carrier ratings](https://coijournal.com/reports/carrier-ratings-in-requirements/).
 3. **Check eligibility.** For a non-U.S. insurer, look for it on the NAIC Quarterly Listing. For a U.S. surplus lines insurer, the state where the trade is based lists eligible carriers. The NAIC number on the [certificate](https://coijournal.com/dictionary/certificate-of-insurance/) lets you find the exact company in [NAIC's company search](https://content.naic.org/index.php/cis_consumer_information.htm).
 4. **Watch the forms.** Surplus lines policies aren't bound to ISO forms. Exclusions and [additional insured](https://coijournal.com/dictionary/additional-insured/) wording vary more, so the endorsement review matters more. See our white paper on [exclusions behind the certificate](https://coijournal.com/reports/rented-falsified-excluded/).
 5. **Diary renewals.** Surplus lines placements can move between carriers year to year.

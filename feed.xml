@@ -6,7 +6,15 @@
   <atom:link href="https://coijournal.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Construction insurance compliance, reported. Published by Forsured.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 07 Dec 2026 11:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 11:30:00 GMT</lastBuildDate>
+  <item>
+    <title>Carrier financial ratings in project requirements: what A- VII means and how to check it</title>
+    <link>https://coijournal.com/reports/carrier-ratings-in-requirements/</link>
+    <guid isPermaLink="true">https://coijournal.com/reports/carrier-ratings-in-requirements/</guid>
+    <pubDate>Tue, 08 Dec 2026 11:30:00 GMT</pubDate>
+    <category>Analyst brief</category>
+    <description>A COI Journal analyst brief on carrier rating requirements in subcontracts: AM Best strength ratings, size classes like A- VII, and how GCs confirm them.</description>
+  </item>
   <item>
     <title>Building a COI program from scratch in 90 days</title>
     <link>https://coijournal.com/reports/coi-program-in-90-days/</link>
