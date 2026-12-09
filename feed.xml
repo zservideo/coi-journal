@@ -6,7 +6,15 @@
   <atom:link href="https://coijournal.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Construction insurance compliance, reported. Published by Forsured.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 08 Dec 2026 11:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 11:30:00 GMT</lastBuildDate>
+  <item>
+    <title>Closeout: proving completed operations coverage before final payment</title>
+    <link>https://coijournal.com/reports/closeout-completed-operations/</link>
+    <guid isPermaLink="true">https://coijournal.com/reports/closeout-completed-operations/</guid>
+    <pubDate>Wed, 09 Dec 2026 11:30:00 GMT</pubDate>
+    <category>White paper</category>
+    <description>A COI Journal white paper on insurance at closeout: completed operations additional insured coverage, how long it runs, and what to collect before final payment.</description>
+  </item>
   <item>
     <title>Carrier financial ratings in project requirements: what A- VII means and how to check it</title>
     <link>https://coijournal.com/reports/carrier-ratings-in-requirements/</link>
