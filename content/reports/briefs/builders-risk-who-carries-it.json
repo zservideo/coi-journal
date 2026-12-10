@@ -1,0 +1,51 @@
+{
+  "slug": "builders-risk-who-carries-it",
+  "type": "evergreen",
+  "reader": "GC compliance lead or risk manager",
+  "questions": [
+    "Who should carry builders risk insurance on a construction project, which parties should it insure, and what evidence should a GC collect to prove it?"
+  ],
+  "target_keywords": [
+    "builders risk insurance",
+    "who pays builders risk",
+    "AIA A201-2017 property insurance",
+    "builders risk subcontractors named insured",
+    "builders risk deductible",
+    "builders risk waiver of subrogation"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://www.irmi.com/articles/expert-commentary/builders-risk-needed-changes-to-aia-general-conditions",
+      "title": "Builders risk: needed changes to AIA general conditions (IRMI)",
+      "notes": "Collected from search results Dec 10, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.bradley.com/-/media/files/insights/publications/2016/10/it-pays-to-be-covered--constructing-the-best-insurance-for-owners.pdf",
+      "title": "It pays to be covered (Bradley)",
+      "notes": "Collected from search results Dec 10, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.lorman.com/resources/insurance-provisions-of-the-current-aia-documents-17222",
+      "title": "Insurance provisions of the current AIA documents (Lorman)",
+      "notes": "Collected from search results Dec 10, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Turns AIA A201-2017 builders risk terms into a GC evidence and gap checklist.",
+  "plan": {
+    "table": "Builders risk duties under AIA A201-2017, per published commentary",
+    "internal_links": [
+      "/reports/waiver-of-subrogation-endorsements/",
+      "/reports/certificate-is-not-coverage/",
+      "/reports/wrap-ups-and-cois/",
+      "/reports/onboarding-a-new-trade/"
+    ],
+    "external_links": [
+      "https://www.irmi.com/articles/expert-commentary/builders-risk-dont-overlook-contractors-policies",
+      "https://www.irmi.com/articles/expert-commentary/builders-risk-new-aia-requirements",
+      "https://www.faegredrinker.com/en/insights/publications/2017/4/in-new-contract-documents-aia-bolsters-insurance-requirements-an-indepth-look",
+      "https://www.agc.org/sites/default/files/Files/RiskManagement/Owner%20Placed%20Builder's%20Risk%20Insurance_3.16.2025_Final.pdf",
+      "https://www.irmi.com/articles/expert-commentary/builders-risk-naming-of-insureds-reloaded",
+      "https://www.natlawreview.com/article/hot-topic-new-aia-terms-insurance-construction-contracts"
+    ]
+  }
+}

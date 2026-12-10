@@ -1,0 +1,49 @@
+{
+  "slug": "action-over-exclusions",
+  "type": "evergreen",
+  "reader": "GC compliance lead or risk manager",
+  "questions": [
+    "What is an action over exclusion on a trade contractor's general liability policy, and why does it matter to the GC that relies on the trade's indemnity?"
+  ],
+  "target_keywords": [
+    "action over exclusion",
+    "action over endorsement general liability",
+    "injury to employee exclusion contractor",
+    "labor law exclusion New York",
+    "employers liability exclusion CGL",
+    "third party over action"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://law.justia.com/cases/federal/district-courts/new-york/nyedce/1:2012cv03062/331671/29/",
+      "title": "U.S. Underwriters Insurance Co. v. 101-19 37th Avenue LLC (Justia)",
+      "notes": "Collected from search results Dec 10, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://caselaw.findlaw.com/court/ny-supreme-court/1502430.html",
+      "title": "New York Supreme Court decision (FindLaw)",
+      "notes": "Collected from search results Dec 10, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.nycourts.gov/reporter/3dseries/2013/2013_51054.htm",
+      "title": "2013 NY Slip Op 51054 (NY Courts)",
+      "notes": "Collected from search results Dec 10, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Explains action over exclusions from a GC's side, with the New York regulatory opinion, a case and a checklist.",
+  "plan": {
+    "table": "Employee injury under a trade's general liability policy",
+    "internal_links": [
+      "/reports/new-york-labor-law-240-insurance/",
+      "/reports/exclusions-that-gut-trade-coverage/",
+      "/reports/certificate-is-not-coverage/",
+      "/reports/surplus-lines-carriers-on-certificates/",
+      "/reports/subcontract-insurance-requirements/"
+    ],
+    "external_links": [
+      "https://www.amwins.com/resources-and-insights/market-insights/article/contractor-s-general-liability-11-common-coverage-limitation-endorsements",
+      "https://www.dfs.ny.gov/insurance/ogco2003/rg031105.htm",
+      "https://www.nycourts.gov/reporter/3dseries/2016/2016_07084.htm"
+    ]
+  }
+}
