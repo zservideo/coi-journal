@@ -1,0 +1,48 @@
+{
+  "slug": "designated-ongoing-operations-exclusions",
+  "type": "evergreen",
+  "reader": "GC compliance lead or risk manager",
+  "questions": [
+    "What do designated ongoing operations and designated work exclusions (CG 21 53 and CG 21 34) remove from a trade's general liability policy, and how does a GC spot them?"
+  ],
+  "target_keywords": [
+    "CG 21 53",
+    "designated ongoing operations exclusion",
+    "CG 21 34 designated work exclusion",
+    "designated operations exclusion endorsement",
+    "wrap-up exclusion contractor"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://independentagent.com/vu/Insurance/Commercial-Lines/CGL/Endorsements/default.aspx",
+      "title": "CGL endorsements (Independent Agent VU)",
+      "notes": "Collected from search results Dec 10, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.propertycasualty360.com/fcs/2016/06/20/cgl-endorsements-listing-and-brief-description/",
+      "title": "CGL endorsements listing (FC&S)",
+      "notes": "Collected from search results Dec 10, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://open-exam-prep.com/study-guides/cisr-commercial-casualty-1/endorsements-producer-conduct-eo/restrictive-endorsements-exclusions",
+      "title": "Restrictive endorsements and exclusions (OpenExamPrep)",
+      "notes": "Collected from search results Dec 10, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Compares CG 21 53 and CG 21 34 for GCs and shows how to read the schedule against scope.",
+  "plan": {
+    "table": "Designated operations exclusions compared",
+    "internal_links": [
+      "/reports/exclusions-that-gut-trade-coverage/",
+      "/reports/wrap-ups-and-cois/",
+      "/reports/classification-limitation-endorsements/",
+      "/reports/closeout-completed-operations/"
+    ],
+    "external_links": [
+      "https://www.irmi.com/term/insurance-definitions/designated-operations-exclusion-endorsement",
+      "https://insurancexdate.com/insurance-forms/CG/CG-21-53/",
+      "https://www.propertycasualty360.com/fcs/2008/11/24/productscompleted-operations-excluded-by-endorsement/",
+      "https://www.insurancejournal.com/magazines/mag-features/2026/08/17/881416.htm"
+    ]
+  }
+}

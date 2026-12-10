@@ -1,0 +1,51 @@
+{
+  "slug": "contractors-pollution-liability",
+  "type": "evergreen",
+  "reader": "GC compliance lead or risk manager",
+  "questions": [
+    "Why doesn't a trade contractor's general liability policy cover most pollution claims, and when should a GC require contractors pollution liability insurance?"
+  ],
+  "target_keywords": [
+    "contractors pollution liability",
+    "CPL insurance subcontractors",
+    "total pollution exclusion construction",
+    "absolute pollution exclusion contractor",
+    "pollution liability requirement subcontract",
+    "CG 21 49 total pollution exclusion"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://www.independentagent.com/?p=8959",
+      "title": "Contractors pollution liability (Independent Agent)",
+      "notes": "Collected from search results Dec 10, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://axaxl.com/fast-fast-forward/articles/you-say-pollution_i-say-exclusion",
+      "title": "You say pollution, I say exclusion (AXA XL)",
+      "notes": "Collected from search results Dec 10, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.hubinternational.com/blog/2020/01/pollution-insurance-coverage/",
+      "title": "Pollution insurance coverage (HUB International)",
+      "notes": "Collected from search results Dec 10, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Connects the CGL pollution exclusion case law to what a GC should require of trades.",
+  "plan": {
+    "table": "Construction exposures courts treated as pollutants, per Holland's roundup",
+    "internal_links": [
+      "/reports/exclusions-that-gut-trade-coverage/",
+      "/reports/additional-insured-endorsements/",
+      "/reports/closeout-completed-operations/",
+      "/reports/per-project-requirements-and-renewals/",
+      "/reports/certificate-is-not-coverage/"
+    ],
+    "external_links": [
+      "https://www.insurancejournal.com/magazines/mag-features/2016/09/06/424907.htm",
+      "https://www.insurancejournal.com/perspectives/academy-journal/understanding-the-absolute-pollution-exclusion.htm",
+      "https://www.irmi.com/articles/expert-commentary/pollution-definition-in-the-cgl-policy",
+      "https://rtspecialty.com/ecp/pollution-exclusion-applied-by-courts-to-deny-coverage-for-damages-from-construction-activities/",
+      "https://www.enr.com/articles/53856-viewpoint-contractors-should-update-their-pollution-insurance-coverage"
+    ]
+  }
+}

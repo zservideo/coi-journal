@@ -1,0 +1,51 @@
+{
+  "slug": "contractual-liability-limitation-cg-21-39",
+  "type": "evergreen",
+  "reader": "GC compliance lead or risk manager",
+  "questions": [
+    "What does the CG 21 39 contractual liability limitation endorsement do to a trade contractor's general liability policy, and why should a GC refuse it?"
+  ],
+  "target_keywords": [
+    "CG 21 39",
+    "contractual liability limitation endorsement",
+    "insured contract definition",
+    "CG 24 26 amendment of insured contract",
+    "indemnity insurance subcontract"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://insurancexdate.com/insurance-forms/CG/CG-21-39/",
+      "title": "CG 21 39 form summary (Insurance Xdate)",
+      "notes": "Collected from search results Dec 10, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://app.achievable.me/study/insurance-casualty/learn/contractual-liability-insured-contracts-and-additional-insureds",
+      "title": "Contractual liability, insured contracts and additional insureds (Achievable)",
+      "notes": "Collected from search results Dec 10, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.propertycasualty360.com/fcs/2014/04/21/contractual-liability-exposure/",
+      "title": "Contractual liability exposure (FC&S)",
+      "notes": "Collected from search results Dec 10, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Shows a GC how CG 21 39 strips the insurance behind a trade's indemnity, with the CG 24 26 alternative.",
+  "plan": {
+    "table": "Insured contract coverage under three versions of the definition",
+    "internal_links": [
+      "/reports/subcontract-insurance-requirements/",
+      "/reports/additional-insured-endorsements/",
+      "/reports/certificate-is-not-coverage/",
+      "/reports/california-anti-indemnity-additional-insured/",
+      "/reports/texas-anti-indemnity-additional-insured/"
+    ],
+    "external_links": [
+      "https://www.insurancejournal.com/news/national/2009/08/20/102973.htm",
+      "https://www.insurancejournal.com/magazines/mag-features/2026/08/17/881416.htm",
+      "https://roughnotes.com/rnmagazine/search/general_articles/98_09p46.HTM",
+      "https://www.propertycasualty360.com/fcs/2014/08/18/additional-insured-coverage-and-contractual-assumption-of-liability",
+      "https://www.irmi.com/term/insurance-definitions/amendment-of-insured-contract-definition-endorsement",
+      "https://natlawreview.com/article/deconstructing-confusion-contractual-liability-insurance-requirement-construction"
+    ]
+  }
+}
