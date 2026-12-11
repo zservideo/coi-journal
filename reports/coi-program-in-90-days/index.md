@@ -33,7 +33,7 @@ By COI Journal News Staff. December 7, 2026. Docket COIJ-26-0042. Published by F
 
 **Log.** Every gap, by trade and project, with the date found. This becomes your baseline.
 
-**Lower tiers.** [ABC Carolinas' 2026 guidance](https://abccarolinas.org/subcontractor-management-strategic-risk-and-competitive-advantage-for-carolinas-commercial-contractors-in-2026/) calls for flowing compliance obligations down to lower-tier trades. Ask each trade for its list. See lower-tier trades.
+**Lower tiers.** [ABC Carolinas' 2026 guidance](https://abccarolinas.org/subcontractor-management-strategic-risk-and-competitive-advantage-for-carolinas-commercial-contractors-in-2026/) calls for flowing compliance obligations down to lower-tier trades. Ask each trade for its list. See [lower-tier trades](https://coijournal.com/reports/lower-tier-trades-compliance/).
 
 ## How does a GC close the gaps in days 61 to 90?
 
