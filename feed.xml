@@ -6,7 +6,15 @@
   <atom:link href="https://coijournal.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Construction insurance compliance, reported. Published by Forsured.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 11 Dec 2026 11:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 11:30:00 GMT</lastBuildDate>
+  <item>
+    <title>Blanket versus scheduled additional insured endorsements: what each one proves</title>
+    <link>https://coijournal.com/reports/blanket-vs-scheduled-additional-insured/</link>
+    <guid isPermaLink="true">https://coijournal.com/reports/blanket-vs-scheduled-additional-insured/</guid>
+    <pubDate>Mon, 14 Dec 2026 11:30:00 GMT</pubDate>
+    <category>Analyst brief</category>
+    <description>A COI Journal analyst brief on blanket (automatic) versus scheduled additional insured endorsements: the ISO forms, the written contract trigger and the privity problem.</description>
+  </item>
   <item>
     <title>Lower-tier trades: insurance compliance below the first tier</title>
     <link>https://coijournal.com/reports/lower-tier-trades-compliance/</link>
