@@ -8,6 +8,7 @@
 
 ## Reports and white papers (Resource Center, https://coijournal.com/resources/)
 
+- [R-45: Umbrella and excess policies: does additional insured status flow up?](https://coijournal.com/reports/umbrella-excess-additional-insured/index.md): A COI Journal white paper on whether additional insured status carries up to a trade's umbrella or excess policy, and primary and noncontributory at the excess layer.
 - [R-44: Blanket versus scheduled additional insured endorsements: what each one proves](https://coijournal.com/reports/blanket-vs-scheduled-additional-insured/index.md): A COI Journal analyst brief on blanket (automatic) versus scheduled additional insured endorsements: the ISO forms, the written contract trigger and the privity problem.
 - [R-43: Lower-tier trades: insurance compliance below the first tier](https://coijournal.com/reports/lower-tier-trades-compliance/index.md): A COI Journal white paper on insurance compliance for lower-tier trades: flowing requirements down, what to collect, and where the gaps open below the first tier.
 - [R-42: Closeout: proving completed operations coverage before final payment](https://coijournal.com/reports/closeout-completed-operations/index.md): A COI Journal white paper on insurance at closeout: completed operations additional insured coverage, how long it runs, and what to collect before final payment.
