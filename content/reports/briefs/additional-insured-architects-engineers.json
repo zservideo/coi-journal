@@ -1,0 +1,49 @@
+{
+  "slug": "additional-insured-architects-engineers",
+  "type": "evergreen",
+  "reader": "GC compliance lead or risk manager",
+  "questions": [
+    "How do architects and engineers become additional insureds on a trade contractor's general liability policy, and what does that status cover?"
+  ],
+  "target_keywords": [
+    "CG 20 32 additional insured",
+    "architect additional insured contractor",
+    "CG 20 07 engineers architects",
+    "design professional additional insured",
+    "blanket additional insured architect"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://www.constructionrisk.com/?p=6197",
+      "title": "Additional insured article (ConstructionRisk)",
+      "notes": "Collected from search results Dec 17, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.americanbar.org/groups/real_property_trust_estate/publications/probate-property-magazine/2023/september-october/liability-insurance-most-important-things-know-when-insuring-lease-work-letter-construction-projects-part-one/",
+      "title": "Insuring lease work letter construction projects (ABA)",
+      "notes": "Collected from search results Dec 17, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.constructionexec.com/article/the-right-endorsement-additional-insureds",
+      "title": "The Right Endorsement: Additional Insureds (Construction Executive)",
+      "notes": "Collected from search results Dec 17, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Explains how a trade covers the owner's design team, and why blanket forms often miss it.",
+  "plan": {
+    "table": "Additional insured forms for design professionals and others",
+    "internal_links": [
+      "/reports/additional-insured-endorsements/",
+      "/reports/blanket-vs-scheduled-additional-insured/",
+      "/reports/per-project-requirements-and-renewals/",
+      "/reports/iso-additional-insured-editions/",
+      "/reports/certificate-holder-box/"
+    ],
+    "external_links": [
+      "https://www.victorinsurance.com/us/policyholders/victor-risk-advisory/us/design-construction-open-resources/how-to-use-contractor-indemnity-and-additional-insured-status-to-protect-your-firm.html",
+      "https://insurancexdate.com/insurance-forms/CG/CG-20-32/",
+      "https://www.irmi.com/articles/expert-commentary/questions-and-answers-on-additional-insured-issues-part-1",
+      "https://www.insurancejournal.com/magazines/features/2015/06/15/371046.htm"
+    ]
+  }
+}

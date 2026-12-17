@@ -1,0 +1,49 @@
+{
+  "slug": "subcontractor-default-insurance-vs-bonds",
+  "type": "evergreen",
+  "reader": "GC compliance lead or risk manager",
+  "questions": [
+    "How does subcontractor default insurance differ from subcontract performance and payment bonds, and what does each one ask of the GC?"
+  ],
+  "target_keywords": [
+    "subcontractor default insurance",
+    "SDI vs performance bonds",
+    "subcontract performance bond",
+    "subcontractor default insurance deductible",
+    "subguard"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://procore.com/library/subcontractor-default-insurance",
+      "title": "Subcontractor default insurance (Procore)",
+      "notes": "Collected from search results Dec 17, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.merchantsbonding.com/talk-surety-to-me/sdi-vs-subcontractor-bonds",
+      "title": "SDI vs. subcontractor bonds (Merchants Bonding)",
+      "notes": "Collected from search results Dec 17, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.hubinternational.com/blog/2022/02/subcontractor-default-insurance/",
+      "title": "Subcontractor default insurance (HUB International)",
+      "notes": "Collected from search results Dec 17, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Compares SDI and subcontract bonds from the GC's compliance file, with deductibles, claimants and public project limits.",
+  "plan": {
+    "table": "Subcontract bonds and SDI compared, per published commentary",
+    "internal_links": [
+      "/reports/prequalification-and-insurance/",
+      "/reports/federal-contracts-far-insurance/",
+      "/reports/public-owner-requirements-compared/",
+      "/reports/coverage-lapse-mid-project/",
+      "/reports/onboarding-a-new-trade/"
+    ],
+    "external_links": [
+      "https://www.insurancejournal.com/magazines/mag-features/2007/01/08/76235.htm",
+      "https://www.stoel.com/protections-against-subcontractor-defaults",
+      "https://www.nasbp.org/wp-content/uploads/2024/11/Flash_subcontract_bonds_sdi.pdf",
+      "https://www.cbiz.com/insights/article/protecting-against-subcontractor-default"
+    ]
+  }
+}
