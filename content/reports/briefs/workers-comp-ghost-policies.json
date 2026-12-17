@@ -1,0 +1,48 @@
+{
+  "slug": "workers-comp-ghost-policies",
+  "type": "evergreen",
+  "reader": "GC compliance lead or risk manager",
+  "questions": [
+    "What is a workers comp ghost policy, why do trades buy them, and what happens to the GC if a ghost-policy trade turns out to have workers?"
+  ],
+  "target_keywords": [
+    "workers comp ghost policy",
+    "ghost policy construction subcontractor",
+    "minimum premium workers comp",
+    "uninsured subcontractor workers comp general contractor",
+    "workers comp audit subcontractor premium"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://insureon.com/small-business-insurance/workers-compensation/ghost-policy",
+      "title": "Workers' comp ghost policy (Insureon)",
+      "notes": "Collected from search results Dec 17, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.techinsurance.com/workers-compensation-insurance/ghost-policy",
+      "title": "Ghost policy (TechInsurance)",
+      "notes": "Collected from search results Dec 17, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.hourly.io/workers-comp/workers-comp-ghost-policy",
+      "title": "What is a workers' comp ghost policy? (Hourly)",
+      "notes": "Collected from search results Dec 17, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Explains ghost policies from the GC's side, with Michigan's statutory employer and audit rules.",
+  "plan": {
+    "table": "A ghost policy compared with a standard workers comp policy",
+    "internal_links": [
+      "/reports/workers-comp-coverage-lookups/",
+      "/reports/workers-comp-premium-fraud/",
+      "/reports/monopolistic-workers-comp-states/",
+      "/reports/certificate-is-not-coverage/"
+    ],
+    "external_links": [
+      "https://insurancebusinessmag.com/us/news/workers-comp/what-is-a-ghost-workers-compensation-policy-224675.aspx",
+      "https://www.simplybusiness.com/resource/what-is-a-workers-comp-ghost-policy",
+      "https://www.michigan.gov/difs/legal/bulletins/insurance-bulletins-1984---1989/bulletin-no-89-03",
+      "https://www.michigan.gov/-/media/Project/Websites/leo/Documents/WDCA-RESOURCES-AND-REPORTS/Publications/wca_WCPUB002.pdf"
+    ]
+  }
+}

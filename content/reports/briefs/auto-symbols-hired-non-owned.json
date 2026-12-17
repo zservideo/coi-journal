@@ -1,0 +1,49 @@
+{
+  "slug": "auto-symbols-hired-non-owned",
+  "type": "evergreen",
+  "reader": "GC compliance lead or risk manager",
+  "questions": [
+    "What do covered auto symbols 1, 2, 7, 8 and 9 mean on a trade contractor's business auto policy, and what gaps should a GC look for?"
+  ],
+  "target_keywords": [
+    "business auto symbols",
+    "symbol 1 any auto",
+    "symbol 7 scheduled autos",
+    "hired and non-owned auto",
+    "contractor auto insurance requirement"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://help.vertafore.com/AMS360/content/popuptext/covered_auto_symbols.htm",
+      "title": "Covered auto symbols (Vertafore)",
+      "notes": "Collected from search results Dec 17, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://constructioncoverage.com/commercial-auto-insurance/coverage",
+      "title": "Commercial auto coverage (ConstructionCoverage)",
+      "notes": "Collected from search results Dec 17, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://roughnotes.com/a-trailer-parked-on-the-side-of-the-road/",
+      "title": "A trailer parked on the side of the road (Rough Notes)",
+      "notes": "Collected from search results Dec 17, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Turns business auto symbols into questions a GC can ask a trade's broker.",
+  "plan": {
+    "table": "Business auto liability symbols most often seen on trade policies",
+    "internal_links": [
+      "/reports/reading-a-coi-against-requirements/",
+      "/reports/acord-25-limits-wording/",
+      "/reports/why-contractors-send-certificates/",
+      "/reports/subcontract-insurance-requirements/"
+    ],
+    "external_links": [
+      "https://www.propertycasualty360.com/fcs/2023/06/26/business-auto-declarations-and-coverage-symbols/",
+      "https://www.insurancejournal.com/magazines/mag-features/2009/07/06/158458.htm",
+      "https://www.insurancejournal.com/blogs/academy-journal/2016/09/12/425711.htm",
+      "https://www.iamagazine.com/2023/03/24/symbols-1-8-and-9-and-non-owned-and-hired-auto-coverage/",
+      "https://independentagent.com/vu/Insurance/Commercial-Lines/Auto/Other/GermondWhatIsSymbol1onBAPs.aspx"
+    ]
+  }
+}

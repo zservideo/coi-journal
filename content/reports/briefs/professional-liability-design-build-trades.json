@@ -1,0 +1,49 @@
+{
+  "slug": "professional-liability-design-build-trades",
+  "type": "evergreen",
+  "reader": "GC compliance lead or risk manager",
+  "questions": [
+    "When a trade contractor takes on design work, such as delegated design or design-build, why doesn't its general liability policy cover the design risk, and what should the GC require?"
+  ],
+  "target_keywords": [
+    "contractors professional liability",
+    "design-build professional liability",
+    "CG 22 79 professional exclusion",
+    "delegated design insurance",
+    "CG 22 80 limited exclusion"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://travelers.com/resources/business-industries/construction/common-project-delivery-methods",
+      "title": "Project delivery methods and professional liability (Travelers)",
+      "notes": "Collected from search results Dec 17, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.procore.com/jobsite/design-risks-every-contractor-should-watch-out-for",
+      "title": "Design risks every contractor should watch out for (Procore)",
+      "notes": "Collected from search results Dec 17, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://rtspecialty.com/ecp/design-build-claims/",
+      "title": "Design-build claims (RT Specialty)",
+      "notes": "Collected from search results Dec 17, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Shows GCs which professional exclusion is on a trade's policy and which trades take on design.",
+  "plan": {
+    "table": "Professional services exclusions on a contractor's general liability policy, per Stanovich",
+    "internal_links": [
+      "/reports/exclusions-that-gut-trade-coverage/",
+      "/reports/subcontract-insurance-requirements/",
+      "/reports/certificate-is-not-coverage/",
+      "/reports/closeout-completed-operations/",
+      "/reports/prequalification-and-insurance/"
+    ],
+    "external_links": [
+      "https://www.nasbp.org/wp-content/uploads/2024/11/Contractor_Design_Exposures.pdf",
+      "https://www.victorinsurance.com/us/policyholders/victor-risk-advisory/us/design-construction-open-resources/contractors-need-coverage-direct-and-vicarious-liability-design-services.html",
+      "https://www.irmi.com/articles/expert-commentary/the-cgl-and-the-professional-liability-exclusion",
+      "https://rtspecialty.com/ecp/professional-liability-insurance-for-contractors/"
+    ]
+  }
+}
