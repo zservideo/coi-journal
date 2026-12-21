@@ -8,6 +8,7 @@
 
 ## Reports and white papers (Resource Center, https://coijournal.com/resources/)
 
+- [R-49: Action over exclusions: when a trade's policy won't answer for its own injured worker](https://coijournal.com/reports/action-over-exclusions/index.md): A COI Journal analyst brief on action over and injury to employee exclusions: what they remove, why New York matters, and how GCs find them.
 - [R-48: Classification limitation endorsements: when a trade is only covered for the work on its declarations](https://coijournal.com/reports/classification-limitation-endorsements/index.md): A COI Journal analyst brief on classification limitation endorsements: coverage limited to listed classifications, the cases, and how GCs check scope.
 - [R-47: The exclusions that quietly gut a trade's coverage: residential, EIFS, height, subsidence and more](https://coijournal.com/reports/exclusions-that-gut-trade-coverage/index.md): A COI Journal white paper on general liability exclusions that hollow out a trade's coverage: residential, EIFS, height, subsidence, action over, CG 22 94 and more.
 - [R-46: Notice of cancellation: what the certificate says, and what actually gets a GC notified](https://coijournal.com/reports/notice-of-cancellation-certificates/index.md): A COI Journal analyst brief on notice of cancellation: what the ACORD 25 says since 2009, why a certificate can't promise notice, and the endorsement route.
