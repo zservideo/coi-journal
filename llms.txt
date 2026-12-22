@@ -8,6 +8,7 @@
 
 ## Reports and white papers (Resource Center, https://coijournal.com/resources/)
 
+- [R-50: Contractors pollution liability: the coverage a trade's general liability policy leaves out](https://coijournal.com/reports/contractors-pollution-liability/index.md): A COI Journal white paper on contractors pollution liability: what the CGL pollution exclusion removes, the court cases, and when GCs require CPL.
 - [R-49: Action over exclusions: when a trade's policy won't answer for its own injured worker](https://coijournal.com/reports/action-over-exclusions/index.md): A COI Journal analyst brief on action over and injury to employee exclusions: what they remove, why New York matters, and how GCs find them.
 - [R-48: Classification limitation endorsements: when a trade is only covered for the work on its declarations](https://coijournal.com/reports/classification-limitation-endorsements/index.md): A COI Journal analyst brief on classification limitation endorsements: coverage limited to listed classifications, the cases, and how GCs check scope.
 - [R-47: The exclusions that quietly gut a trade's coverage: residential, EIFS, height, subsidence and more](https://coijournal.com/reports/exclusions-that-gut-trade-coverage/index.md): A COI Journal white paper on general liability exclusions that hollow out a trade's coverage: residential, EIFS, height, subsidence, action over, CG 22 94 and more.
