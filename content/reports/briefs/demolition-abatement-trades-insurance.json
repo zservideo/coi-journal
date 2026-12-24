@@ -1,0 +1,49 @@
+{
+  "slug": "demolition-abatement-trades-insurance",
+  "type": "evergreen",
+  "reader": "GC compliance lead or risk manager",
+  "questions": [
+    "Which insurance gaps are most common for demolition and asbestos or lead abatement trades, and what should a GC require of them?"
+  ],
+  "target_keywords": [
+    "demolition contractor insurance",
+    "asbestos abatement insurance",
+    "abatement contractor pollution liability",
+    "asbestos exclusion general liability",
+    "demolition subcontractor requirements"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://www.greatamericaninsurancegroup.com/for-businesses/product-details/environmental/contracting-services",
+      "title": "Contracting services environmental (Great American)",
+      "notes": "Collected from search results Dec 24, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.mdpins.com/business-insurance/insurance-by-industry/abatement-contractor-insurance/",
+      "title": "Abatement contractor insurance (MDP)",
+      "notes": "Collected from search results Dec 24, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.fmlink.com/abatementremediation-liability-insurance/",
+      "title": "Abatement and remediation liability insurance (FMLink)",
+      "notes": "Collected from search results Dec 24, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Collects what published guidance says GCs should require of demolition and abatement trades.",
+  "plan": {
+    "table": "Requirements for demolition and abatement trades, per published guidance",
+    "internal_links": [
+      "/reports/contractors-pollution-liability/",
+      "/reports/closeout-completed-operations/",
+      "/reports/exclusions-that-gut-trade-coverage/",
+      "/reports/lower-tier-trades-compliance/"
+    ],
+    "external_links": [
+      "https://www.assuredpartners.com/blog/detail/bid/639/construction/the-ins-and-outs-of-contractors-professional-pollution-liability-coverage",
+      "https://premiergroup.ca/assets/FactSheet-Claims-Examples-Contractors-Pollution-Liability-Project-Specific.pdf",
+      "https://www.irmi.com/articles/expert-commentary/contractors-pollution-liability-update",
+      "https://www.propertycasualty360.com/fcs/2016/05/31/asbestos-abatement-exposures/",
+      "https://foundation.sdsu.edu/pdf/purchasing_exhibit6.pdf"
+    ]
+  }
+}

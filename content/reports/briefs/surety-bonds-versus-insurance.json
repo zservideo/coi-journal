@@ -1,0 +1,50 @@
+{
+  "slug": "surety-bonds-versus-insurance",
+  "type": "evergreen",
+  "reader": "GC compliance lead or risk manager",
+  "questions": [
+    "How do payment and performance bonds differ from insurance on a construction project, and what does each protect a GC against?"
+  ],
+  "target_keywords": [
+    "surety bond vs insurance",
+    "performance bond",
+    "payment bond subcontractors",
+    "Miller Act bond",
+    "indemnity agreement surety"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://pressbooks.lib.vt.edu/constructioncontracting/chapter/surety-bonds/",
+      "title": "Surety bonds (Virginia Tech Pressbooks)",
+      "notes": "Collected from search results Dec 24, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.procore.com/library/construction-payment-bonds",
+      "title": "Construction payment bonds (Procore)",
+      "notes": "Collected from search results Dec 24, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.nfp.com/insights/your-guide-to-performance-bonds/",
+      "title": "Your guide to performance bonds (NFP)",
+      "notes": "Collected from search results Dec 24, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Explains for GCs why a bond is not a policy and what to keep in the file for each.",
+  "plan": {
+    "table": "Surety bonds and insurance compared, per published guides",
+    "internal_links": [
+      "/reports/subcontractor-default-insurance-vs-bonds/",
+      "/reports/federal-contracts-far-insurance/",
+      "/reports/public-owner-requirements-compared/",
+      "/reports/subcontract-insurance-requirements/",
+      "/reports/onboarding-a-new-trade/"
+    ],
+    "external_links": [
+      "https://azdot.gov/sites/default/files/2019/07/Importance_Of_Surety_Bonds_I.pdf",
+      "https://www.nasbp.org/wp-content/uploads/2024/11/NASBP_What_Are_SB_Final.pdf",
+      "https://www.jdsupra.com/legalnews/performance-bond-primer-need-to-knows-7380275/",
+      "https://www.constructiondive.com/news/the-dotted-line-what-happens-when-a-bonding-company-is-called-in/567940/",
+      "https://www.mbda.gov/news/blog/2010/08/bonding-101"
+    ]
+  }
+}

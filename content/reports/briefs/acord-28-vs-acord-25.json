@@ -1,0 +1,49 @@
+{
+  "slug": "acord-28-vs-acord-25",
+  "type": "evergreen",
+  "reader": "GC compliance lead or risk manager",
+  "questions": [
+    "What is the difference between an ACORD 28 evidence of commercial property insurance and an ACORD 25 certificate of liability insurance, and when does a GC need each one?"
+  ],
+  "target_keywords": [
+    "ACORD 28",
+    "ACORD 25 vs ACORD 28",
+    "evidence of commercial property insurance",
+    "ACORD 27 evidence of property",
+    "certificate of liability insurance"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://www.insureon.com/insurance-glossary/evidence-of-commercial-property-insurance",
+      "title": "Evidence of commercial property insurance (Insureon)",
+      "notes": "Collected from search results Dec 24, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.thehartford.com/business-insurance/acord-certificate-of-insurance",
+      "title": "ACORD certificate of insurance (The Hartford)",
+      "notes": "Collected from search results Dec 24, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.progressivecommercial.com/business-resources/acord-certificate-of-insurance/",
+      "title": "What is an ACORD certificate of insurance? (Progressive)",
+      "notes": "Collected from search results Dec 24, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Separates the property evidence forms from the liability certificate for GCs, with the no-rights disclaimer history.",
+  "plan": {
+    "table": "ACORD 25 and ACORD 28 compared",
+    "internal_links": [
+      "/reports/acord-25-limits-wording/",
+      "/reports/notice-of-cancellation-certificates/",
+      "/reports/reading-a-coi-against-requirements/",
+      "/reports/builders-risk-who-carries-it/",
+      "/reports/certificate-is-not-coverage/"
+    ],
+    "external_links": [
+      "https://acord.org/docs/default-source/forms/acordcertificatesfaq",
+      "https://www.iamagazine.com/2023/03/17/what-is-the-acord-27-evidence-of-property-insurance-form-for/",
+      "https://roughnotes.com/rnmagazine/2007/january07/01p046.htm",
+      "https://roughnotes.com/rnmagazine/search/commercial_lines/04_10p64.htm"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "deductibles-and-sirs-on-certificates",
+  "type": "evergreen",
+  "reader": "GC compliance lead or risk manager",
+  "questions": [
+    "How does a self-insured retention differ from a deductible on a trade contractor's general liability policy, and what does it mean for a GC named as an additional insured?"
+  ],
+  "target_keywords": [
+    "self-insured retention vs deductible",
+    "SIR additional insured",
+    "self-insured retention certificate of insurance",
+    "deductible general liability contractor",
+    "SIR insolvency drop down"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://www.procore.com/library/self-insured-retention",
+      "title": "Self-insured retention (Procore)",
+      "notes": "Collected from search results Dec 24, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://roughnotes.com/rnmagazine/2013/december/2013_12p046.htm",
+      "title": "Rough Notes, December 2013",
+      "notes": "Collected from search results Dec 24, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.insureon.com/insurance-glossary/self-insured-retention",
+      "title": "Self-insured retention (Insureon)",
+      "notes": "Collected from search results Dec 24, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Explains what an SIR means for a GC that relies on a trade's policy as an additional insured.",
+  "plan": {
+    "table": "Deductibles and self-insured retentions compared, per Moultrie and Riggin",
+    "internal_links": [
+      "/reports/additional-insured-endorsements/",
+      "/reports/reading-a-coi-against-requirements/",
+      "/reports/subcontract-insurance-requirements/",
+      "/reports/certificate-is-not-coverage/",
+      "/reports/primary-and-noncontributory-proof/"
+    ],
+    "external_links": [
+      "https://www.irmi.com/articles/expert-commentary/self-insured-retentions-versus-deductibles",
+      "https://www.rmmagazine.com/articles/article/2020/07/06/-The-Pros-and-Cons-of-Deductibles-and-Self-Insured-Retentions-",
+      "https://www.insurancejournal.com/magazines/mag-features/2021/05/03/611996.htm",
+      "https://www.irmi.com/articles/expert-commentary/what-satisfies-the-self-insured-retention"
+    ]
+  }
+}
