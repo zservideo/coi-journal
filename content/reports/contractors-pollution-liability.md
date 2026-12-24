@@ -115,7 +115,7 @@ Our white paper on [exclusions that gut a trade's coverage](/reports/exclusions-
 
 ## Occurrence or claims made?
 
-Both exist. Boggs writes that "Some carriers extend pollution coverage on an occurrence basis," while claims made forms "follow the 'normal' claims made protocol." On a claims made policy, a claim filed after the trade leaves the job is covered only if the policy, or an extended reporting period, is still in force. Our brief on [closeout and completed operations](/reports/closeout-completed-operations/) covers the same timing problem for general liability.
+Both exist. Boggs writes that "Some carriers extend pollution coverage on an occurrence basis," while claims made forms "follow the 'normal' claims made protocol." On a claims made policy, a claim brought after the trade leaves the job is covered only if the policy, or an extended reporting period, is still in force. Our brief on [closeout and completed operations](/reports/closeout-completed-operations/) covers the same timing problem for general liability.
 
 ## What should a GC put in the subcontract?
 

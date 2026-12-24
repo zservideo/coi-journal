@@ -1,0 +1,48 @@
+{
+  "slug": "workers-comp-other-states-alternate-employer",
+  "type": "evergreen",
+  "reader": "GC compliance lead or risk manager",
+  "questions": [
+    "What do workers comp other states coverage (item 3.C) and the alternate employer endorsement do, and what should a GC check when trades or labor come from out of state or a staffing firm?"
+  ],
+  "target_keywords": [
+    "workers comp other states coverage",
+    "item 3.C workers compensation",
+    "alternate employer endorsement",
+    "WC 00 03 01",
+    "out of state workers comp contractor"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://independentagent.com/vu/Insurance/Commercial-Lines/Workers-Compensation/BoggsThreeEndorsements.aspx",
+      "title": "Three workers comp endorsements (IIABA)",
+      "notes": "Collected from search results Dec 24, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://des.wa.gov/sites/default/files/2022-06/Out%2520of%2520State%2520Workers%2520Compensation%2520FAQs.pdf",
+      "title": "Out of state workers comp FAQs (Washington DES)",
+      "notes": "Collected from search results Dec 24, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://webha.ncrb.org/Portals/0/ncrb/workers%20comp%20services/WC%20Endorsements/WC_00_03_01_A.pdf",
+      "title": "WC 00 03 01 A (NCRB)",
+      "notes": "Collected from search results Dec 24, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Shows GCs how items 3.A and 3.C and the alternate employer endorsement decide whether workers comp follows the crew.",
+  "plan": {
+    "table": "Workers comp state coverage at a glance",
+    "internal_links": [
+      "/reports/workers-comp-ghost-policies/",
+      "/reports/monopolistic-workers-comp-states/",
+      "/reports/certificate-holder-box/",
+      "/reports/workers-comp-coverage-lookups/"
+    ],
+    "external_links": [
+      "https://www.propertycasualty360.com/fcs/2014/04/22/other-states-insurance",
+      "https://www.irmi.com/term/insurance-definitions/other-states-coverage",
+      "https://www.propertycasualty360.com/fcs/2014/01/29/alternate-employer-endorsement",
+      "https://insurancexdate.com/insurance-forms/WC/WC-00-03-01/"
+    ]
+  }
+}
