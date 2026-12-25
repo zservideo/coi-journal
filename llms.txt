@@ -8,6 +8,7 @@
 
 ## Reports and white papers (Resource Center, https://coijournal.com/resources/)
 
+- [R-53: Designated ongoing operations exclusions: CG 21 53, CG 21 34 and the work a trade's policy won't touch](https://coijournal.com/reports/designated-ongoing-operations-exclusions/index.md): A COI Journal analyst brief on CG 21 53 and CG 21 34: excluding listed operations or work, why carriers attach them, and how GCs check the schedule.
 - [R-52: Builders risk: who carries it, who it protects and what proves it](https://coijournal.com/reports/builders-risk-who-carries-it/index.md): A COI Journal white paper on builders risk: who buys it under AIA A201-2017, naming trades as insureds, waivers, deductibles and the evidence a GC needs.
 - [R-51: CG 21 39, the contractual liability limitation: when a trade's indemnity promise has no insurance behind it](https://coijournal.com/reports/contractual-liability-limitation-cg-21-39/index.md): A COI Journal analyst brief on CG 21 39: how it cuts the insured contract definition, why a trade's indemnity goes uninsured, and the CG 24 26 alternative.
 - [R-50: Contractors pollution liability: the coverage a trade's general liability policy leaves out](https://coijournal.com/reports/contractors-pollution-liability/index.md): A COI Journal white paper on contractors pollution liability: what the CGL pollution exclusion removes, the court cases, and when GCs require CPL.
