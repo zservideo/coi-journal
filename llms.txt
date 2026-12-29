@@ -8,6 +8,7 @@
 
 ## Reports and white papers (Resource Center, https://coijournal.com/resources/)
 
+- [R-55: Professional liability for design-build trades: the design risk a general liability policy won't carry](https://coijournal.com/reports/professional-liability-design-build-trades/index.md): A COI Journal analyst brief on professional liability for design-build and delegated design trades: CG 22 79, CG 22 80 and what GCs should require.
 - [R-54: Subcontractor default insurance versus bonds: who carries the risk when a trade fails](https://coijournal.com/reports/subcontractor-default-insurance-vs-bonds/index.md): A COI Journal white paper comparing subcontractor default insurance with subcontract bonds: who is protected, deductibles, claims and the GC's prequalification duty.
 - [R-53: Designated ongoing operations exclusions: CG 21 53, CG 21 34 and the work a trade's policy won't touch](https://coijournal.com/reports/designated-ongoing-operations-exclusions/index.md): A COI Journal analyst brief on CG 21 53 and CG 21 34: excluding listed operations or work, why carriers attach them, and how GCs check the schedule.
 - [R-52: Builders risk: who carries it, who it protects and what proves it](https://coijournal.com/reports/builders-risk-who-carries-it/index.md): A COI Journal white paper on builders risk: who buys it under AIA A201-2017, naming trades as insureds, waivers, deductibles and the evidence a GC needs.
