@@ -8,6 +8,7 @@
 
 ## Reports and white papers (Resource Center, https://coijournal.com/resources/)
 
+- [R-57: Auto liability symbols and hired and non-owned autos: what a trade's business auto policy really covers](https://coijournal.com/reports/auto-symbols-hired-non-owned/index.md): A COI Journal analyst brief on business auto symbols for GCs: symbol 1 any auto, symbol 7 scheduled autos, and hired and non-owned auto gaps.
 - [R-56: Workers comp ghost policies: the certificate that insures no one, and what it means for the GC](https://coijournal.com/reports/workers-comp-ghost-policies/index.md): A COI Journal white paper on workers comp ghost policies: minimum premium policies that cover no one, statutory employer risk and the GC's audit exposure.
 - [R-55: Professional liability for design-build trades: the design risk a general liability policy won't carry](https://coijournal.com/reports/professional-liability-design-build-trades/index.md): A COI Journal analyst brief on professional liability for design-build and delegated design trades: CG 22 79, CG 22 80 and what GCs should require.
 - [R-54: Subcontractor default insurance versus bonds: who carries the risk when a trade fails](https://coijournal.com/reports/subcontractor-default-insurance-vs-bonds/index.md): A COI Journal white paper comparing subcontractor default insurance with subcontract bonds: who is protected, deductibles, claims and the GC's prequalification duty.
