@@ -5,7 +5,7 @@
   "question": "What do workers comp other states coverage (item 3.C) and the alternate employer endorsement do, and what should a GC check when trades or labor come from out of state or a staffing firm?",
   "description": "A COI Journal analyst brief on workers comp item 3.A and 3.C states, the 30-day notice rule, monopolistic states and the WC 00 03 01 alternate employer endorsement.",
   "dek": "A trade's workers comp policy covers the states listed on it. When the crew crosses a state line, or a staffing firm supplies the labor, two less familiar parts of the policy decide whether the coverage follows.",
-  "answer": "Item 3.A lists the states where a trade has operations; item 3.C, other states insurance, extends coverage to listed states where work begins during the policy period, if the insurer is told. It never reaches monopolistic fund states. The alternate employer endorsement, WC 00 03 01, extends a staffing firm's coverage to a named client, such as a GC.",
+  "answer": "Item 3.A lists the states where a trade's policy pays statutory benefits; item 3.C, other states insurance, extends coverage to listed states where work begins during the policy period. It never reaches monopolistic fund states. The alternate employer endorsement, WC 00 03 01, extends a staffing firm's coverage to a named client, such as a GC.",
   "kind": "Analyst brief",
   "number": "R-61",
   "date": "2027-01-06T06:30:00-05:00",
@@ -15,49 +15,39 @@
     "certificate-of-insurance"
   ],
   "takeaways": [
-    "FC&S explains that item 3.A lists states where the employer currently has operations with employees, and Part Three other states insurance applies to states listed in item 3.C.",
-    "Per FC&S, for work already underway in a 3.C state when the policy starts, coverage is not provided unless the insurer is notified within thirty days.",
-    "IRMI notes other states coverage cannot be extended to monopolistic fund states; FC&S names them as North Dakota, Ohio, Washington and Wyoming.",
-    "FC&S says the alternate employer endorsement, WC 00 03 01 A, should be identified on the certificate and nothing more."
+    "Insurance Xdate's summary of the standard policy, WC 00 00 00, says Part Three, other states insurance, applies only to states listed in item 3.C.",
+    "Per that summary, work that already exists on the effective date in an unlisted state is not covered unless the insurer is told within thirty days.",
+    "IRMI notes other states coverage cannot be extended to monopolistic fund states; Insurance Xdate names them as North Dakota, Ohio, Washington and Wyoming.",
+    "Insurance Xdate says the alternate employer requirement is satisfied by the WC 00 03 01 form, not by a certificate holder entry or a waiver of subrogation."
   ],
   "faq": [
     {
-      "q": "What is the difference between item 3.A and item 3.C?",
-      "a": "Item 3.A lists the states where the employer currently has operations with employees, per FC&S. Item 3.C lists other states where coverage will apply if work begins there. IRMI describes other states coverage as protecting employees temporarily working in states other than the home state, as specifically listed in item 3.C."
+      "q": "What is the difference between items 3.A and 3.C?",
+      "a": "Insurance Xdate's summary of WC 00 00 00 says Part One pays the statutory benefits of the states listed on the information page, and Part Three, other states insurance, applies only to states listed in item 3.C. If work begins in a 3.C state after the effective date, the policy responds as if that state were in 3.A. IRMI describes the same coverage for employees temporarily working in other states."
     },
     {
-      "q": "Does a trade have to tell its insurer about work in a new state?",
-      "a": "Yes. FC&S's 2014 article says the employer is to tell the insurer at once when work begins in a 3.C state. If operations were already underway there when the policy began, coverage will not be provided for that state unless the insurer is notified within thirty days. A GC bringing in an out-of-state trade should ask whether its insurer knows about the job."
+      "q": "Does the trade have to tell its insurer about an out-of-state job?",
+      "a": "It can matter. Insurance Xdate's WC 00 00 00 summary says work that already exists on the effective date in an unlisted state is not covered unless the insurer is told within thirty days, and calls 3.C only a backstop that does not cover exposures known at inception. A GC bringing in an out-of-state trade should ask whether the project state is on the policy."
     },
     {
-      "q": "Does other states coverage work in Ohio or Washington?",
-      "a": "No. IRMI says coverage cannot be extended this way to monopolistic fund states. FC&S names the four monopolistic fund states as North Dakota, Ohio, Washington and Wyoming. A trade working there needs coverage through that state's fund. Our brief on monopolistic workers comp states covers how those funds work and what proof they issue."
+      "q": "Does other states coverage work in monopolistic states?",
+      "a": "No. IRMI says coverage cannot be extended this way to monopolistic fund states. Insurance Xdate names the monopolistic states as North Dakota, Ohio, Washington and Wyoming, where the state fund writes Part One and private policies are limited to employers liability. Our brief on monopolistic workers comp states covers how those funds work and what proof they issue."
     },
     {
-      "q": "What is the alternate employer endorsement?",
-      "a": "WC 00 03 01 A extends a staffing firm's workers comp and employers liability to a named client for injury to the firm's employees while in special or temporary employment with that client, per FC&S. Insurance Xdate notes coverage applies only to the alternate employer's state listed in item 3.A, and that a named project limits coverage to that work."
+      "q": "What does the alternate employer endorsement do?",
+      "a": "Insurance Xdate says WC 00 03 01 covers the alternate employer for injuries to the named insured's employees while in special or temporary employment by it, as if the alternate employer were insured. It says the form is used by staffing firms, contractors and property managers, and that the alternate employer's state must be an item 3.A state."
     },
     {
-      "q": "Does the alternate employer endorsement replace the GC's own workers comp?",
-      "a": "No. Insurance Xdate says the endorsement does not satisfy the alternate employer's own duty to secure compensation, and FC&S recommends that an alternate employer maintain statutory workers comp. The endorsement protects the GC for the staffing firm's workers. It doesn't cover the GC's own employees or other trades."
+      "q": "Does the endorsement replace the GC's own workers comp?",
+      "a": "No. Insurance Xdate says the endorsement does not satisfy the alternate employer's own duty to secure compensation. It protects the GC for the staffing firm's workers placed with it. It doesn't cover the GC's own employees or other trades, so the GC still needs its own policy and each trade still needs theirs."
     },
     {
-      "q": "What should a certificate show for these coverages?",
-      "a": "Only what the policy says. FC&S warns certificate preparers not to assume or state anything that is not also stated in the policy, and says an alternate employer endorsement needs to be identified on the certificate and nothing more. Insurance Xdate adds that the requirement is satisfied by the form, not by a certificate holder entry or a waiver of subrogation."
+      "q": "How should the endorsement show up in the file?",
+      "a": "As the form itself. Insurance Xdate says the requirement is satisfied by the form, not by a certificate holder entry or a waiver of subrogation, and that when a contract asks for both protections, both this form and WC 00 03 13 should be attached. Collect the endorsement naming the GC, or confirm blanket wording, and keep it with the certificate."
     }
   ],
-  "method": "Based on FC&S's 2014 articles on other states insurance and the alternate employer endorsement, IRMI's glossary entry on other states coverage and Insurance Xdate's WC 00 03 01 form summary. These are commentary, not the NCCI form text. General information, not legal or insurance advice.",
+  "method": "Based on Insurance Xdate's form summaries of the standard workers compensation policy (WC 00 00 00) and the alternate employer endorsement (WC 00 03 01), and IRMI's glossary entry on other states coverage, read December 31, 2026. These are summaries, not the NCCI form text. General information, not legal or insurance advice.",
   "sources": [
-    {
-      "title": "Other States Insurance: A Feature of the Workers Comp Policy Widely Misunderstood",
-      "url": "https://www.propertycasualty360.com/fcs/2014/04/22/other-states-insurance",
-      "publisher": "FC&S"
-    },
-    {
-      "title": "Alternate Employer Endorsement: An Especially Useful Tool for Temporary Staffing Agencies",
-      "url": "https://www.propertycasualty360.com/fcs/2014/01/29/alternate-employer-endorsement",
-      "publisher": "FC&S"
-    },
     {
       "title": "Other states coverage",
       "url": "https://www.irmi.com/term/insurance-definitions/other-states-coverage",
@@ -67,37 +57,42 @@
       "title": "Alternate Employer Endorsement, Form WC 00 03 01",
       "url": "https://insurancexdate.com/insurance-forms/WC/WC-00-03-01/",
       "publisher": "Insurance Xdate"
+    },
+    {
+      "title": "WC 00 00 00 Workers Compensation and Employers Liability Insurance Policy",
+      "url": "https://insurancexdate.com/insurance-forms/WC/WC-00-00-00/",
+      "publisher": "Insurance Xdate"
     }
   ]
 }
 ---
 ## Why do workers comp states matter to a GC?
 
-A trade's policy covers the states on it. A crew from another state, or labor from a staffing firm, can fall outside that coverage. If a worker is hurt and the trade's policy doesn't respond, the claim can move up to the GC. Our white paper on [workers comp ghost policies](/reports/workers-comp-ghost-policies/) covers a related gap.
+A trade's policy covers the states on it. [Insurance Xdate's summary of the standard policy](https://insurancexdate.com/insurance-forms/WC/WC-00-00-00/) advises getting "every state where employees live, travel or work," because "Item 3.A. states get full coverage; 3.C. is only a backstop and does not cover exposures known at inception." Our white paper on [workers comp ghost policies](/reports/workers-comp-ghost-policies/) covers a related gap.
 
 ## How do items 3.A and 3.C work?
 
-Item 3.A is where the trade has employees now; item 3.C is where coverage can follow. An [FC&S article](https://www.propertycasualty360.com/fcs/2014/04/22/other-states-insurance) says "3.A. consists of the states where the employer currently maintains business operations with employees." Part Three, other states insurance, is "designed to activate coverage whenever an exposure arises during the policy period," so the policy "will apply as though that state or states had been listed in item 3.A."
+Item 3.A is where the policy pays now; item 3.C is where coverage can follow. Insurance Xdate says "Part One pays the statutory benefits of the states listed on the Information Page," and Part Three "applies only to states listed in Item 3.C. If work begins there after the effective date, the policy responds as if that state were in 3.A."
 
-Table: Workers comp state coverage at a glance
+Table: Workers comp state coverage at a glance, per Insurance Xdate and IRMI
 | Item | What it does | Watch for |
 |---|---|---|
-| 3.A | States where the employer has operations with employees | Your project's state should be here, or in 3.C |
-| 3.C | Other states where coverage applies if work begins there | Notice to the insurer; 30 days for work already underway |
-| Monopolistic states | North Dakota, Ohio, Washington, Wyoming | 3.C can't reach them; coverage comes from the state fund |
+| 3.A | States whose statutory benefits the policy pays | Your project's state should be here, or in 3.C |
+| 3.C | Other states where coverage applies if work begins there | Work already underway: insurer must be told within 30 days |
+| Monopolistic states | North Dakota, Ohio, Washington, Wyoming | 3.C can't reach them; the state fund writes Part One |
 | WC 00 03 01 | Alternate employer endorsement for staffing arrangements | Named alternate employer, its state in 3.A |
 
-## What notice does the trade owe its insurer?
+## What about work already underway?
 
-Prompt notice. FC&S says "the employer is to tell the insurer at once" when work begins in a 3.C state, and for operations already underway on the policy's start date, "coverage will not be provided for that state unless the insurer is notified within thirty days." [IRMI](https://www.irmi.com/term/insurance-definitions/other-states-coverage) adds that "coverage only applies to states so listed, and coverage cannot be extended in this manner to monopolistic fund states." See [monopolistic workers comp states](/reports/monopolistic-workers-comp-states/).
+Notice decides it. Insurance Xdate says "Work that already exists on the effective date in an unlisted state is not covered unless the insurer is told within thirty days." [IRMI](https://www.irmi.com/term/insurance-definitions/other-states-coverage) adds that "coverage only applies to states so listed, and coverage cannot be extended in this manner to monopolistic fund states." See [monopolistic workers comp states](/reports/monopolistic-workers-comp-states/).
 
 ## How does the alternate employer endorsement protect a GC?
 
-The endorsement extends a staffing firm's coverage to the client. FC&S's [2014 article on the endorsement](https://www.propertycasualty360.com/fcs/2014/01/29/alternate-employer-endorsement) says WC 00 03 01 A covers "bodily injury to the named insured's employees while in the course of special or temporary employment," and that "Coverage applies only to the state of temporary or special employment shown in Item 3.A." [Insurance Xdate](https://insurancexdate.com/insurance-forms/WC/WC-00-03-01/) notes "The endorsement does not satisfy the alternate employer's own duty to secure compensation," and "If Item 3 names a contract or project, the coverage is limited to that work."
+The endorsement extends a staffing firm's coverage to the client. [Insurance Xdate's WC 00 03 01 summary](https://insurancexdate.com/insurance-forms/WC/WC-00-03-01/) says it covers the alternate employer "for injuries to the named insured's employees while working for it, as if the alternate employer were insured," and "The alternate employer's state must be an Item 3.A. state." It also notes "The endorsement does not satisfy the alternate employer's own duty to secure compensation."
 
 ## What should a GC check?
 
-1. **The project state** against items 3.A and 3.C on the trade's policy, and whether the insurer knows about the job.
+1. **The project state** against items 3.A and 3.C on the trade's policy.
 2. **Monopolistic states** separately. A 3.C listing won't help there.
-3. **Staffing firms:** ask for WC 00 03 01 naming the GC. FC&S says it "needs to be identified on the insurance certificate and nothing more." See [certificate holder box](/reports/certificate-holder-box/).
+3. **Staffing firms:** ask for WC 00 03 01 naming the GC. Insurance Xdate says the requirement is met by the form, not by a "certificate holder entry or a waiver of subrogation." See [certificate holder box](/reports/certificate-holder-box/).
 4. **The policy, not just the certificate.** See [checking workers comp yourself](/reports/workers-comp-coverage-lookups/).

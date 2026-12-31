@@ -47,7 +47,7 @@
       "a": "The policies and endorsements behind each certificate. Keep the GC's own additional insured, primary and noncontributory and waiver endorsements, the builders risk policy with its lender loss payable endorsement, and each trade's file. When an owner or lender asks, hand over the endorsements, not just another certificate. ACORD notes that only an endorsement, rider or amendment changes coverage."
     }
   ],
-  "method": "Based on Kenneth Gorenberg's July 2017 National Law Review article on AIA insurance terms, Fannie Mae's Multifamily Selling and Servicing Guide (version effective September 28, 2026), a draft HUD Section 232 insurance chapter posted for industry feedback, New Jersey HMFA's June 2025 construction loan insurance specifications, ACORD's certificates FAQ and Wade Millward's 2021 Risk Management article, read December 31, 2026. General information, not legal advice.",
+  "method": "Based on Kenneth Gorenberg's July 2017 National Law Review article on AIA insurance terms, Fannie Mae's Multifamily Selling and Servicing Guide (version effective December 22, 2026), a draft HUD Section 232 insurance chapter posted for industry feedback, New Jersey HMFA's June 2025 construction loan insurance specifications, ACORD's certificates FAQ and Wade Millward's 2021 Risk Management article, read December 31, 2026. General information, not legal advice.",
   "sources": [
     {
       "title": "Hot Topic: New AIA Terms for Insurance in Construction Contracts",

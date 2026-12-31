@@ -43,10 +43,10 @@
     },
     {
       "q": "What happens when a Florida employer lacks required coverage?",
-      "a": "A stop-work order and penalties. Section 440.107, in the 2023 statutes we read, says the department shall issue a stop-work order within 72 hours, requiring the cessation of all business operations, and assess a penalty equal to 2 times the premium the employer would have paid, or $1,000, whichever is greater. Check current statutes for later amendments."
+      "a": "A stop-work order and penalties. Section 440.107 says the department shall issue a stop-work order within 72 hours, requiring the cessation of all business operations, and assess a penalty equal to 2 times the premium the employer would have paid, or $1,000, whichever is greater. Check current statutes for later amendments."
     }
   ],
-  "method": "Based on Florida Department of Financial Services Division of Workers' Compensation pages and its contractor brochure, and on sections 440.02, 440.05 and 440.10 of the 2024 Florida Statutes and section 440.107 of the 2023 statutes, as published by the Florida Senate, read December 31, 2026. Statutes change; check current law. General information, not legal advice.",
+  "method": "Based on Florida Department of Financial Services Division of Workers' Compensation pages and its contractor brochure, and on sections 440.02, 440.05, 440.10 and 440.107 of the 2024 Florida Statutes, as published by the Florida Senate, read December 31, 2026. Statutes change; check current law. General information, not legal advice.",
   "sources": [
     {
       "title": "Construction Industry exemptions",
@@ -79,8 +79,8 @@
       "publisher": "The Florida Senate"
     },
     {
-      "title": "Section 440.107, Florida Statutes (2023)",
-      "url": "https://m.flsenate.gov/Statutes/440.107",
+      "title": "Section 440.107, Florida Statutes (2024)",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2024/440.107",
       "publisher": "The Florida Senate"
     }
   ]
@@ -113,4 +113,4 @@ Everyone else on the crew. The [DFS exemptions page](https://myfloridacfo.com/di
 1. **The exemption itself, on the state site.** The Division's [contractor brochure](https://Myfloridacfo.Com/docs-sf/workers-compensation-libraries/workers-comp-documents/brochures-and-guides/important-workers'-compensation-information-for-contractors.pdf) says valid exemptions "can be found on the Division's website."
 2. **The names on site.** The exemption covers named officers only. Ask whether anyone else will work.
 3. **A policy for any crew,** shown on the certificate. See [workers comp coverage lookups](/reports/workers-comp-coverage-lookups/) and [reading a COI against requirements](/reports/reading-a-coi-against-requirements/).
-4. **The expiration date,** tracked like a policy date. [Section 440.107](https://m.flsenate.gov/Statutes/440.107), in the 2023 text, says the department "shall issue a stop-work order within 72 hours" when coverage is missing.
+4. **The expiration date,** tracked like a policy date. [Section 440.107](https://www.flsenate.gov/Laws/Statutes/2024/440.107) says the department "shall issue a stop-work order within 72 hours" when coverage is missing.

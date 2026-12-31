@@ -31,7 +31,7 @@
   ],
   "adds": "Collects what published guidance says GCs should require of demolition and abatement trades.",
   "plan": {
-    "table": "Requirements for demolition and abatement trades, per published guidance",
+    "table": "Requirements for demolition and abatement trades, per Slivka's 2018 IRMI guidance",
     "internal_links": [
       "/reports/contractors-pollution-liability/",
       "/reports/closeout-completed-operations/",
@@ -39,11 +39,10 @@
       "/reports/lower-tier-trades-compliance/"
     ],
     "external_links": [
-      "https://www.assuredpartners.com/blog/detail/bid/639/construction/the-ins-and-outs-of-contractors-professional-pollution-liability-coverage",
-      "https://premiergroup.ca/assets/FactSheet-Claims-Examples-Contractors-Pollution-Liability-Project-Specific.pdf",
       "https://www.irmi.com/articles/expert-commentary/contractors-pollution-liability-update",
-      "https://www.propertycasualty360.com/fcs/2016/05/31/asbestos-abatement-exposures/",
-      "https://foundation.sdsu.edu/pdf/purchasing_exhibit6.pdf"
+      "https://premiergroup.ca/assets/FactSheet-Claims-Examples-Contractors-Pollution-Liability-Project-Specific.pdf",
+      "https://roughnotes.com/addressing-contractors-pollution-liability-risks/",
+      "https://roughnotes.com/opportunities-contractors-pollution-liability/"
     ]
   }
 }

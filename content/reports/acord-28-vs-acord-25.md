@@ -5,7 +5,7 @@
   "question": "What is the difference between an ACORD 28 evidence of commercial property insurance and an ACORD 25 certificate of liability insurance, and when does a GC need each one?",
   "description": "A COI Journal analyst brief on ACORD 28 versus ACORD 25: what each form proves, who it's for, the no-rights disclaimer and when a GC needs each.",
   "dek": "Lenders ask for an ACORD 28. GCs ask for an ACORD 25. The two forms look alike, carry similar disclaimers and answer different questions, so collecting the wrong one leaves a gap in the file.",
-  "answer": "An ACORD 25 certifies liability coverage, such as general liability, auto, umbrella and workers comp. An ACORD 28 gives evidence of commercial property insurance to parties with a financial interest in the property, usually lenders. Both are issued for information only and confer no rights. A GC checking a trade's liability coverage needs the ACORD 25.",
+  "answer": "An ACORD 25 certifies commercial liability coverage, per IA Magazine. An ACORD 28 gives evidence of commercial property insurance to parties with a financial interest in the property, usually lenders. Both are issued for information only and confer no rights. A GC checking a trade's liability coverage needs the ACORD 25.",
   "kind": "Analyst brief",
   "number": "R-59",
   "date": "2027-01-04T06:30:00-05:00",
@@ -27,7 +27,7 @@
     },
     {
       "q": "What is an ACORD 25?",
-      "a": "The ACORD 25 is the Certificate of Liability Insurance. IA Magazine's William Jones writes that the ACORD 25 is used to certify commercial liability coverage. It lists policies such as general liability, auto, umbrella and workers comp, with limits and dates. It is the form GCs collect from trades to check a subcontract's insurance requirements."
+      "a": "The ACORD 25 is the Certificate of Liability Insurance. IA Magazine's William Jones writes that the ACORD 25 is used to certify commercial liability coverage. It is the form GCs typically collect from trades to check a subcontract's insurance requirements."
     },
     {
       "q": "Does an ACORD 28 give the holder any rights?",
@@ -83,14 +83,14 @@ Table: ACORD 25 and ACORD 28 compared
 | | ACORD 25 | ACORD 28 |
 |---|---|---|
 | Name | Certificate of Liability Insurance | Evidence of Commercial Property Insurance |
-| Covers | General liability, auto, umbrella, workers comp | Commercial property |
-| Typical holder | GC, owner, other contracting parties | Lender, mortgagee, loss payee |
+| Covers | Commercial liability coverage | Commercial property |
+| Typical holder | Party checking liability coverage | Mortgagee, loss payee, other lienholder |
 | Holder shown as | Certificate holder | Additional interest |
 | Confers rights | No | No |
 
 ## Does an evidence form give a lender rights?
 
-The form doesn't. ACORD says, "Regardless of the 'Evidence' reference in the title, these forms are Certificates of Insurance," and "they are issued as a matter of information only." Donald Malecki wrote in [Rough Notes in 2007](https://roughnotes.com/rnmagazine/2007/january07/01p046.htm) that they "confer no rights upon the additional interest named therein" and "They are to be used solely to confirm what the policy reflects and nothing more!" ACORD notes that rights such as notice come from the policy: "a property insurance policy obligates the insurer to notify the mortgage holder in the event of policy cancellation."
+The form doesn't. ACORD says, "Regardless of the 'Evidence' reference in the title, these forms are Certificates of Insurance" and "they are issued as a matter of information only." Donald Malecki wrote in [Rough Notes in 2007](https://roughnotes.com/rnmagazine/2007/january07/01p046.htm) that they "confer no rights upon the additional interest named therein" and "They are to be used solely to confirm what the policy reflects and nothing more!" ACORD notes that rights such as notice come from the policy: "a property insurance policy obligates the insurer to notify the mortgage holder in the event of policy cancellation."
 
 ## Have the evidence forms changed?
 

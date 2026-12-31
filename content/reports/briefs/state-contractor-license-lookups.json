@@ -32,7 +32,7 @@
   ],
   "adds": "Compares what five state boards show about bonds and insurance, and what a lookup leaves unproven for a GC.",
   "plan": {
-    "table": "What five state boards say about bonds and insurance, per their public pages",
+    "table": "What four state boards say about bonds and insurance, per their public pages",
     "internal_links": [
       "/reports/prequalification-and-insurance/",
       "/reports/certificate-is-not-coverage/",
@@ -41,12 +41,11 @@
       "/reports/onboarding-a-new-trade/"
     ],
     "external_links": [
-      "https://azroc.gov/before-hire",
+      "https://www.oregon.gov/ccb/pages/licensing.aspx",
       "https://cslb.ca.gov/consumers/hire_a_contractor/finding_the_right_contractor.aspx",
       "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/verify-contractor-tradesperson-business",
       "https://www.oregon.gov/ccb/Pages/Consumer-tools.aspx",
-      "https://www.nvcontractorsboard.com/licensing/bonds/",
-      "https://www.oregon.gov/ccb/pages/licensing.aspx"
+      "https://www.nvcontractorsboard.com/licensing/bonds/"
     ]
   }
 }

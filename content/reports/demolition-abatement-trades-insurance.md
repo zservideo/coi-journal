@@ -4,8 +4,8 @@
   "short": "Demolition and abatement",
   "question": "Which insurance gaps are most common for demolition and asbestos or lead abatement trades, and what should a GC require of them?",
   "description": "A COI Journal white paper on insuring demolition and abatement trades: asbestos and pollution exclusions, contractors pollution liability and GC requirements.",
-  "dek": "Demolition and abatement trades disturb what's hidden in a building. Their general liability policies often exclude exactly what they're likely to find, which is why the requirements for these trades look different.",
-  "answer": "Demolition and abatement trades often carry general liability policies with asbestos, lead, silica and pollution exclusions. When they disturb those materials, the general liability policy may not respond. A GC should require contractors pollution liability without asbestos or lead exclusions for abatement work, a multi-year completed operations period and a copy of the declarations and endorsements.",
+  "dek": "Demolition and abatement trades disturb what's hidden in a building. A general liability policy may exclude exactly what they're likely to find, which is why the requirements for these trades look different.",
+  "answer": "A demolition trade's general liability policy may not respond when the trade disturbs asbestos; one published claim example turned on the policy's asbestos exclusion. IRMI's Jeff Slivka rates demolition high hazard and advises always requiring at least $1,000,000 in contractors pollution liability, including mold, with a five-year completed operations period. Collect the pollution policy, not only a certificate.",
   "kind": "White paper",
   "number": "R-62",
   "date": "2027-01-07T06:30:00-05:00",
@@ -16,38 +16,38 @@
     "completed-operations"
   ],
   "takeaways": [
-    "Gary Semmer of AssuredPartners writes that contractors' general liability policies typically have asbestos, lead, silica, EIFS and absolute pollution exclusions.",
-    "FC&S says an asbestos abatement contractor should not look to the CGL form and expect to find automatic coverage.",
-    "IRMI's Jeff Slivka places demolition in the high hazard column and advises always requiring at least $1,000,000 in contractors pollution liability, including mold, with a five year completed operations period.",
-    "An SDSU Foundation insurance exhibit requires that a pollution policy for asbestos or lead work not contain asbestos or lead exclusions."
+    "A Premier Group claim example describes a demolition and renovation contractor that disturbed asbestos, where the contractor's general liability policy did not cover the loss because of its asbestos exclusion.",
+    "IRMI's Jeff Slivka places demolition in the high hazard column and advises always requiring at least $1,000,000 in contractors pollution liability, including mold, with a five-year completed operations period.",
+    "Slivka wrote in Rough Notes in 2019 that asbestos claims saw the biggest jump among the contractor claims reviewed, mostly from disturbing structures containing asbestos.",
+    "David Dybdahl warns in Rough Notes not to confuse a GL policy with contractors pollution liability insurance."
   ],
   "faq": [
     {
-      "q": "Why is demolition hard to insure under general liability?",
-      "a": "Because demolition disturbs materials the general liability policy excludes. Gary Semmer of AssuredPartners writes that contractors' general liability policies typically have asbestos, lead, silica, synthetic stucco and absolute pollution exclusions. A Premier Group claim example describes a demolition and renovation contractor that disturbed asbestos, where the contractor's general liability policy did not cover the loss because of its asbestos exclusion."
+      "q": "Why do demolition trades need pollution coverage?",
+      "a": "Because demolition disturbs materials a general liability policy may exclude. A Premier Group claim example describes a contractor hired for a demolition and renovation that encountered and disturbed asbestos, where the contractor's general liability policy did not cover the loss on the basis of its asbestos exclusion. IRMI's Jeff Slivka lists demolition among high hazard activities for contractors pollution liability."
     },
     {
-      "q": "Does a general liability policy cover asbestos abatement?",
-      "a": "Generally not. FC&S writes that an abatement contractor should not look to the CGL form and expect to find automatic coverage, pointing to the pollution exclusion. FC&S adds that abatement often involves heavy demolition as well as complex area isolation and air engineering procedures, and that anyone suffering an asbestos related injury will find a way to bring legal action."
+      "q": "How common are asbestos claims against contractors?",
+      "a": "They have grown. Jeff Slivka wrote in Rough Notes in 2019 that in a review of claims from more than 1,200 insured contractors, asbestos saw the biggest jump, with 13 claims in 2016 and 2017, mostly from disturbing structures containing asbestos such as insulation and ceiling or floor tiles. There were none in the prior two years."
     },
     {
-      "q": "What pollution coverage should an abatement trade carry?",
-      "a": "A contractors pollution liability policy written for its work. Jeff Slivka's 2018 IRMI article advises requesting a contractor based program covering pollution arising out of the work to be performed, at least $1,000,000 including mold and bacteria, with a minimum five year completed operations period. He notes some pollution forms still exclude naturally occurring hazardous substances like asbestos."
+      "q": "What pollution coverage should a GC require from a demolition trade?",
+      "a": "A contractors pollution liability policy written for its work. Jeff Slivka's 2018 IRMI article advises requesting a contractor-based program covering pollution arising out of the work to be performed, and for high hazard work, at least $1,000,000 including mold and bacteria, with a minimum five-year completed operations period. He notes some pollution forms still exclude naturally occurring substances like asbestos."
     },
     {
-      "q": "Should the pollution policy exclude asbestos or lead?",
-      "a": "Not for a trade doing that work. A university foundation's environmental contractor exhibit, prepared by Integrated Insurance and Financial Services, says that if services involve lead based paint or asbestos identification or remediation, the contractors pollution liability shall not contain lead based paint or asbestos exclusions. Read the forms list to confirm."
+      "q": "Is a pollution exception on the GL policy the same as CPL?",
+      "a": "No. David Dybdahl writes in Rough Notes, \"Don't confuse a GL policy with CPL insurance.\" He says about a third of producers he surveyed routinely certify job site exceptions to pollution exclusions on the GL policy as CPL insurance, and that some carriers label such endorsements contractors pollution liability. Ask which policy the coverage sits on."
     },
     {
-      "q": "Occurrence or claims made for abatement trades?",
-      "a": "Occurrence where available. FC&S recommends insuring that the contractor and others are covered by an occurrence, not a claims made, asbestos abatement policy. Semmer writes that it is typically recommended to obtain occurrence policies if possible. A claims made policy must stay in force, or carry an extended reporting period, to answer claims made after the job."
+      "q": "Do owners and GCs still waive pollution requirements?",
+      "a": "Less often. Slivka writes that many owners and general contractors will not waive these requirements like before, and that there is a trend toward requiring higher limits than in the past. For high hazard work like demolition, his guidance is to always require the coverage, with no exceptions. Lower hazard trades get more room to negotiate under his chart."
     },
     {
-      "q": "What else should a GC collect from these trades?",
-      "a": "The policy pages, not only a certificate. The same environmental contractor exhibit strongly recommends obtaining a copy of the policy declarations and endorsement page. FC&S also suggests an owner may want its own policy with limits that can't be drawn down by the contractor's other losses. Slivka notes many owners and GCs will not waive these requirements like before."
+      "q": "What should a GC collect as proof?",
+      "a": "The pollution policy and its endorsements, not only a certificate. Dybdahl's warning about GL pollution exceptions certified as CPL means a certificate line alone may not show which policy responds. Ask the trade's broker for the contractors pollution liability declarations and the forms list, and check for asbestos, lead or naturally occurring substance exclusions against the work."
     }
   ],
-  "method": "Based on Jeff Slivka's 2018 IRMI article, FC&S's 2016 article on asbestos abatement exposures, Gary Semmer's 2021 AssuredPartners article, Premier Group's contractors pollution claims fact sheet and an SDSU Foundation environmental contractor insurance exhibit prepared by Integrated Insurance and Financial Services. General information, not legal or insurance advice.",
+  "method": "Based on Jeff Slivka's 2018 IRMI article and 2019 Rough Notes article on contractors pollution liability, David Dybdahl's 2019 Rough Notes article and Premier Group's contractors pollution claims fact sheet, read December 31, 2026. General information, not legal or insurance advice.",
   "sources": [
     {
       "title": "Contractors Pollution Liability Update",
@@ -55,56 +55,51 @@
       "publisher": "IRMI"
     },
     {
-      "title": "Asbestos Abatement Exposures",
-      "url": "https://www.propertycasualty360.com/fcs/2016/05/31/asbestos-abatement-exposures/",
-      "publisher": "FC&S"
-    },
-    {
-      "title": "The Ins and Outs of Contractors Professional & Pollution Liability Coverage",
-      "url": "https://www.assuredpartners.com/blog/detail/bid/639/construction/the-ins-and-outs-of-contractors-professional-pollution-liability-coverage",
-      "publisher": "AssuredPartners"
-    },
-    {
       "title": "Contractors Pollution Liability, Project Specific: Claims Examples",
       "url": "https://premiergroup.ca/assets/FactSheet-Claims-Examples-Contractors-Pollution-Liability-Project-Specific.pdf",
       "publisher": "Premier Group"
     },
     {
-      "title": "Exhibit 6: Insurance Requirements for Environmental Contractors and/or Consultants",
-      "url": "https://foundation.sdsu.edu/pdf/purchasing_exhibit6.pdf",
-      "publisher": "SDSU Foundation"
+      "title": "Addressing Contractors Pollution Liability Risks",
+      "url": "https://roughnotes.com/addressing-contractors-pollution-liability-risks/",
+      "publisher": "Rough Notes"
+    },
+    {
+      "title": "Opportunities in Contractors Pollution Liability",
+      "url": "https://roughnotes.com/opportunities-contractors-pollution-liability/",
+      "publisher": "Rough Notes"
     }
   ]
 }
 ---
 ## Why do demolition and abatement trades need different requirements?
 
-Demolition and abatement trades disturb what's hidden in a building, and their policies often exclude it. Gary Semmer of [AssuredPartners](https://www.assuredpartners.com/blog/detail/bid/639/construction/the-ins-and-outs-of-contractors-professional-pollution-liability-coverage) writes that contractors' policies "typically have asbestos, lead, silica, synthetic stucco (EFIS/DEFS) and absolute pollution exclusions," and that standard forms "contain Professional Liability and Pollution Liability 'exclusions or restrictions' that negate coverage." Our white paper on [contractors pollution liability](/reports/contractors-pollution-liability/) covers the wider pollution gap.
+Demolition and abatement trades disturb what's hidden in a building. Jeff Slivka's [2018 IRMI article](https://www.irmi.com/articles/expert-commentary/contractors-pollution-liability-update) puts demolition in the high hazard column and advises: "Always require $1,000,000 minimum in CPL insurance (inclusive of mold/bacteria coverage). No exceptions." Our white paper on [contractors pollution liability](/reports/contractors-pollution-liability/) covers the wider pollution gap.
 
 ## What happens when a demolition trade finds asbestos?
 
-The general liability policy may sit out. A [Premier Group claims fact sheet](https://premiergroup.ca/assets/FactSheet-Claims-Examples-Contractors-Pollution-Liability-Project-Specific.pdf) describes a case where "A contractor was hired to perform a demolition/renovation to a building. During the work, the contractor encountered and disturbed asbestos," and "The contractor's CGL did not cover this loss on the basis of the Asbestos exclusion." Jeff Slivka's [2018 IRMI article](https://www.irmi.com/articles/expert-commentary/contractors-pollution-liability-update) describes a subcontractor hired "to excavate and remove fill material from the job site" that "exposed third parties to asbestos, and they also exposed their own workforce."
+The general liability policy may sit out. A [Premier Group claims fact sheet](https://premiergroup.ca/assets/FactSheet-Claims-Examples-Contractors-Pollution-Liability-Project-Specific.pdf) describes a case where "A contractor was hired to perform a demolition/renovation to a building. During the work, the contractor encountered and disturbed asbestos," and "The contractor's CGL did not cover this loss on the basis of the Asbestos exclusion." Slivka's IRMI article also describes a subcontractor hired "to excavate and remove fill material from the job site" that "exposed third parties to asbestos, and they also exposed their own workforce."
 
-## What does FC&S say about abatement coverage?
+## How common are asbestos claims?
 
-Don't expect it from general liability. [FC&S](https://www.propertycasualty360.com/fcs/2016/05/31/asbestos-abatement-exposures/) writes that abatement "often involves heavy demolition as well as complex area isolation and air engineering procedures," and that the contractor "should not look to the CGL form and expect to find automatic coverage." It recommends making sure "the contractor and others are covered by an occurrence, and not a claims made, asbestos abatement policy."
+Growing. Writing in [Rough Notes in 2019](https://roughnotes.com/addressing-contractors-pollution-liability-risks/), Slivka reported that "Asbestos (in/on product or naturally occurring) has seen the biggest jump. In 2016 and 2017, there were 13 such claims, mostly involving the disturbance of structures containing asbestos," and "There were no claims involving asbestos in the prior two years."
 
-Table: Requirements for demolition and abatement trades, per published guidance
-| Requirement | Guidance | Source |
-|---|---|---|
-| Contractors pollution liability | At least $1,000,000, including mold and bacteria | Slivka, IRMI 2018 |
-| Completed operations period | Minimum 5 years | Slivka, IRMI 2018 |
-| Asbestos and lead exclusions | None on the pollution policy for that work | SDSU Foundation exhibit |
-| Policy form | Occurrence where possible | FC&S 2016; Semmer 2021 |
-| Evidence | Declarations and endorsement pages | SDSU Foundation exhibit |
+Table: Requirements for demolition and abatement trades, per Slivka's 2018 IRMI guidance
+| Requirement | Guidance for high hazard work |
+|---|---|
+| Contractors pollution liability | At least $1,000,000, including mold and bacteria |
+| Exceptions | None |
+| Completed operations period | Minimum 5 years |
+| Program type | Contractor-based, for pollution arising out of the work |
+| Forms to watch | Exclusions for naturally occurring hazardous substances |
 
-## Which pollution forms fall short?
+## Which coverage falls short?
 
-Some still exclude what abatement trades handle. Slivka writes that "some CPL policy forms still exclude NOHS today," meaning "Naturally occurring hazardous substances (NOHS) such as asbestos, mercury, silica, arsenic, radon, and pyrite." He advises GCs to "Clearly request a contractor-based program (in other words, pollution arising out of the work to be performed)." The [SDSU Foundation exhibit](https://foundation.sdsu.edu/pdf/purchasing_exhibit6.pdf) says that for lead or asbestos work, "the Contractors Pollution Liability shall not contain lead-based paint or asbestos exclusions."
+A general liability pollution exception isn't the same thing. David Dybdahl writes in [Rough Notes](https://roughnotes.com/opportunities-contractors-pollution-liability/), "Don't confuse a GL policy with CPL insurance," noting that some carriers "label the endorsement “contractors pollution liability.”" Slivka adds that "some CPL policy forms still exclude NOHS today," meaning "Naturally occurring hazardous substances (NOHS) such as asbestos, mercury, silica, arsenic, radon, and pyrite."
 
 ## What should a GC put in these subcontracts?
 
-1. **Contractors pollution liability** sized to the job, with no asbestos, lead or NOHS exclusion for the work performed. Slivka: "No exceptions."
-2. **A long tail.** Five years of completed operations, or occurrence form. See [closeout and completed operations](/reports/closeout-completed-operations/).
-3. **The endorsements list.** The exhibit "strongly recommend[s] obtaining a copy of the policy declarations and endorsement page." See [exclusions that gut a trade's coverage](/reports/exclusions-that-gut-trade-coverage/).
-4. **Lower tiers too.** Abatement work can be subcontracted again. See [lower-tier trades](/reports/lower-tier-trades-compliance/).
+1. **Contractors pollution liability** for the work performed. Slivka advises: "Clearly request a contractor-based program (in other words, pollution arising out of the work to be performed)."
+2. **A long tail.** Five years of completed operations for high hazard work. See [closeout and completed operations](/reports/closeout-completed-operations/).
+3. **The policy, not a certificate line.** Check the forms list for asbestos, lead and NOHS exclusions. See [exclusions that gut a trade's coverage](/reports/exclusions-that-gut-trade-coverage/).
+4. **Lower tiers too.** See [lower-tier trades](/reports/lower-tier-trades-compliance/).

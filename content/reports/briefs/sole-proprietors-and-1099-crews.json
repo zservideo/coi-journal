@@ -31,7 +31,7 @@
   ],
   "adds": "Shows how a one-person or 1099 trade's missing coverage can fall on the GC by statute and at premium audit.",
   "plan": {
-    "table": "How four states treat one-person trades and uninsured subs, per state sources",
+    "table": "How three states treat one-person trades and uninsured subs, per state sources",
     "internal_links": [
       "/reports/workers-comp-ghost-policies/",
       "/reports/florida-construction-officer-exemptions/",
@@ -40,13 +40,11 @@
       "/reports/state-contractor-license-lookups/"
     ],
     "external_links": [
-      "https://www.mass.gov/info-details/who-is-covered-by-workers-compensation-insurance",
-      "https://www.wcb.ny.gov/content/main/coverage-requirements-wc/sole-proprietorships.jsp",
-      "https://www.flsenate.gov/Laws/Statutes/2026/440.10",
       "https://oci.georgia.gov/node/5671",
+      "https://www.wcb.ny.gov/content/main/coverage-required-wc.jsp",
+      "https://www.flsenate.gov/Laws/Statutes/2026/440.10",
       "https://www.statefundca.com/policyholder/independent-contractor/employment-status-and-your-audit/",
-      "https://www.irs.gov/taxtopics/tc762",
-      "https://www.labor.ca.gov/employmentstatus/faq/"
+      "https://www.irs.gov/taxtopics/tc762"
     ]
   }
 }

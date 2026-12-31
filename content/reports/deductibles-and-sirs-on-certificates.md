@@ -88,7 +88,7 @@ Table: Deductibles and self-insured retentions compared, per Moultrie and Riggin
 | Effect on limits | Typically erodes the limit | Does not erode the limit |
 | If the trade is insolvent | Claimant still made whole by the insurer | Insurer need not drop down |
 | Additional insured defense | From the outset | Not until the SIR is satisfied |
-| On the certificate | May be shown | Must be divulged |
+| On the certificate | Need not be divulged | Must be divulged |
 
 ## What happens to an additional insured under an SIR?
 
