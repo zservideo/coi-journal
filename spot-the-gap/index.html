@@ -512,7 +512,7 @@ input[aria-invalid=true]{border-color:#B03A2E;box-shadow:0 0 0 1px #B03A2E}</sty
     </table></div>
     <div class="spec-foot"><button type="button" class="btn" data-check>Check my answers</button><span class="result" role="status"></span></div>
   </div></div>
-  <details class="answers"><summary>Answers: 3 of 5 lines fail</summary><ol><li><strong>Completed operations AI.</strong> Ongoing operations only. A leak after turnover isn't covered for you. <a href="/dictionary/completed-operations/">Completed operations, explained</a></li><li><strong>Umbrella.</strong> Nothing shows the umbrella covers you as an additional insured. <a href="/dictionary/additional-insured/">Additional insured, explained</a></li><li><strong>Notice of cancellation.</strong> The certificate makes no promise to tell you if the policy is cancelled. <a href="/dictionary/notice-of-cancellation/">Notice of cancellation, explained</a></li></ol></details>
+  <details class="answers"><summary>Answers: 3 of 5 lines fail</summary><ol><li><strong>Completed operations AI.</strong> Ongoing operations only. A leak after turnover isn't covered for you. <a href="/dictionary/completed-operations/">Completed operations, explained</a></li><li><strong>Umbrella.</strong> Nothing shows the umbrella covers you as an additional insured. <a href="/dictionary/additional-insured/">Additional insured, explained</a></li><li><strong>Notice of cancellation.</strong> The certificate makes no promise to tell you if the policy is canceled. <a href="/dictionary/notice-of-cancellation/">Notice of cancellation, explained</a></li></ol></details>
 </section>
     <p class="disclose">Specimens. Sample data, not real contractors. General information, not legal or insurance advice. New rounds run in The COI Digest. <a href="/digest/">Get it on Tuesdays</a>.</p>
   </article>
@@ -553,7 +553,7 @@ document.querySelectorAll('[data-round]').forEach((round) => {
       if (fails && picked) right++; else if (fails) missed++; else if (picked) wrong++;
     });
     const total = right + missed;
-    round.querySelector('.result').textContent = right === total && !wrong ? 'All ' + total + ' found. Your file is safer than most.' : right + ' of ' + total + ' found' + (wrong ? ', ' + wrong + ' false alarm' + (wrong > 1 ? 's' : '') : '') + '. The answers are below.';
+    round.querySelector('.result').textContent = right === total && !wrong ? 'All ' + total + ' found. Sharp eyes.' : right + ' of ' + total + ' found' + (wrong ? ', ' + wrong + ' false alarm' + (wrong > 1 ? 's' : '') : '') + '. The answers are below.';
     round.querySelector('details').open = true;
   });
 });

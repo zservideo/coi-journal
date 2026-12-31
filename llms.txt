@@ -76,13 +76,13 @@
 
 ## The COI Dictionary
 
-- [Certificate of insurance (COI)](https://coijournal.com/dictionary/certificate-of-insurance/index.md): A one-page summary of a contractor's insurance at the moment it was issued. In construction it is almost always the ACORD 25, the Certificate of Liability Insurance.
-- [Additional insured (AI)](https://coijournal.com/dictionary/additional-insured/index.md): A person or company added to someone else's liability policy, usually the owner and the general contractor on a trade contractor's policy. Status comes from an endorsement, not from the certificate.
-- [Completed operations](https://coijournal.com/dictionary/completed-operations/index.md): Liability for injury or damage that shows up after a contractor's work is finished, such as a leak or a collapse months after turnover. For an additional insured, it usually needs its own endorsement.
+- [Certificate of insurance (COI)](https://coijournal.com/dictionary/certificate-of-insurance/index.md): A one-page summary of a contractor's insurance at the moment it was issued. For liability coverage, the standard form is the ACORD 25, the Certificate of Liability Insurance.
+- [Additional insured (AI)](https://coijournal.com/dictionary/additional-insured/index.md): A person or company added to someone else's liability policy, such as the owner and the general contractor on a trade contractor's policy. Status comes from an endorsement, not from the certificate.
+- [Completed operations](https://coijournal.com/dictionary/completed-operations/index.md): Liability for injury or damage that shows up after a contractor's work is finished, such as a leak or a collapse months after turnover. For an additional insured, it takes an endorsement that reaches completed work, such as CG 20 37.
 - [Primary and noncontributory](https://coijournal.com/dictionary/primary-and-noncontributory/index.md): Wording that makes the contractor's policy pay first for the additional insured, without asking the additional insured's own policy to share the loss.
-- [Waiver of subrogation](https://coijournal.com/dictionary/waiver-of-subrogation/index.md): A promise by the contractor's insurer not to sue you to recover what it paid on a claim. Construction contracts usually require it on general liability, auto and workers' compensation.
+- [Waiver of subrogation](https://coijournal.com/dictionary/waiver-of-subrogation/index.md): A promise by the contractor's insurer not to sue you to recover what it paid on a claim. Construction contracts can require it on general liability, auto and workers' compensation.
 - [Per project aggregate](https://coijournal.com/dictionary/per-project-aggregate/index.md): An endorsement that gives each construction project its own general aggregate limit, so claims on one job can't use up the limit for yours.
-- [Notice of cancellation](https://coijournal.com/dictionary/notice-of-cancellation/index.md): Advance notice that a contractor's policy is being cancelled. The certificate itself doesn't promise to tell you.
+- [Notice of cancellation](https://coijournal.com/dictionary/notice-of-cancellation/index.md): Advance notice that a contractor's policy is being canceled. The certificate itself doesn't promise to tell you.
 
 ## Masthead
 

@@ -10,15 +10,15 @@ Wording that makes the contractor's policy pay first for the additional insured,
 
 ## On the certificate
 
-Usually a line in the description box. The ACORD 25 has no checkbox for it.
+At most a line in the description box. The ACORD 25 has no checkbox for it.
 
 ## What to check
 
 An endorsement such as CG 20 01 that applies when your written contract requires it, on the general liability policy and, if your requirements say so, the umbrella.
 
-## The common gap
+## The gap to watch
 
-The description box says "primary and noncontributory" and no endorsement backs it up, so your own policy ends up sharing the claim.
+The description box says "primary and noncontributory" and no endorsement backs it up, so your own policy may end up sharing the claim.
 
 ## Related
 

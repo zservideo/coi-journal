@@ -1064,7 +1064,7 @@ ${masthead('/')}
   <section class="block" aria-labelledby="dict-h">
     <span class="eyebrow">The COI Dictionary</span>
     <h2 id="dict-h">The words that decide who pays, with the form numbers</h2>
-    <p>Each entry says what the term means, how it shows up on a certificate, what to check and where it usually breaks.</p>
+    <p>Each entry says what the term means, how it shows up on a certificate, what to check and where it can break.</p>
     ${termCards(TERMS)}
   </section>
 
@@ -1230,7 +1230,7 @@ function dictionaryPage(y) {
     <div class="col">
       <span class="eyebrow">The COI Dictionary</span>
       <h1>The words that decide who pays</h1>
-      <p class="dek">One entry per term: what it means, how it shows up on a certificate, what to check and where it usually breaks. Form numbers included.</p>
+      <p class="dek">One entry per term: what it means, how it shows up on a certificate, what to check and where it can break. Form numbers included.</p>
     </div>
     ${termCards(TERMS)}
     <div class="col"><p class="disclose">General information, not legal or insurance advice. Form numbers refer to ISO and ACORD forms; carriers also use their own versions. Ask your broker what your policies actually carry.</p></div>
@@ -1291,7 +1291,7 @@ document.querySelectorAll('[data-round]').forEach((round) => {
       if (fails && picked) right++; else if (fails) missed++; else if (picked) wrong++;
     });
     const total = right + missed;
-    round.querySelector('.result').textContent = right === total && !wrong ? 'All ' + total + ' found. Your file is safer than most.' : right + ' of ' + total + ' found' + (wrong ? ', ' + wrong + ' false alarm' + (wrong > 1 ? 's' : '') : '') + '. The answers are below.';
+    round.querySelector('.result').textContent = right === total && !wrong ? 'All ' + total + ' found. Sharp eyes.' : right + ' of ' + total + ' found' + (wrong ? ', ' + wrong + ' false alarm' + (wrong > 1 ? 's' : '') : '') + '. The answers are below.';
     round.querySelector('details').open = true;
   });
 });
@@ -1364,13 +1364,13 @@ function issuePage(reading, y) {
     body: `  <article class="col art issue">
     <span class="eyebrow">The COI Digest · ${EDITION} · Preview issue</span>
     <h1>The COI Digest, No. 0</h1>
-    <p class="dek">This is what lands in your inbox every Tuesday. Five minutes, four parts. Issue No. 1 goes out with the launch in December.</p>
+    <p class="dek">This is what lands in your inbox every Tuesday. Five minutes, four parts.</p>
     <section class="ipart"><h2 class="eyebrow">1 · Worth Reading</h2>${reading.slice(0, 3).map(pickCard).join('')}<p class="rel"><a href="/worth-reading/">All ${reading.length} picks this week</a></p></section>
     <section class="ipart"><h2 class="eyebrow">2 · The week in COI</h2><ul class="briefs">${reading.slice(3).map((k) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.title)}</a> <span>${esc(k.publisher)}, ${human(k.date)}</span></li>`).join('')}</ul></section>
     <section class="ipart"><h2 class="eyebrow">3 · One term</h2><div class="defbox"><span class="k">${esc(t.term)}</span><p>${esc(t.def)}</p>${t.forms.map((f) => `<span class="formno">${f}</span>`).join('')}</div><p class="rel"><a href="/dictionary/${t.slug}/">Read the full entry</a></p></section>
     <section class="ipart"><h2 class="eyebrow">4 · One gap</h2><p class="lead-in">${esc(r2.insured)} sent a certificate for ${esc(r2.project.toLowerCase())}. ${r2.rows.filter((x) => x[3]).length} of its ${r2.rows.length} lines fail the project's requirements. Can you find them?</p><p class="rel"><a class="btn" href="/spot-the-gap/#r-${r2.slug}">Play this round</a></p></section>
     <section class="ipart"><h2 class="eyebrow">The Number</h2><p class="lead-in"><strong>${esc(n.figure)} ${esc(n.unit)}.</strong> ${esc(n.what)} <a href="${esc(n.source.url)}">${esc(n.source.publisher)}</a>, ${esc(n.source.date)}. Our markup is on the <a href="/#num-h">front page</a>.</p></section>
-    <div class="boxed">${signup('sub-issue', 'digest-issue-0').replace('Get The COI Digest', 'Get No. 1 in December')}</div>
+    <div class="boxed">${signup('sub-issue', 'digest-issue-0')}</div>
   </article>`,
   });
 }
@@ -1587,7 +1587,7 @@ You help a compliance team find gaps between what a project requires and what a 
 ## Inputs you need
 
 1. The project's insurance requirements, per trade (from the subcontract or its insurance exhibit).
-2. The contractor's certificate of insurance, usually ACORD 25.
+2. The contractor's certificate of insurance, such as an ACORD 25.
 3. Every endorsement the requirements call for (additional insured, primary and noncontributory, waiver of subrogation, per project aggregate, completed operations).
 
 If any input is missing, say which, and treat every requirement that depends on it as not yet proven.
@@ -1599,7 +1599,7 @@ If any input is missing, say which, and treat every requirement that depends on 
 - Check ongoing and completed operations separately.
 - The ACORD 25 (2025/12) lets limits shown equal the amount the holder requested. A limit at or above the requirement passes; do not treat it as the policy's ceiling.
 - Check that the named insured is the company that signed the subcontract.
-- Carrier forms that are not ISO forms need a person (usually the broker) to confirm equivalence. Flag them.
+- Carrier forms that are not ISO forms need a person (such as the broker) to confirm equivalence. Flag them.
 - Quote the requirement you are checking. Do not paraphrase contract language into something stronger or weaker.
 
 ## Procedure

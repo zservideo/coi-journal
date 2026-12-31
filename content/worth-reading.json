@@ -1,15 +1,5 @@
 [
   {
-    "title": "Insurance Marketplace Realities 2027: Construction",
-    "url": "https://www.wtwco.com/en-us/insights/2026/10/insurance-marketplace-realities-2027-construction",
-    "publisher": "WTW",
-    "author": "",
-    "date": "2026-10-01",
-    "picked": "2026-11-13",
-    "summary": "WTW's 2027 forecast sees general liability flat to up 10%, auto and umbrella or excess up 5% to 15%, and workers' comp flat to up 5%. Workers' comp stays profitable while auto and excess face severity and nuclear verdicts. Data center megaprojects raise execution risk, and demand for subcontractor default insurance keeps outpacing market growth.",
-    "why": "When excess gets expensive, trades buy less of it. Check umbrella limits against the project requirements at every renewal, not just at award."
-  },
-  {
     "title": "A Better Tech Stack for the Trades",
     "url": "https://suffolktech.com/a-better-tech-stack-for-the-trades/",
     "publisher": "Suffolk Technologies",
@@ -17,7 +7,7 @@
     "date": "2026-11-03",
     "picked": "2026-11-13",
     "summary": "Suffolk's venture arm maps technology for the trades by labor workflow, against a labor gap some put at 600,000 U.S. workers. It notes more than $500 million in recent workforce commitments from large companies and profiles tools for hiring, operations and payment. Suffolk marks its own portfolio companies.",
-    "why": "Insurance compliance shows up on the map under getting paid. On a jobsite it belongs at the start, before a crew walks on."
+    "why": "The map's labor workflow ends at getting paid. Insurance compliance belongs at the start, before a crew walks on."
   },
   {
     "title": "Suffolk to embed AI engineers within construction projects",
@@ -28,16 +18,6 @@
     "picked": "2026-11-13",
     "summary": "Suffolk's Jobsite of the Future program puts AI engineers in project meetings to work on design, schedule and process problems. Early tools spot drawing conflicts, track procurement and deliveries, and run an AI requisition process on a large Midwest project. Suffolk says its data lake holds about 293 terabytes of structured construction data.",
     "why": "Large GCs are wiring AI into project paperwork. Certificates and endorsements are paperwork too, and they need the same rigor about who checks the output."
-  },
-  {
-    "title": "US Construction Industry Update and Market Outlook: Mid-Year 2026",
-    "url": "https://www.ajg.com/news-and-insights/us-construction-industry-update-market-outlook-mid-year-2026/",
-    "publisher": "Gallagher",
-    "author": "",
-    "date": "2026-08-12",
-    "picked": "2026-11-13",
-    "summary": "Gallagher says infrastructure, data center, manufacturing and energy work keep construction busy despite labor shortages and rising claim severity. Its report cites AGC finding over 80% of contractors struggle to fill craft jobs. It puts typical excess liability increases at 5% to 30%, with builders risk renewals mostly flat outside catastrophe zones.",
-    "why": "Short crews mean more new trades and more first-time certificates. That's when gaps slip in."
   },
   {
     "title": "US and Canadian construction insurance are moving apart at the coverage level",
@@ -76,8 +56,8 @@
     "author": "Louise Esola",
     "date": "2026-10-02",
     "picked": "2026-11-09",
-    "summary": "An Illinois appellate court ruled that Mt. Hawley owes Stone Development no indemnity for a carpenter killed on his first day at a Waukegan hotel site, because the policy's employee injury exclusion applied. Stone had no workers' comp in force. The estate holds a $2.65 million agreed judgment; Mt. Hawley paid $250,000 toward it.",
-    "why": "General liability usually excludes the contractor's own employees. If the certificate shows GL but workers' comp isn't active, that injury may have almost nowhere to land."
+    "summary": "An Illinois appellate court ruled that Mt. Hawley owes Stone Development no indemnity for a carpenter killed on his first day at a Waukegan hotel site, because the policy's employee injury exclusion applied. Stone had no workers' comp in force. The estate holds a $2.65 million agreed judgment; Mt. Hawley agreed to pay $250,000 toward it.",
+    "why": "The standard general liability form excludes injury to the contractor's own employees. If the certificate shows GL but workers' comp isn't active, that injury may have almost nowhere to land."
   },
   {
     "title": "Idaho high court revives injured worker's lawsuit against contractor",
@@ -106,7 +86,7 @@
     "author": "Gavin Souter",
     "date": "2026-11-12",
     "picked": "2026-11-09",
-    "summary": "Zurich said its U.S. construction premiums grew 17% in the first nine months of 2026, helped by infrastructure and technology projects. North American property and casualty gross written premiums rose 5% to $18.69 billion while North American rates held flat. Global commercial rates fell 1%, mostly on softer large-property pricing.",
+    "summary": "Zurich said its U.S. construction business grew 17% in the first nine months of 2026, helped by infrastructure and technology projects. North American property and casualty gross written premiums rose 5% to $18.69 billion while North American rates held flat. Global commercial rates fell 1%, mostly on softer large-property pricing.",
     "why": "Big carriers are growing construction books on flat rates. That's room for brokers to push for the endorsements project requirements ask for, not just price."
   }
 ]

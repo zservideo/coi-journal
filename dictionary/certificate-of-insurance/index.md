@@ -6,7 +6,7 @@ Forms: ACORD 25
 
 ## Definition
 
-A one-page summary of a contractor's insurance at the moment it was issued. In construction it is almost always the ACORD 25, the Certificate of Liability Insurance.
+A one-page summary of a contractor's insurance at the moment it was issued. For liability coverage, the standard form is the ACORD 25, the Certificate of Liability Insurance.
 
 ## On the certificate
 
@@ -16,7 +16,7 @@ Policy types, policy numbers, policy dates and limits, the producer (the broker 
 
 That every coverage your project requires is listed, the limits meet the requirement, the dates run through the work, and the insured name matches the contract.
 
-## The common gap
+## The gap to watch
 
 Treating the certificate as the coverage. The ACORD 25 says it is issued as a matter of information only and confers no rights on the certificate holder. Rights come from the policy and its endorsements.
 

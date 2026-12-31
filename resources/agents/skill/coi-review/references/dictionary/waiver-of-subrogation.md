@@ -6,7 +6,7 @@ Forms: CG 24 04, WC 00 03 13
 
 ## Definition
 
-A promise by the contractor's insurer not to sue you to recover what it paid on a claim. Construction contracts usually require it on general liability, auto and workers' compensation.
+A promise by the contractor's insurer not to sue you to recover what it paid on a claim. Construction contracts can require it on general liability, auto and workers' compensation.
 
 ## On the certificate
 
@@ -16,7 +16,7 @@ A "Y" in the SUBR WVD column for each policy that carries it.
 
 An endorsement for each policy your contract names: CG 24 04 or a blanket version for general liability, and WC 00 03 13 or a state form for workers' compensation.
 
-## The common gap
+## The gap to watch
 
 The waiver is on general liability but missing from workers' compensation, the line where an injured worker's claim lands.
 
