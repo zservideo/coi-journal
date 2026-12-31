@@ -1,0 +1,51 @@
+{
+  "slug": "florida-construction-officer-exemptions",
+  "type": "evergreen",
+  "reader": "GC compliance lead or risk manager",
+  "questions": [
+    "How does a Florida construction officer exemption from workers' compensation work, and what does it mean for a GC hiring that trade?"
+  ],
+  "target_keywords": [
+    "Florida construction exemption workers comp",
+    "Florida officer exemption",
+    "certificate of election to be exempt Florida",
+    "Florida 440.10 contractor liability",
+    "Florida workers comp exemption verify"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://brightcoastins.com/blog/florida-workers-comp-requirements-contractors-2026",
+      "title": "Florida Workers Comp for Contractors (Bright Coast)",
+      "notes": "Collected from search results Dec 31, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.greeneinsurance.com/blog/workers-compensation-florida-contractors",
+      "title": "Florida Contractor Workers Comp Requirements (Greene Insurance)",
+      "notes": "Collected from search results Dec 31, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://florin.inc/blog/florida-workers-comp-exemption-construction",
+      "title": "How do I get a Florida workers' comp construction exemption? (Florin)",
+      "notes": "Collected from search results Dec 31, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Explains what a Florida officer exemption covers and why the GC still needs a policy for any crew.",
+  "plan": {
+    "table": "Florida construction officer exemption at a glance, per DFS and Florida Statutes",
+    "internal_links": [
+      "/reports/workers-comp-ghost-policies/",
+      "/reports/lower-tier-trades-compliance/",
+      "/reports/workers-comp-coverage-lookups/",
+      "/reports/reading-a-coi-against-requirements/"
+    ],
+    "external_links": [
+      "https://www.myfloridacfo.com/division/wc/employer/coverage-requirements",
+      "https://www.flsenate.gov/Laws/Statutes/2024/440.02",
+      "https://www.flsenate.gov/Laws/Statutes/2024/440.05",
+      "https://myfloridacfo.com/division/wc/employer//exemptions/",
+      "https://www.flsenate.gov/Laws/Statutes/2024/440.10",
+      "https://Myfloridacfo.Com/docs-sf/workers-compensation-libraries/workers-comp-documents/brochures-and-guides/important-workers'-compensation-information-for-contractors.pdf",
+      "https://m.flsenate.gov/Statutes/440.107"
+    ]
+  }
+}

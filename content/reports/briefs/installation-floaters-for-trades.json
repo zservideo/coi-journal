@@ -1,0 +1,51 @@
+{
+  "slug": "installation-floaters-for-trades",
+  "type": "evergreen",
+  "reader": "GC compliance lead or risk manager",
+  "questions": [
+    "What does an installation floater cover for a trade contractor, how does it differ from builders risk, and when should a GC ask a trade to carry one?"
+  ],
+  "target_keywords": [
+    "installation floater",
+    "installation floater vs builders risk",
+    "inland marine for contractors",
+    "installation floater subcontractor",
+    "contractors equipment floater"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://procore.com/library/installation-floater",
+      "title": "Installation Floater (Procore)",
+      "notes": "Collected from search results Dec 31, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.senecainsurance.com/?p=9368",
+      "title": "Builder's Risk vs. Installation Floaters (Seneca Insurance)",
+      "notes": "Collected from search results Dec 31, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://propertycasualty360.com/fcs/2016/01/25/installation-floater-or-builders-risk",
+      "title": "Installation Floater or Builders Risk? (FC&S)",
+      "notes": "Collected from search results Dec 31, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Explains when a GC should require a trade's installation floater and how to see proof of it.",
+  "plan": {
+    "table": "Installation floater, builders risk and contractors equipment compared, per the sources cited",
+    "internal_links": [
+      "/reports/builders-risk-who-carries-it/",
+      "/reports/subcontract-insurance-requirements/",
+      "/reports/acord-28-vs-acord-25/",
+      "/reports/reading-a-coi-against-requirements/"
+    ],
+    "external_links": [
+      "https://www.propertycasualty360.com/fcs/2014/07/22/installation-floaters/",
+      "https://roughnotes.com/rnmagazine/2007/may07/05p080.htm",
+      "https://www.irmi.com/term/insurance-definitions/installation-floater",
+      "https://www.travelers.com/business-insurance/inland-marine/construction/installation",
+      "https://www.thehartford.com/inland-marine-insurance/contractors-equipment",
+      "https://blog.central-insurance.com/installation-floater-vs-builders-risk/",
+      "https://acord.org/docs/default-source/forms/acordcertificatesfaq"
+    ]
+  }
+}

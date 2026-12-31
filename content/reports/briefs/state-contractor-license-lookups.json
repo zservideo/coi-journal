@@ -1,0 +1,52 @@
+{
+  "slug": "state-contractor-license-lookups",
+  "type": "evergreen",
+  "reader": "GC compliance lead or risk manager",
+  "questions": [
+    "What can a GC learn about a trade contractor's license bond and insurance from a state licensing board lookup, and what does the lookup leave unproven?"
+  ],
+  "target_keywords": [
+    "contractor license lookup by state",
+    "verify contractor license bond insurance",
+    "CSLB license check workers comp",
+    "contractor license bond amount",
+    "Oregon CCB license lookup",
+    "Washington L&I verify contractor"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://finturf.com/blog/how-to-check-if-contractor-is-licensed-and-insured/",
+      "title": "How General Contractors Verify Subs Are Licensed and Insured? (Finturf)",
+      "notes": "Collected from search results Dec 31, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.palmettosurety.com/2025/02/how-to-search-contractor-license/",
+      "title": "How to Search Contractor License (Palmetto Surety)",
+      "notes": "Collected from search results Dec 31, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.blockrenovation.com/guides/contractors/how-to-do-a-contractor-license-check",
+      "title": "How to Do a Contractor License Check? (Block Renovation)",
+      "notes": "Collected from search results Dec 31, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Compares what five state boards show about bonds and insurance, and what a lookup leaves unproven for a GC.",
+  "plan": {
+    "table": "What five state boards say about bonds and insurance, per their public pages",
+    "internal_links": [
+      "/reports/prequalification-and-insurance/",
+      "/reports/certificate-is-not-coverage/",
+      "/reports/surety-bonds-versus-insurance/",
+      "/reports/workers-comp-coverage-lookups/",
+      "/reports/onboarding-a-new-trade/"
+    ],
+    "external_links": [
+      "https://azroc.gov/before-hire",
+      "https://cslb.ca.gov/consumers/hire_a_contractor/finding_the_right_contractor.aspx",
+      "https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/verify-contractor-tradesperson-business",
+      "https://www.oregon.gov/ccb/Pages/Consumer-tools.aspx",
+      "https://www.nvcontractorsboard.com/licensing/bonds/",
+      "https://www.oregon.gov/ccb/pages/licensing.aspx"
+    ]
+  }
+}
