@@ -27,7 +27,7 @@
     },
     {
       "q": "Can the GC be liable for an uninsured trade's workers?",
-      "a": "In many states, yes. Florida section 440.10 says that when a contractor sublets work, the contractor shall be liable for, and shall secure, compensation to the subcontractor's employees. Georgia's insurance commissioner quotes OCGA 34-9-8, under which a contractor shall be liable for compensation to any employee injured while in the employ of its subcontractors. Massachusetts warns general contractors they can be held liable too."
+      "a": "In many states, yes. Florida section 440.10 says that when a contractor sublets work, the contractor shall be liable for, and shall secure, compensation to the subcontractor's employees. Georgia's insurance commissioner quotes OCGA 34-9-8, under which a contractor shall be liable for compensation to any employee injured while in the employ of its subcontractors. Rules and exceptions differ by state, so check the state where the work is done."
     },
     {
       "q": "What happens at the GC's premium audit?",
@@ -35,7 +35,7 @@
     },
     {
       "q": "Does paying a worker on a 1099 make them an independent contractor?",
-      "a": "No. The IRS says the general rule turns on whether the business has a right to direct and control what work is accomplished and how the work is done. Massachusetts says workers are presumed to be employees under its ABC test, and California's labor agency says its ABC test starts with an assumption that all workers are employees. The tax form doesn't decide status."
+      "a": "No. For federal employment tax purposes, the IRS says the usual common law rules determine whether a worker is an independent contractor or an employee, looking at behavioral control, financial control and the relationship of the parties. State workers comp and labor laws can apply their own tests. California's State Fund, for one, treats unlicensed workers doing licensed work as employees."
     },
     {
       "q": "What about unlicensed one-person trades in California?",
@@ -46,11 +46,11 @@
       "a": "Proof that matches the crew. Collect a workers comp certificate if the trade has any workers, or the state's exemption or a signed statement that no one else will work if it doesn't. Georgia's insurance commissioner says it is very crucial that the information on the certificate is verified to make sure there is coverage. Recheck whenever the crew changes."
     }
   ],
-  "method": "Based on pages from the New York State Workers' Compensation Board, the Georgia Office of Commissioner of Insurance and Safety Fire, Mass.gov, California's State Compensation Insurance Fund and Labor and Workforce Development Agency, the IRS, and section 440.10 of the 2026 Florida Statutes, read December 31, 2026. Worker status is a question of fact under each state's law. General information, not legal advice.",
+  "method": "Based on pages from the New York State Workers' Compensation Board, the Georgia Office of Commissioner of Insurance and Safety Fire, California's State Compensation Insurance Fund, the IRS, and section 440.10 of the 2026 Florida Statutes, read December 31, 2026. Worker status depends on each state's law. General information, not legal advice.",
   "sources": [
     {
-      "title": "Sole Proprietorships: Is Workers' Compensation Coverage Required?",
-      "url": "https://www.wcb.ny.gov/content/main/coverage-requirements-wc/sole-proprietorships.jsp",
+      "title": "Workers' Compensation Coverage Requirements",
+      "url": "https://www.wcb.ny.gov/content/main/coverage-required-wc.jsp",
       "publisher": "New York State Workers' Compensation Board"
     },
     {
@@ -64,11 +64,6 @@
       "publisher": "Georgia Office of Commissioner of Insurance and Safety Fire"
     },
     {
-      "title": "Who is covered by workers' compensation insurance",
-      "url": "https://www.mass.gov/info-details/who-is-covered-by-workers-compensation-insurance",
-      "publisher": "Commonwealth of Massachusetts"
-    },
-    {
       "title": "Employment Status and Your Audit",
       "url": "https://www.statefundca.com/policyholder/independent-contractor/employment-status-and-your-audit/",
       "publisher": "State Compensation Insurance Fund"
@@ -77,34 +72,28 @@
       "title": "Topic no. 762, Independent contractor vs. employee",
       "url": "https://www.irs.gov/taxtopics/tc762",
       "publisher": "Internal Revenue Service"
-    },
-    {
-      "title": "FAQ: Employment status (AB 5)",
-      "url": "https://www.labor.ca.gov/employmentstatus/faq/",
-      "publisher": "California Labor and Workforce Development Agency"
     }
   ]
 }
 ---
 ## Why do one-person trades create risk for the GC?
 
-Because the trade's gap can become the GC's. [Mass.gov](https://www.mass.gov/info-details/who-is-covered-by-workers-compensation-insurance) says "General contractors have legitimate concerns about whether subcontractors have workers' compensation insurance," "as they can be held liable for claims against them by a subcontractor or their employees." Our report on [workers comp ghost policies](/reports/workers-comp-ghost-policies/) covers a related document that often comes from a one-person trade.
+Because the trade's gap can become the GC's. [Georgia's insurance commissioner](https://oci.georgia.gov/node/5671) warns contractors that "At audit, your insurance company will be looking to confirm that your subcontractors had coverage." Florida's statute goes further and makes the contractor liable for an uninsured sub's workers. Our report on [workers comp ghost policies](/reports/workers-comp-ghost-policies/) covers a related document that often comes from a one-person trade.
 
 ## When does a sole proprietor need coverage?
 
-When there are workers. New York's [Workers' Compensation Board](https://www.wcb.ny.gov/content/main/coverage-requirements-wc/sole-proprietorships.jsp) says "Workers' compensation coverage is not required for a sole proprietor who does not have employees," but "a sole proprietor may voluntarily cover themselves under a workers' compensation policy." It adds that "Workers' compensation coverage is required for sole proprietors with employees, including part-time employees." Florida uses a separate [officer exemption](/reports/florida-construction-officer-exemptions/) for corporations.
+When there are workers. New York's [Workers' Compensation Board](https://www.wcb.ny.gov/content/main/coverage-required-wc.jsp) says "Workers' compensation coverage is not required for a sole proprietor who does not have employees," but "a sole proprietor may voluntarily cover themselves under a workers' compensation policy." It adds that "Workers' compensation coverage is required for sole proprietors with employees, including part-time employees." Florida uses a separate [officer exemption](/reports/florida-construction-officer-exemptions/) for corporations.
 
 ## Who pays when a sub's workers are uninsured?
 
 Statutes in several states point at the contractor. [Florida section 440.10](https://www.flsenate.gov/Laws/Statutes/2026/440.10) says the contractor "shall be liable for, and shall secure, the payment of compensation to all such employees," and "A contractor shall require a subcontractor to provide evidence of workers' compensation insurance." [Georgia's insurance commissioner](https://oci.georgia.gov/node/5671) cites OCGA 34-9-8, under which a contractor "shall be liable for compensation to any employee injured while in the employ of any of his subcontractors."
 
-Table: How four states treat one-person trades and uninsured subs, per state sources
+Table: How three states treat one-person trades and uninsured subs, per state sources
 | State | Sole proprietor without employees | Uninsured sub's workers | Source |
 |---|---|---|---|
 | New York | Coverage not required; may elect it | Not covered in source | NY WCB |
 | Florida | Officer exemption for corporations | Contractor liable | s. 440.10 |
 | Georgia | Not covered in source | Contractor liable | Georgia OCI |
-| Massachusetts | Not covered in source | GC can be held liable | Mass.gov |
 
 ## How does the premium audit catch it?
 
@@ -112,7 +101,7 @@ By looking for certificates. Georgia says "At audit, your insurance company will
 
 ## Does a 1099 settle whether someone is an employee?
 
-No. The [IRS](https://www.irs.gov/taxtopics/tc762) looks at whether "the business has a right to direct and control what work is accomplished and how the work is done." Massachusetts says that under its ABC test "workers are presumed to be employees." California's [labor agency](https://www.labor.ca.gov/employmentstatus/faq/) says "The ABC test starts with an assumption that all workers are employees," with a construction subcontract exception subject to conditions.
+No. The [IRS](https://www.irs.gov/taxtopics/tc762) says "the usual common law rules are applicable to determine if a worker is an independent contractor or an employee," and that the evidence falls into "three categories – behavioral control, financial control, and relationship of the parties." State workers comp rules can differ. California's State Fund says "Unlicensed individuals who perform work requiring a contractor license are employees for workers' compensation purposes."
 
 ## What should a GC collect?
 
