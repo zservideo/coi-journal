@@ -10,7 +10,7 @@ By COI Journal News Staff. November 13, 2026. Docket COIJ-26-0024. Published by 
 
 - BCS, a COI tracking vendor, estimates manual tracking costs $36,400 a year: 20 hours a week, 52 weeks, at $35 an hour.
 - It is a self-reported vendor estimate and measures labor only.
-- It leaves out the costs that are hardest to see: claims that land on the GC's policy, deductibles, premium increases and project delays.
+- BCS says the figure doesn't include the cost of a missed expiration, a delayed project, or a liability gap discovered after an incident.
 - Build your own number from your trades, your jobs, your hours and one honest look at your last uncovered claim.
 
 ## The estimate
@@ -27,11 +27,10 @@ It's the only published figure we found that shows its arithmetic, which is why 
 
 ## What it leaves out
 
-The costs that matter most don't show up in a time sheet.
+BCS itself says the figure "doesn't include the cost of a missed expiration, a delayed project, or a liability gap discovered after an incident." Those are costs to estimate for your own company:
 
 - **Claims.** A trade's uninsured or underinsured loss that lands on the GC's policy. See [When coverage lapses mid-project](https://coijournal.com/reports/coverage-lapse-mid-project/).
 - **Deductibles and retentions** the GC pays on those claims.
-- **Premium.** A worse loss history can mean a costlier renewal.
 - **Delay.** Work stopped while a trade fixes its coverage.
 - **Owner exposure.** Contract claims from an owner whose requirements weren't met.
 

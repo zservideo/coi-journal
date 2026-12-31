@@ -2,7 +2,7 @@
 
 Analyst brief R-44, COI Journal Resource Center. A scheduled endorsement names you. A blanket endorsement names a rule, and whether you meet it depends on paperwork that sits outside the policy. Here's what that means for a GC.
 
-A scheduled endorsement, such as ISO's CG 20 10, names the additional insured on the form. A blanket endorsement, such as CG 20 33, adds anyone the trade agreed in writing to add. Blanket forms are faster, but coverage depends on a signed contract that meets the form's wording, which nobody tests until a claim.
+A scheduled endorsement, such as CG 20 10, names the additional insured. A blanket endorsement, such as CG 20 33, adds anyone the trade agreed in writing to add. Blanket forms save naming each party, but coverage depends on a contract that meets the form's wording, which IRMI notes you don't know passes muster until a claim is tendered.
 
 Question: What is the difference between a blanket and a scheduled additional insured endorsement, and which one should a GC accept from a trade?
 
@@ -12,17 +12,17 @@ By COI Journal News Staff. December 14, 2026. Docket COIJ-26-0045. Published by 
 
 - A scheduled endorsement names the additional insured on the form. A blanket, or automatic, endorsement adds anyone the named insured agreed in writing to add.
 - Blanket coverage rests on documents outside the endorsement: the contract, its signatures and its timing. Courts have read 'executed' to mean a signed writing.
-- ISO's CG 20 33 has been read to require a direct written contract with the named insured. An owner with no contract with the trade can fall outside it. CG 20 38 was written to reach those other parties.
+- CG 20 33 requires a written contract between the additional insured and the named insured, per Insurance Journal. An owner with no contract with the trade can fall outside it. CG 20 38 extends status to other parties the contract requires the trade to add.
 - A certificate that says 'blanket additional insured' proves nothing on its own. Ask for the endorsement and keep the signed subcontract that triggers it.
 
 ## Why does the type of additional insured endorsement matter?
 
-Additional insured status is the main way a GC moves a trade's risk onto the trade's policy. Our [explainer on additional insured endorsements](https://coijournal.com/reports/additional-insured-endorsements/) covers what the status does. This brief covers how a trade's policy grants it, because the two common routes prove different things.
+Additional insured status is one of the ways a GC moves a trade's risk onto the trade's policy. Our [explainer on additional insured endorsements](https://coijournal.com/reports/additional-insured-endorsements/) covers what the status does. This brief covers how a trade's policy grants it, because the two common routes prove different things.
 
 ## What is the difference between blanket and scheduled?
 
 - **Scheduled.** The endorsement names you. ISO's CG 20 10 is, per [Dwight Kealy in Insurance Journal](https://www.insurancejournal.com/magazines/mag-features/2015/06/15/371046.htm), the most common additional insured form for contractors. The insurer issues one for each named party.
-- **Blanket, or automatic.** The endorsement names a rule: anyone the named insured agreed in writing to add. ISO's contractor version is CG 20 33. Agencies can usually provide it without asking the carrier, so it moves faster.
+- **Blanket, or automatic.** The endorsement names a rule: anyone the named insured agreed in writing to add. ISO's contractor version is CG 20 33. Per Kealy, agencies can often send blanket endorsements without requesting permission from the carrier, which often makes them quicker to process.
 
 *Scheduled versus blanket additional insured endorsements*
 | | Scheduled | Blanket (automatic) |
@@ -35,11 +35,11 @@ Additional insured status is the main way a GC moves a trade's risk onto the tra
 
 ## What triggers a blanket endorsement?
 
-Usually a written contract, and often one executed before the loss. Per [Craig Stanovich's IRMI commentary](https://www.irmi.com/articles/expert-commentary/additional-insured-status-automatic-or-wet-blanket), the coverage depends on documents outside the endorsement, and "you don't know if these extrinsic documents pass muster until the additional insured tenders a claim." [Gregory Podolak's IRMI article](https://www.irmi.com/articles/expert-commentary/making-your-bed-blanket-additional-insured-endorsements-and-the-underlying-agreement) recommends a fully executed written contract with the named insured whenever a party expects to be added.
+A written contract, and under some forms one executed before the loss. Per [Craig Stanovich's IRMI commentary](https://www.irmi.com/articles/expert-commentary/additional-insured-status-automatic-or-wet-blanket), the coverage depends on documents outside the endorsement, and "you don't know if these extrinsic documents pass muster until the additional insured tenders a claim." [Gregory Podolak's IRMI article](https://www.irmi.com/articles/expert-commentary/making-your-bed-blanket-additional-insured-endorsements-and-the-underlying-agreement) recommends a fully executed written contract with the named insured whenever a party expects to be added.
 
 ## Who does a blanket endorsement leave out?
 
-Often the owner. CG 20 33 has been read to require a direct written contract between the trade and the additional insured. On a typical job, the owner contracts with the GC and the GC contracts with the trade, so the owner has no contract with the trade at all. ISO's CG 20 38 was written for that case: it extends status to other parties the contract requires the trade to add. [Sonoma County's contract guide](https://sonomacounty.gov/administrative-support-and-fiscal-services/human-resources/divisions-and-units/liability-and-insurance/insurance/help-and-support/contract-insurance-requirements-reference-guide/additional-insured-endorsements) also warns that proprietary blanket forms are often narrower than ISO's.
+Sometimes the owner. Per Kealy, CG 20 33 requires a written contract between the additional insured and the named insured. Where the owner contracts with the GC and the GC contracts with the trade, the owner has no contract with the trade at all. ISO's CG 20 38 was written for that case: it extends status to other parties the contract requires the trade to add. [Sonoma County's contract guide](https://sonomacounty.gov/administrative-support-and-fiscal-services/human-resources/divisions-and-units/liability-and-insurance/insurance/help-and-support/contract-insurance-requirements-reference-guide/additional-insured-endorsements) notes many blanket endorsements are insurer proprietary forms whose language may or may not be similar to ISO's, and each must be evaluated.
 
 ## What should a GC ask for?
 
@@ -52,23 +52,23 @@ Often the owner. CG 20 33 has been read to require a direct written contract bet
 
 ### What is a blanket additional insured endorsement?
 
-A blanket, or automatic, additional insured endorsement adds any person or organization the named insured has agreed in a written contract to add, without naming them on the form. ISO's version for contractors is CG 20 33. Many insurers use their own proprietary blanket forms instead, which Sonoma County's contract guide warns are often narrower than ISO's.
+A blanket, or automatic, additional insured endorsement adds any person or organization the named insured has agreed in a written contract to add, without naming them on the form. ISO's version for contractors is CG 20 33. Sonoma County's contract guide notes many blanket endorsements are insurer proprietary forms whose language may or may not be similar to ISO's, so each must be evaluated.
 
 ### What is a scheduled additional insured endorsement?
 
-A scheduled endorsement names the additional insured in its schedule. ISO's CG 20 10 is the common ongoing operations form, and Sonoma County's guide lists the 04 13 editions of CG 20 10 and CG 20 37 for completed operations. The insurer has to issue it for each named party, so it takes longer, but there's no question who is covered.
+A scheduled endorsement names the additional insured in its schedule. ISO's CG 20 10 is the most common additional insured form for contractors, per Insurance Journal, and Sonoma County's guide lists the 04 13 editions of CG 20 10 and CG 20 37 for completed operations. The insurer has to issue it for each named party, so it takes longer, but there's no question who is covered.
 
 ### Does a blanket endorsement need a signed contract?
 
-Usually. ISO-style blanket forms require that the named insured agreed in writing to add the party, and many add that the contract must be executed before the loss. IRMI commentary reports a Massachusetts appeals court read 'executed' as a written, signed agreement. A handshake or an unsigned purchase order is a weak foundation.
+Usually. ISO-style blanket forms require that the named insured agreed in writing to add the party, and some also require the contract to be executed before the loss. IRMI commentary reports a Massachusetts appeals court read 'executed' as a written, signed agreement. IRMI's Podolak recommends a fully executed written contract with the named insured.
 
 ### Can a blanket endorsement cover the project owner?
 
-It depends on the wording. CG 20 33 has been read to require a direct written contract between the trade and the additional insured, and owners rarely sign contracts with trades. IRMI reports an Illinois appeals court took that view in 2011. ISO's CG 20 38 extends status to other parties the contract requires the trade to add.
+It depends on the wording. CG 20 33 requires a written contract between the trade and the additional insured, per Insurance Journal, and an owner that contracts only with the GC has none with the trade. IRMI reports an Illinois appeals court read similar wording as requiring a direct written agreement in 2011. ISO's CG 20 38 extends status to other parties the contract requires the trade to add.
 
 ### Is a certificate that says blanket additional insured enough?
 
-No. The ACORD 25 says it confers no rights on the holder, and IRMI commentary describes a Rhode Island case where a certificate noting a blanket endorsement didn't establish additional insured status. Ask for the endorsement itself, confirm its wording reaches you and the owner, and keep the signed subcontract in the same file.
+No. The ACORD 25 says it confers no rights on the holder, and IRMI's Podolak notes certificates exist for informational purposes and do not, on their own, confer additional insured status. Ask for the endorsement itself, confirm its wording reaches you and the owner, and keep the signed subcontract in the same file.
 
 ## How we wrote this
 

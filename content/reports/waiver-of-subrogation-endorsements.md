@@ -4,8 +4,8 @@
   "short": "Waivers of subrogation",
   "question": "What is a waiver of subrogation endorsement, why do GCs require one from trade contractors, and how do you confirm it is on the policy?",
   "description": "A COI Journal analyst brief on waivers of subrogation: the ISO CG 24 04 and NCCI WC 00 03 13 endorsements, what they do and don't do, and how GCs confirm them.",
-  "dek": "After a loss, an insurer that pays a claim can step into its insured's shoes and sue whoever caused it. On a jobsite, that someone is often the GC. A waiver of subrogation stops that, but only if the right endorsement is on the right policy.",
-  "answer": "A waiver of subrogation endorsement is a trade contractor's insurer agreeing, before any loss, not to sue the GC to recover what it pays on a claim. On general liability it's usually ISO's CG 24 04, and on workers comp NCCI's WC 00 03 13. Both depend on a written contract made before the loss.",
+  "dek": "After a loss, an insurer that pays a claim can step into its insured's shoes and sue whoever caused it. On a jobsite, that someone can be the GC. A waiver of subrogation stops that, but only if the right endorsement is on the right policy.",
+  "answer": "A waiver of subrogation endorsement is a trade contractor's insurer agreeing, before any loss, not to sue the GC to recover what it pays on a claim. On general liability one form is ISO's CG 24 04, and on workers comp NCCI's WC 00 03 13. Both depend on a written contract made before the loss.",
   "kind": "Analyst brief",
   "number": "R-25",
   "date": "2026-11-17T06:30:00-05:00",
@@ -29,7 +29,7 @@
     },
     {
       "q": "Why do GCs require a waiver of subrogation from trade contractors?",
-      "a": "Because without one, the trade's insurer can pay a claim and then sue the GC, arguing the GC's site conditions caused the loss. Most subcontracts require a waiver on general liability, auto and workers comp, so a loss caused during the trade's work stays with the trade's insurers instead of coming back to the GC."
+      "a": "Because without one, the trade's insurer can pay a claim and then sue the GC, arguing the GC's site conditions caused the loss. Waivers are commonly requested alongside additional insured and primary and noncontributory wording, and workers comp, auto and umbrella waivers are separate endorsements. With them, a loss paid by the trade's insurers stays with those insurers."
     },
     {
       "q": "What is the CG 24 04 endorsement?",
@@ -72,7 +72,7 @@
 
 When an insurer pays a claim, it usually takes over its insured's right to recover from whoever caused the loss. That's subrogation. If a trade's employee is hurt on your site and the trade's workers comp carrier pays, that carrier may sue the GC to get its money back, arguing the GC's site conditions caused the injury.
 
-A waiver of subrogation is the trade's insurer agreeing, in advance, not to do that against parties named in the endorsement. Most subcontracts require one on general liability, auto and workers comp. See [waiver of subrogation](/dictionary/waiver-of-subrogation/) in the Dictionary.
+A waiver of subrogation is the trade's insurer agreeing, in advance, not to do that against parties named in the endorsement. Waivers are commonly requested together with additional insured and primary and noncontributory language, InsuranceXDate notes, and workers comp, auto and umbrella waivers are separate endorsements. See [waiver of subrogation](/dictionary/waiver-of-subrogation/) in the Dictionary.
 
 ## Which endorsement waives subrogation on general liability?
 
@@ -89,7 +89,7 @@ Two limits are written into the form:
 - It applies only to the extent the insured performs work under a written contract that requires the waiver.
 - It doesn't benefit anyone not named in the schedule.
 
-Some state rating bureaus publish their own versions. [Monopolistic state funds](/reports/monopolistic-workers-comp-states/) have their own rules.
+State rating bureaus such as the North Carolina Rate Bureau publish the form for their states. [Monopolistic state funds](/reports/monopolistic-workers-comp-states/) have their own rules.
 
 ## What doesn't a waiver of subrogation do?
 
@@ -103,7 +103,7 @@ Some state rating bureaus publish their own versions. [Monopolistic state funds]
 1. **Ask for the endorsement on each policy the contract names.** General liability, auto, workers comp and umbrella each need their own wording.
 2. **Check the schedule.** Your entity is named, or the blanket wording covers parties the insured agreed in a written contract to waive.
 3. **Check the contract.** Both forms depend on a written agreement made before the loss. A signed, current subcontract is part of the proof.
-4. **Diary renewals.** A waiver on last year's policy doesn't carry over.
+4. **Diary renewals,** and ask for the waiver again on each renewal policy.
 
 Table: Waiver of subrogation wording by policy
 | Policy | Standard form | When it applies |

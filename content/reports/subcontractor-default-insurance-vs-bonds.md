@@ -35,7 +35,7 @@
     },
     {
       "q": "Who handles a default under each?",
-      "a": "Under SDI, the GC does. CBIZ writes that the general contractor is responsible for handling all aspects of a default situation, and that a claim can be filed once a default is identified. With a surety bond, CBIZ notes, the surety has to conduct an investigation once the GC makes a claim, which can slow the response but puts the surety's resources behind the remedy."
+      "a": "Under SDI, the GC does. CBIZ writes that the general contractor is responsible for handling all aspects of a default situation, and that a claim can be filed once a default is identified. With a surety bond, CBIZ notes, the surety has to conduct an investigation once the GC makes a claim, while SDI lets the GC file once a default is identified."
     },
     {
       "q": "What does SDI require of the GC before work starts?",
@@ -43,7 +43,7 @@
     },
     {
       "q": "Can SDI replace bonds on a public project?",
-      "a": "Usually not. Stoel Rives notes SDI is generally not allowed on public projects, and that performance bonds are required by statute for federal or state public projects over $100,000. NASBP's guide says SDI is never a replacement for statutory federal, state or local bond requirements. On private work, the choice is between the GC and its owner contract."
+      "a": "Generally not. Stoel Rives notes SDI is generally not allowed on public projects, and that performance bonds are required by statute for federal or state public projects over $100,000. NASBP's guide says SDI is never a replacement for statutory federal, state or local bond requirements. On private work, the choice is between the GC and its owner contract."
     },
     {
       "q": "Which GCs tend to use SDI?",
@@ -77,7 +77,7 @@
 ---
 ## Why does subcontractor default protection belong in a compliance file?
 
-A trade that fails mid-job leaves the GC to finish its work, pay its suppliers and absorb the delay. Bonds and subcontractor default insurance are the two common ways to fund that. Each one changes what the GC has to collect from trades before they start. Our white paper on [where insurance fits in prequalification](/reports/prequalification-and-insurance/) covers the wider file.
+A trade that fails mid-job leaves the GC to finish its work, pay its suppliers and absorb the delay. Bonds and subcontractor default insurance are two ways to fund that. Each one changes what the GC has to collect from trades before they start. Our white paper on [where insurance fits in prequalification](/reports/prequalification-and-insurance/) covers the wider file.
 
 ## How do the two products work?
 

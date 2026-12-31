@@ -4,7 +4,7 @@
   "short": "Contractors pollution liability",
   "question": "Why doesn't a trade contractor's general liability policy cover most pollution claims, and when should a GC require contractors pollution liability insurance?",
   "description": "A COI Journal white paper on contractors pollution liability: what the CGL pollution exclusion removes, the court cases, and when GCs require CPL.",
-  "dek": "Dust, fumes, spills and mold are everyday job site exposures. Most of them sit inside the pollution exclusion on a trade's general liability policy, which is why contractors pollution liability exists.",
+  "dek": "Dust, fumes, spills and mold are job site exposures. Many can fall inside the pollution exclusion on a trade's general liability policy, which is why contractors pollution liability exists.",
   "answer": "The pollution exclusion on a standard general liability policy removes most pollution losses, and courts have applied it to silica dust, epoxy fumes and asbestos from construction work. Contractors pollution liability insurance covers that gap. A GC should require it from trades whose work can release pollutants, and check the policy itself, not just the certificate.",
   "kind": "White paper",
   "number": "R-50",
@@ -33,11 +33,11 @@
     },
     {
       "q": "What is contractors pollution liability insurance?",
-      "a": "A separate policy that covers bodily injury, property damage and often cleanup costs caused by pollution from a contractor's operations, including completed operations. Boggs describes forms that combine contractors professional and pollution coverage to fill most of the gaps. Gelfand writes that under a contractors pollution liability policy the full policy limits are available, unlike sublimited give-back endorsements."
+      "a": "A separate policy for pollution losses that the general liability form excludes. Boggs describes forms that combine contractors professional and pollution coverage to fill most of the gaps, with protection that can include cleanup costs. Gelfand writes that under a contractors pollution liability policy the full policy limits are available, unlike sublimited give-back endorsements."
     },
     {
       "q": "Is contractors pollution liability written on an occurrence or claims made basis?",
-      "a": "Either. Boggs notes some carriers extend pollution coverage on an occurrence basis, while claims made forms follow the normal claims made protocol. For a GC, the difference matters at closeout. A claims made policy has to stay in force, or carry an extended reporting period, for claims made after the trade leaves the job."
+      "a": "Either. Boggs notes some carriers extend pollution coverage on an occurrence basis, but a few provide it on a claims made and reported basis, where the claim must be made during the policy period. For a GC, the difference matters at closeout. A claims made policy has to stay in force, or carry an extended reporting period, for claims after the trade leaves the job."
     },
     {
       "q": "What about pollution endorsements on a general liability policy?",
@@ -45,7 +45,7 @@
     },
     {
       "q": "Should a GC be an additional insured on a trade's pollution policy?",
-      "a": "Often, yes. Holland notes owners can require a contractor to maintain a pollution policy that names the owner as an additional insured, and calls it a good way to prequalify firms. Gelfand warns that an owner or contractor can be found to be a potentially responsible party for contamination, so the GC's own exposure is real. Ask for the endorsement, not just a certificate checkbox."
+      "a": "It's worth requiring. Holland notes owners can require a contractor to maintain a pollution policy that names the owner as an additional insured, and calls it a good way to prequalify firms. Gelfand warns that an owner or contractor can be found to be a potentially responsible party for contamination, so the GC's own exposure is real. Ask for the endorsement, not just a certificate checkbox."
     },
     {
       "q": "Which trades should carry contractors pollution liability?",
@@ -84,13 +84,13 @@
 ---
 ## Why does a trade's general liability policy leave pollution out?
 
-Insurers wrote pollution out of the general liability form decades ago. Christopher Boggs writes in [Insurance Journal](https://www.insurancejournal.com/magazines/mag-features/2016/09/06/424907.htm) that "Exclusion 'f.,' referred to as the absolute pollution exclusion, removes coverage for most pollution losses." He adds that "The CGL does not cover the storage or disposal of any pollutants."
+Christopher Boggs writes in [Insurance Journal](https://www.insurancejournal.com/magazines/mag-features/2016/09/06/424907.htm) that "Exclusion 'f.,' referred to as the absolute pollution exclusion, removes coverage for most pollution losses." He adds that "The CGL does not cover the storage or disposal of any pollutants."
 
 The exclusion has limits. In a [2015 Insurance Journal article](https://www.insurancejournal.com/perspectives/academy-journal/understanding-the-absolute-pollution-exclusion.htm), Boggs writes that "Although called an 'absolute' exclusion, it is far from absolutely excluding all pollution-related injury or damage," and that "The pollutant must be the cause-in-fact of the injury or damage." Mark Bell, writing for [IRMI](https://www.irmi.com/articles/expert-commentary/pollution-definition-in-the-cgl-policy), says court rulings on the definition of pollutant show "not just a split of authority, but an absolute fragmentation of authority."
 
 ## What have courts done with construction pollution claims?
 
-Courts have often sided with insurers. J. Kent Holland's [2013 case roundup](https://rtspecialty.com/ecp/pollution-exclusion-applied-by-courts-to-deny-coverage-for-damages-from-construction-activities/) concludes that "courts are recognizing the intent of the CGL pollution exclusion to exclude coverage" for construction work.
+Many of the decisions in J. Kent Holland's [2013 case roundup](https://rtspecialty.com/ecp/pollution-exclusion-applied-by-courts-to-deny-coverage-for-damages-from-construction-activities/) went for insurers. Holland writes that "courts are recognizing the intent of the CGL pollution exclusion to exclude coverage" for construction work.
 
 Table: Construction exposures courts treated as pollutants, per Holland's roundup
 | Exposure | Work | Case cited by Holland |
@@ -103,7 +103,7 @@ Table: Construction exposures courts treated as pollutants, per Holland's roundu
 
 ## What does contractors pollution liability add?
 
-A dedicated pollution policy restores coverage the general liability form removes. Boggs describes combined contractors professional and pollution forms that fill "most of the gaps," including cleanup costs and completed operations. Linda Gelfand writes in [ENR](https://www.enr.com/articles/53856-viewpoint-contractors-should-update-their-pollution-insurance-coverage) that under a contractors pollution policy "the full policy limits are available."
+A dedicated pollution policy restores coverage the general liability form removes. Boggs describes combined contractors professional and pollution forms that fill "most of the gaps," with protection that can include cleanup costs. Linda Gelfand writes in [ENR](https://www.enr.com/articles/53856-viewpoint-contractors-should-update-their-pollution-insurance-coverage) that under a contractors pollution policy "the full policy limits are available."
 
 Give-back endorsements on a general liability policy are narrower. Gelfand writes, "Give-back pollution endorsements are often sub-limited," and some "provide coverage only for a pollution incident that begins and ends within 72 hours." She adds that "asbestos, lead, mold, silica, legionella, bacteria and electromagnetic fields are often specifically excluded from coverage."
 
@@ -115,7 +115,7 @@ Our white paper on [exclusions that gut a trade's coverage](/reports/exclusions-
 
 ## Occurrence or claims made?
 
-Both exist. Boggs writes that "Some carriers extend pollution coverage on an occurrence basis," while claims made forms "follow the 'normal' claims made protocol." On a claims made policy, a claim brought after the trade leaves the job is covered only if the policy, or an extended reporting period, is still in force. Our brief on [closeout and completed operations](/reports/closeout-completed-operations/) covers the same timing problem for general liability.
+Both exist. Boggs writes that "Some carriers extend pollution coverage on an occurrence basis, but a few provide coverage on a claims-made and reported basis," and that under those forms the claim must be made during the policy period. So a claim brought after the trade leaves the job needs the policy, or an extended reporting period, still in force. Our brief on [closeout and completed operations](/reports/closeout-completed-operations/) covers the same timing problem for general liability.
 
 ## What should a GC put in the subcontract?
 

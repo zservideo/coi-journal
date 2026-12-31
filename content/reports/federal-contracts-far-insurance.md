@@ -16,7 +16,7 @@
     "certificate-of-insurance"
   ],
   "takeaways": [
-    "FAR 52.228-5, Insurance, Work on a Government Installation (Jan 1997), applies to most fixed-price contracts above the simplified acquisition threshold that require work on a government installation.",
+    "FAR 52.228-5, Insurance, Work on a Government Installation (Jan 1997), goes in fixed-price contracts expected to exceed the simplified acquisition threshold that require work on a government installation, with narrow exceptions.",
     "FAR 28.307-2 sets minimums: $100,000 employer's liability (except in monopolistic fund states), $500,000 per occurrence bodily injury liability, and $200,000 per person, $500,000 per occurrence and $20,000 property damage for auto.",
     "Policies must carry an endorsement that cancellation or a material change adverse to the government isn't effective until 30 days after written notice to the contracting officer, or longer if state law says so.",
     "The prime must put the clause in subcontracts that require work on the installation and keep copies of subcontractors' proof of insurance for the contracting officer."
@@ -60,11 +60,11 @@
 ---
 ## When does FAR 52.228-5 apply?
 
-[FAR 28.310](https://www.acquisition.gov/far/subpart-28.3) tells contracting officers to include [52.228-5](https://www.acquisition.gov/far/52.228-5) when a fixed-price contract is expected to exceed the simplified acquisition threshold and requires work on a government installation. There are exceptions, such as contracts with only a small amount of work on the installation. Contracting officers can include it anyway when it's in the government's interest.
+[FAR 28.310](https://www.acquisition.gov/far/subpart-28.3) tells contracting officers to include [52.228-5](https://www.acquisition.gov/far/52.228-5) when a fixed-price contract is expected to exceed the simplified acquisition threshold and requires work on a government installation. There are exceptions, such as contracts with only a small amount of work on the installation (FAR's example is a few brief visits per month). Contracting officers can include it anyway when it's in the government's interest.
 
 ## What are the FAR minimum insurance limits?
 
-FAR 28.307-2 sets the floor. The contract schedule can raise it, and agency supplements often do.
+FAR 28.307-2 sets the floor. Under FAR 28.306, the contracting officer may require additional coverage and higher limits.
 
 Table: FAR 28.307-2 minimum insurance on covered federal contracts
 | Coverage | FAR 28.307-2 minimum |
@@ -74,7 +74,7 @@ Table: FAR 28.307-2 minimum insurance on covered federal contracts
 | General liability | Bodily injury of at least $500,000 per occurrence; property damage only in special circumstances set by the agency |
 | Auto liability | $200,000 per person and $500,000 per occurrence bodily injury; $20,000 per occurrence property damage |
 
-These numbers are low next to most private project requirements. The other rules are where federal jobs differ.
+The auto minimums apply to policies covering automobiles operated in the United States.
 
 ## What notice endorsement does FAR 52.228-5 require?
 
@@ -86,7 +86,7 @@ That's a policy requirement, not a certificate requirement. The ACORD 25's cance
 
 Paragraph (c) requires the prime to insert the substance of the clause, including the flow-down paragraph itself, in subcontracts that require work on a government installation. Subcontractors must provide and maintain the required insurance. The prime must keep copies of subcontractors' proofs of insurance and make them available to the contracting officer on request.
 
-So the prime's file is part of compliance. A missing trade certificate is a contract problem, not just a risk problem.
+So the prime's file of subcontractor proof is part of what the clause requires.
 
 ## What should a GC check on a federal job?
 

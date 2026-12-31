@@ -4,7 +4,7 @@
   "short": "Subcontract insurance requirements",
   "question": "What insurance requirements do general contractors typically put in subcontract agreements?",
   "description": "A COI Journal white paper on the insurance requirements GCs put in subcontracts, piece by piece, with real examples from two public owners' published exhibits.",
-  "dek": "Every subcontract insurance exhibit is built from the same parts. This guide walks through each one, what it's for, and how two public owners actually wrote theirs.",
+  "dek": "This guide walks through the parts of a subcontract insurance exhibit, what it's for, and how two public owners actually wrote theirs.",
   "kind": "White paper",
   "number": "R-07",
   "date": "2026-11-13T00:00:00-05:00",
@@ -12,7 +12,7 @@
   "docket": "COIJ-26-0008",
   "about": ["additional-insured", "completed-operations", "primary-and-noncontributory", "waiver-of-subrogation", "per-project-aggregate", "notice-of-cancellation"],
   "takeaways": [
-    "Most subcontract insurance exhibits cover the same ground: coverages and limits, additional insured status, primary and noncontributory wording, waivers of subrogation, completed operations duration, carrier quality, and how proof is delivered.",
+    "The two public exhibits we read cover the same ground: coverages and limits, additional insured status, primary and noncontributory wording, waivers of subrogation, completed operations duration, carrier quality, and how proof is delivered.",
     "Limits often scale with the job. Sonoma County's published construction template sets general liability limits by project size, from $1 million per occurrence under $1 million to $10 million at $10 million and up.",
     "Good exhibits name the endorsement forms. Oregon DOT's subcontractor exhibit names CG 20 10 and CG 20 37 or equivalent and requires the endorsements with the certificate.",
     "Sonoma County's template says a certificate alone is not sufficient evidence of additional insured or primary and noncontributory status."
@@ -27,9 +27,9 @@
 ---
 ## Why the exhibit matters more than the certificate
 
-Everything a GC can check on a certificate traces back to one document: the insurance section of the subcontract, usually an exhibit. If the exhibit is vague, the review is vague. If it's specific, a reviewer can mark each line pass or fail.
+Everything a GC can check on a certificate traces back to one document: the insurance section of the subcontract, often an exhibit. If the exhibit is vague, the review is vague. If it's specific, a reviewer can mark each line pass or fail.
 
-Most exhibits are built from the same parts. Here they are, with how two public owners wrote them: Oregon DOT's subcontractor exhibit and Sonoma County's construction template, both published online.
+Here are the parts, with how two public owners wrote them: Oregon DOT's subcontractor exhibit and Sonoma County's construction template, both published online.
 
 ## 1. Coverages and limits
 
@@ -47,7 +47,7 @@ The exhibit names who must be added, for which operations, and on what form.
 
 Oregon DOT names the state, the Oregon Transportation Commission and ODOT, and their people, on general liability and auto. It names the forms: CG 20 10 07 04 for ongoing operations and CG 20 37 07 04 for completed operations, or equivalent. It requires the endorsements to be submitted with the certificates.
 
-Sonoma County names the county and its people for ongoing and completed operations, without naming form numbers in its standard language. It is blunt about proof: the template says a certificate alone is not sufficient for additional insured or primary and noncontributory status. See [additional insured](/dictionary/additional-insured/).
+Sonoma County's template names the owner and its people as additional insureds for ongoing and completed operations. It is blunt about proof: the template says a certificate alone is not sufficient for additional insured or primary and noncontributory status. See [additional insured](/dictionary/additional-insured/).
 
 ## 3. Primary and noncontributory
 

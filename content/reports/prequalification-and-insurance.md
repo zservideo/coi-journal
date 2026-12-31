@@ -17,8 +17,8 @@
     "completed-operations"
   ],
   "takeaways": [
-    "Prequalification sets a baseline. Turner & Townsend calls it baseline capability, with project-specific risk added at buyout.",
-    "Before award, ask whether the trade can meet your requirements: carriers, limits, endorsements, and its willingness to provide them. EPIC lists inconsistent or outdated COIs as a red flag.",
+    "Prequalification sets a baseline. Munich Re recommends a formal prequalification process built to your own procedures and goals.",
+    "Before award, ask whether the trade can meet your requirements: carriers, limits, endorsements, and its willingness to provide them. EPIC lists inconsistent or outdated certificates of insurance as a red flag.",
     "After award, verify the project-specific proof: endorsements naming your entities, per project limits, and the policy behind each line.",
     "Re-qualify on a schedule. Munich Re suggests a yearly review at minimum, more often for high-risk phases or new trades."
   ],
@@ -33,22 +33,22 @@
     },
     {
       "q": "Why ask for the exclusions schedule before award?",
-      "a": "Because an exclusion that conflicts with the trade's scope, such as a height or trade-specific exclusion, can remove coverage for the very work you're hiring the trade to do. EPIC flags these as a prequalification issue. Finding one before award gives you a choice. Finding one after a claim gives you a gap."
+      "a": "Because an exclusion that conflicts with the trade's scope of work can remove coverage for the very work you're hiring the trade to do. EPIC lists coverage exclusions that conflict with the scope of work as a red flag. Finding one before award gives you a choice. Finding one after a claim gives you a gap."
     },
     {
       "q": "How often should a GC re-qualify trade contractors?",
-      "a": "Munich Re's 2025 guidance recommends a formal review at engagement and regularly after, with a yearly review as a common practice and more frequent reviews for high-risk phases or new trades. It also recommends rechecking proof of insurance at least yearly or before critical milestones, because policies lapse, get canceled or change."
+      "a": "Munich Re's 2025 guidance recommends a formal review at engagement and regularly after, with a yearly review as a common practice and more frequent reviews for high-risk phases or new trades. It also recommends rechecking proof of insurance at least yearly or before critical milestones, because policies can lapse, be canceled or be altered."
     },
     {
       "q": "What does a safety record have to do with insurance?",
-      "a": "A trade's OSHA violations, injury rates, recent losses and experience modification rate drive what it pays for insurance and whether it can buy the coverage you require at all. Sentry includes them in its prequalification guidance. A trade with a poor record may arrive with a thinner program or a carrier below your rating floor."
+      "a": "The experience modification rate, or EMR, is a measure workers comp carriers use to set premiums, and it also indicates a company's safety record, per Construction Dive. EPIC lists safety programs, including EMR and total recordable incident rates, among what to assess for each trade, and reluctance to share safety metrics or claims history as a red flag."
     },
     {
       "q": "What red flags should come up during prequalification?",
-      "a": "Certificates from the same trade that don't agree with each other, a broker who won't send endorsements, height, residential or classification exclusions on a trade whose scope runs into them, and a carrier below your rating floor. EPIC also lists reluctance to share safety metrics or claims history as a red flag."
+      "a": "EPIC's list: reluctance to share safety metrics or claims history, coverage exclusions that conflict with the scope of work, inconsistent or outdated certificates of insurance, and limited experience with projects of similar size or complexity. Add a broker who won't send endorsements and a carrier below your rating floor, both checks against your own requirements."
     }
   ],
-  "method": "Based on published guidance from Munich Re Specialty (2025), EPIC Insurance Brokers & Consultants (2026), ABC Carolinas (2026), Turner & Townsend via For Construction Pros (2026), Sentry Insurance via For Construction Pros (2025) and Construction Dive (2019). Examples are as those sources describe them. General information, not legal or insurance advice.",
+  "method": "Based on published guidance from Munich Re Specialty (2025), EPIC Insurance Brokers & Consultants (2026) and ABC Carolinas (2026), and Construction Dive reporting (2019). Examples are as those sources describe them. General information, not legal or insurance advice.",
   "sources": [
     {
       "title": "Proactively evaluating subcontractors: a key to mitigating risk",
@@ -57,8 +57,8 @@
       "date": "October 3, 2025"
     },
     {
-      "title": "Aligning Subcontractor Risk: What You Don't Know Can Hurt You",
-      "url": "https://www.epicbrokers.com/insights/aligning-subcontractor-risk/",
+      "title": "Aligning Subcontractor Risk (PDF)",
+      "url": "https://www.epicbrokers.com/wp-content/uploads/2026/06/epic_aligning-subcontractor-risk.pdf",
       "publisher": "EPIC Insurance Brokers & Consultants, Brian Donald and Wilson Long",
       "date": "June 2, 2026"
     },
@@ -67,18 +67,6 @@
       "url": "https://abccarolinas.org/subcontractor-management-strategic-risk-and-competitive-advantage-for-carolinas-commercial-contractors-in-2026/",
       "publisher": "ABC Carolinas",
       "date": "April 15, 2026"
-    },
-    {
-      "title": "What Contractors Should Evaluate Before Awarding Subcontracts",
-      "url": "https://www.forconstructionpros.com/business/business-services/coaching-consulting/article/22962587/turner-townsend-what-contractors-should-evaluate-before-awarding-subcontracts",
-      "publisher": "For Construction Pros, Bhavik Savaliya (Turner & Townsend)",
-      "date": "March 20, 2026"
-    },
-    {
-      "title": "6 Effective Controls for Mitigating Subcontractor Risk",
-      "url": "https://www.forconstructionpros.com/business/construction-safety/safety-equipment-other/article/22929257/sentry-insurance-6-effective-controls-for-mitigating-subcontractor-risk",
-      "publisher": "For Construction Pros, Randy Dombrowski (Sentry Insurance)",
-      "date": "January 22, 2025"
     },
     {
       "title": "The Dotted Line: How contractors are finding and vetting subcontractors",
@@ -91,19 +79,19 @@
 ---
 ## What is trade prequalification for?
 
-Prequalification answers a narrow question: should this trade be allowed to bid? Turner & Townsend [frames it](https://www.forconstructionpros.com/business/business-services/coaching-consulting/article/22962587/turner-townsend-what-contractors-should-evaluate-before-awarding-subcontracts) as establishing baseline capability, with project-specific risk evaluated later at buyout. [Construction Dive's 2019 survey of GCs](https://www.constructiondive.com/news/the-dotted-line-how-contractors-are-finding-and-vetting-subcontractors/569056/) described Mortenson sending a qualification package with each request for proposal and independently verifying what came back.
+Prequalification answers a narrow question: should this trade be allowed to bid? [Construction Dive's 2019 survey of GCs](https://www.constructiondive.com/news/the-dotted-line-how-contractors-are-finding-and-vetting-subcontractors/569056/) described Mortenson starting with a request for proposal along with a qualification package each sub must complete, and independently verifying the information subs turn in.
 
-Insurance belongs in that baseline, because a trade that can't buy the coverage your projects require will become a problem after award.
+Insurance belongs in that baseline. EPIC lists willingness to meet contractual and insurance requirements among what to assess for each trade.
 
 ## What insurance checks belong before award?
 
 The prequalification questions that matter for insurance:
 
-- **Program shape.** Carriers, limits, deductibles and retentions by line. [ABC Carolinas' 2026 guidance](https://abccarolinas.org/subcontractor-management-strategic-risk-and-competitive-advantage-for-carolinas-commercial-contractors-in-2026/) lists typical ranges for general liability, auto, umbrella and workers comp, plus [additional insured](/dictionary/additional-insured/) status with primary and noncontributory wording and [completed operations](/dictionary/completed-operations/) coverage for three to five years.
-- **Willingness.** [EPIC](https://www.epicbrokers.com/insights/aligning-subcontractor-risk/) lists the trade's willingness to meet insurance requirements as an assessment factor, and reluctance to share safety metrics or claims history as a red flag.
-- **Consistency.** EPIC also flags inconsistent or outdated certificates. A trade whose certificates don't match each other is telling you something about its broker relationship.
-- **Exclusions against scope.** EPIC calls out coverage exclusions that conflict with the trade's scope, such as height or trade-specific exclusions. Ask for the exclusions schedule now, not after award.
-- **Safety record.** [Sentry's guidance](https://www.forconstructionpros.com/business/construction-safety/safety-equipment-other/article/22929257/sentry-insurance-6-effective-controls-for-mitigating-subcontractor-risk) includes OSHA violations, injury rates, recent losses and experience modification rate. These drive what the trade pays for insurance and whether it can get it.
+- **Program shape.** Carriers, limits, deductibles and retentions by line. [ABC Carolinas' 2026 guidance](https://abccarolinas.org/subcontractor-management-strategic-risk-and-competitive-advantage-for-carolinas-commercial-contractors-in-2026/) lists minimum limits for general liability, auto, umbrella and workers comp, plus [additional insured](/dictionary/additional-insured/) status with primary and noncontributory wording and [completed operations](/dictionary/completed-operations/) coverage for three to five years.
+- **Willingness.** [EPIC](https://www.epicbrokers.com/wp-content/uploads/2026/06/epic_aligning-subcontractor-risk.pdf) lists the trade's willingness to meet insurance requirements as an assessment factor, and reluctance to share safety metrics or claims history as a red flag.
+- **Consistency.** EPIC also flags inconsistent or outdated certificates of insurance.
+- **Exclusions against scope.** EPIC calls out coverage exclusions that conflict with the scope of work. Ask for the exclusions schedule now, not after award.
+- **Safety record.** EPIC lists safety programs, including EMR and total recordable incident rates. Construction Dive describes EMR as a measure workers comp carriers use to establish premiums that also indicates a company's safety record.
 
 ## What insurance proof belongs after award?
 
@@ -111,7 +99,7 @@ Some proof can't exist until there's a contract. Additional insured endorsements
 
 ## How often should a GC re-qualify a trade?
 
-[Munich Re's 2025 guidance](https://www.munichre.com/specialty/north-america/en/insights/construction-and-engineering/proactively-evaluating-subcontractors-a-key-to-mitigating-risk.html) recommends a formal review at engagement and regularly after, with a yearly review as a common practice and more frequent reviews for high-risk phases or new trades. It also recommends rechecking proof of insurance at least yearly or before critical milestones, because policies lapse, cancel or change.
+[Munich Re's 2025 guidance](https://www.munichre.com/specialty/north-america/en/insights/construction-and-engineering/proactively-evaluating-subcontractors-a-key-to-mitigating-risk.html) recommends a formal review at engagement and regularly after, with a yearly review as a common practice and more frequent reviews for high-risk phases or new trades. It also recommends rechecking proof of insurance at least yearly or before critical milestones, because policies can lapse, be canceled or be altered.
 
 ## Which checks happen before award and which after?
 
@@ -127,7 +115,8 @@ Table: Insurance checks before and after award
 
 ## What insurance red flags should prompt a call?
 
-- Certificates from the same trade that don't agree with each other.
+- Certificates from the same trade that don't agree with each other, or are out of date (EPIC).
+- Coverage exclusions that conflict with the scope of work (EPIC).
+- Reluctance to share safety metrics or claims history (EPIC).
 - A broker who won't send endorsements.
-- Height, residential or classification exclusions on a trade whose scope runs into them.
 - A carrier below your rating floor. See [carrier ratings](/reports/carrier-ratings-in-requirements/).

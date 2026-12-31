@@ -12,8 +12,8 @@ By COI Journal News Staff. November 23, 2026. Docket COIJ-26-0038. Published by 
 
 - A defensible file shows the requirement, the evidence, the review and the follow-up, with dates on each.
 - IRMI's guidance on trade problems is to keep full, contemporaneous documentation of events. That applies to insurance reviews too.
-- ABC Carolinas' 2026 guidance suggests document retention of three to seven years after completion. Completed operations exposure can run longer.
-- Keep superseded certificates and endorsements. The question after a claim is what was in force on the date of loss, not what's in force now.
+- We found no published retention standard for COI files. ABC Carolinas' 3 to 7 year figure is a subcontract clause for the trade's own records, a different thing. Set your period with counsel.
+- Keep superseded certificates and endorsements. An occurrence GL policy covers injury or damage that occurs during the policy period, so the question is what was in force then.
 
 ## What makes a COI file defensible?
 
@@ -41,11 +41,11 @@ Picture the conversation after a serious claim. Your carrier, the owner or oppos
 
 ## Why keep superseded certificates?
 
-Claims are measured against what was in force on the date of loss. If the only certificate in your file is this year's renewal, you can't show what you had last spring. Keep every version, labeled with its dates.
+Per [InsuranceXDate's summary of CG 00 01](https://insurancexdate.com/insurance-forms/CG/CG-00-01/), the standard occurrence general liability form covers injury or damage that occurs during the policy period. So the question after a claim is what was in force when it happened. If the only certificate in your file is this year's renewal, you can't show what you had last spring. Keep every version, labeled with its dates.
 
 ## How long should a GC keep COI records?
 
-[ABC Carolinas' 2026 guidance](https://abccarolinas.org/subcontractor-management-strategic-risk-and-competitive-advantage-for-carolinas-commercial-contractors-in-2026/) points to retention of three to seven years after completion. Completed operations claims can arrive later than that, so many GCs keep the file as long as the completed operations requirement in the subcontract runs, plus a margin. That's a call for your counsel. See [completed operations](https://coijournal.com/dictionary/completed-operations/).
+We haven't found a published retention standard for COI files. [ABC Carolinas' 2026 guidance](https://abccarolinas.org/subcontractor-management-strategic-risk-and-competitive-advantage-for-carolinas-commercial-contractors-in-2026/) tells contractors to specify 3 to 7 year document retention post-completion, but that's a subcontract clause covering the trade's records, not a rule for your COI file. Completed operations claims can come after the job ends, so set your period with counsel. See [completed operations](https://coijournal.com/dictionary/completed-operations/).
 
 ## What do federal contracts require a GC to keep?
 
@@ -66,11 +66,11 @@ Keep the project's requirements as they stood on each review date, every certifi
 
 ### Why keep old certificates after a renewal arrives?
 
-Because claims are measured against the coverage in force on the date of loss. If the only certificate in your file is this year's renewal, you can't show what you had last spring. Keep every version, labeled with its policy dates, alongside the endorsements that came with it.
+Because an occurrence general liability policy covers injury or damage that occurs during the policy period, per InsuranceXDate's summary of ISO's CG 00 01. If the only certificate in your file is this year's renewal, you can't show what you had last spring. Keep every version, labeled with its policy dates, alongside the endorsements that came with it.
 
 ### How long should a GC keep certificates of insurance?
 
-ABC Carolinas' 2026 guidance points to retention of three to seven years after completion. Completed operations claims can arrive later than that, so many GCs keep the file as long as the subcontract's completed operations requirement runs, plus a margin. The right period is a call for your counsel.
+We haven't found a published retention standard for COI files. ABC Carolinas' 2026 guidance says to specify 3 to 7 year document retention after completion, but that's a subcontract clause for the trade's records. Completed operations claims can come after the job ends, so set the period for your own file with your counsel.
 
 ### Does a green checkmark in a tracking spreadsheet count as proof?
 
@@ -78,15 +78,16 @@ Not on its own. A checkmark with no date and no record of what it was checked ag
 
 ### What do federal contracts require a GC to keep?
 
-On covered federal contracts, FAR 52.228-5 requires the prime to keep copies of subcontractors' proofs of insurance and make them available to the contracting officer on request. That makes the COI file part of contract compliance, not just risk management, for every trade working on a government installation.
+On covered federal contracts, FAR 52.228-5 requires the prime to keep copies of subcontractors' proofs of insurance and make them available to the contracting officer on request. On those jobs, the file of subcontractor proof is part of what the contract requires, for every trade working on a government installation.
 
 ## How we wrote this
 
-Based on published guidance from IRMI (Cheri Hanes, 2019), ABC Carolinas (2026), Munich Re Specialty (2025) and FAR 52.228-5's record requirement for federal work. Retention periods are a decision for each company and its counsel. General information, not legal advice.
+Based on published guidance from IRMI (Cheri Hanes, 2019), ABC Carolinas (2026) and Munich Re Specialty (2025), an InsuranceXDate summary of ISO's CG 00 01, and FAR 52.228-5's record requirement for federal work. Retention periods are a decision for each company and its counsel. General information, not legal advice.
 
 ## Sources
 
 - [Tackling Subcontractor Performance Issues from the Ground Up](https://irmi.com/articles/expert-commentary/tackling-subcontractor-performance-issues-from-the-ground-up), IRMI, Cheri Hanes, October 25, 2019
 - [Subcontractor Management: Strategic Risk and Competitive Advantage for Carolinas Commercial Contractors in 2026](https://abccarolinas.org/subcontractor-management-strategic-risk-and-competitive-advantage-for-carolinas-commercial-contractors-in-2026/), ABC Carolinas, April 15, 2026
 - [Proactively evaluating subcontractors: a key to mitigating risk](https://www.munichre.com/specialty/north-america/en/insights/construction-and-engineering/proactively-evaluating-subcontractors-a-key-to-mitigating-risk.html), Munich Re Specialty North America, October 3, 2025
+- [CG 00 01: Commercial General Liability Coverage Form (Occurrence)](https://insurancexdate.com/insurance-forms/CG/CG-00-01/), InsuranceXDate
 - [FAR 52.228-5: Insurance, Work on a Government Installation](https://www.acquisition.gov/far/52.228-5), Acquisition.gov

@@ -28,15 +28,15 @@
     },
     {
       "q": "How is CG 21 34 different from CG 21 53?",
-      "a": "CG 21 34, exclusion of designated work, removes coverage for listed work within the products-completed operations hazard, meaning claims after the work is finished. A 2008 FC&S answer explains the insured still has general liability coverage apart from the particularly described work. CG 21 53 covers work in progress. A trade can carry both for the same work, which leaves it uninsured before and after completion."
+      "a": "CG 21 34, exclusion of designated work, removes coverage for scheduled work within the products-completed operations hazard, meaning claims after the work is finished. Insurance Xdate's form summary says ongoing operations for the same work remain covered unless another exclusion applies, and that the schedule can name a project, a trade or a type of structure. A trade can carry both forms for the same work, which leaves it uninsured before and after completion."
     },
     {
       "q": "Why do carriers attach designated operations exclusions?",
-      "a": "Insurance Xdate's form summary says underwriters attach CG 21 53 to carve out a specific activity they will not write. Catherine Trischan's 2019 seminar materials for the National Alliance list related concerns: eliminating coverage when an exposure is insured elsewhere, and high hazard operations. On wrap-up projects, the exclusion can keep a trade's own policy from duplicating the wrap-up's coverage."
+      "a": "Insurance Xdate's form summary says underwriters attach CG 21 53 to carve out a specific activity they will not write. Catherine Trishan's 2019 seminar materials for the National Alliance list related concerns: eliminating coverage when an exposure is insured elsewhere, and high hazard operations. On wrap-up projects, the exclusion can keep a trade's own policy from duplicating the wrap-up's coverage."
     },
     {
       "q": "Which trades tend to see these exclusions?",
-      "a": "Insurance Xdate names contractors and service businesses with one hazardous operation, with examples like roofing, blasting, crane work and residential work. Trischan's seminar materials list building heights and roofing among nonstandard limitations. Any trade can see one, though, and the schedule may describe the operation in words that don't match the trade's own description of its work."
+      "a": "Insurance Xdate names contractors and service businesses with one hazardous operation, with examples like roofing, blasting, crane work and residential work. Trishan's seminar materials list building heights and roofing among nonstandard limitations. Any trade can see one, though, and the schedule may describe the operation in words that don't match the trade's own description of its work."
     },
     {
       "q": "How do designated operations exclusions interact with wrap-ups?",
@@ -47,7 +47,7 @@
       "a": "Ask each trade for the forms and endorsements list from its general liability policy and look for CG 21 53, CG 21 34 or a carrier's own version. Then read the schedule against the subcontract scope. Insurance Xdate advises reading the schedule wording closely, since a broad description can remove incidental work. The ACORD 25 won't show any of it."
     }
   ],
-  "method": "Based on IRMI's glossary, Insurance Xdate's CG 21 53 form summary, a 2008 FC&S answer on CG 21 34, Catherine Trischan's 2019 National Alliance seminar materials and Bill Wilson's 2026 Insurance Journal article. These are commentary, not the ISO form text. General information, not legal or insurance advice.",
+  "method": "Based on IRMI's glossary, Insurance Xdate's CG 21 53 and CG 21 34 form summaries, Catherine Trishan's 2019 National Alliance seminar materials and Bill Wilson's 2026 Insurance Journal article. These are commentary, not the ISO form text. General information, not legal or insurance advice.",
   "sources": [
     {
       "title": "Designated operations exclusion endorsement",
@@ -60,9 +60,9 @@
       "publisher": "Insurance Xdate"
     },
     {
-      "title": "Products/Completed Operations Excluded by Endorsement?",
-      "url": "https://www.propertycasualty360.com/fcs/2008/11/24/productscompleted-operations-excluded-by-endorsement/",
-      "publisher": "FC&S"
+      "title": "CG 21 34: Exclusion, Designated Work",
+      "url": "https://insurancexdate.com/insurance-forms/CG/CG-21-34/",
+      "publisher": "Insurance Xdate"
     },
     {
       "title": "Commercial Liability Endorsements to Watch Out For",
@@ -87,7 +87,7 @@ CG 21 53 excludes work in progress. [IRMI](https://www.irmi.com/term/insurance-d
 
 ## How does CG 21 34 differ?
 
-CG 21 34 reaches finished work. A [2008 FC&S answer](https://www.propertycasualty360.com/fcs/2008/11/24/productscompleted-operations-excluded-by-endorsement/) explains that "since the purpose of the endorsement is to exclude designated completed operations, that is the only subject named," and that "The insured still has general liability coverage" for other work.
+CG 21 34 reaches finished work. Catherine Trishan's [2019 seminar materials](https://www.riskeducation.org/pub/media/docs/dallas/Sect-1-Commercial-Liability-Endorsements-to-Watch-Out-For.pdf) quote the form: it applies to injury or damage "included in the 'products-completed operations hazard' and arising out of 'your work' shown in the Schedule." [Insurance Xdate's CG 21 34 summary](https://insurancexdate.com/insurance-forms/CG/CG-21-34/) says "Ongoing operations for the same work remain covered unless another exclusion applies" and "The schedule wording controls."
 
 Table: Designated operations exclusions compared
 | | CG 21 53 | CG 21 34 |
@@ -95,7 +95,7 @@ Table: Designated operations exclusions compared
 | Full title | Exclusion, designated ongoing operations | Exclusion, designated work |
 | Removes | Injury or damage from scheduled ongoing operations | Injury or damage from scheduled work in the products-completed operations hazard |
 | Phase | While the work is in progress | After the work is completed |
-| Common reason | Carrier won't write the activity, or a wrap-up covers it | Removing listed completed work, such as work started before a set date, per Trischan's seminar materials |
+| Reasons cited | Carrier won't write the activity, or a wrap-up covers it | A defined type of work or project, such as condominium or tract-home construction (Insurance Xdate), or work started before a set date (Trishan) |
 | Shows on the ACORD 25 | No | No |
 
 ## Why do these exclusions show up on wrap-up projects?

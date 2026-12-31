@@ -40,7 +40,7 @@
     },
     {
       "q": "How can a GC check a trade's classifications?",
-      "a": "Ask for the classifications and the forms list from the trade's general liability policy, and compare them to the scope in the subcontract, including incidental work like cleanup, snow removal or small demolition. If they don't match, ask the trade's broker to broaden the classifications, remove the endorsement or use a manuscript form describing the work."
+      "a": "Ask for the classifications and the forms list from the trade's general liability policy, and compare them to the scope in the subcontract, including incidental work like cleanup, snow removal or small demolition. If they don't match, ask the trade's broker to remove the endorsement or, per Grindle, make the classifications as broad as possible so they include all of the trade's potential activities."
     }
   ],
   "method": "Based on Gary Grindle's 2024 Amwins article and 2009 Insurance Journal article, Donald Malecki's 2010 Rough Notes column and Bill Wilson's 2024 Insurance Journal article. Case descriptions are Malecki's summaries, not our reading of the opinions. General information, not legal or insurance advice.",
@@ -98,5 +98,5 @@ Malecki's column describes several. In one New York federal case, coverage was l
 
 1. **The trade's classifications against its scope,** including incidental work: cleanup, protection, snow removal, small demolition. See [where insurance fits in prequalification](/reports/prequalification-and-insurance/).
 2. **Whether the policy carries a classification limitation** at all. The certificate won't say. See [a certificate is not coverage](/reports/certificate-is-not-coverage/).
-3. **Broader wording when they don't match.** Grindle recommends making classifications "as broad as possible," removing the limitation or using a manuscript form. That's a conversation for the trade and its broker.
+3. **Broader wording when they don't match.** If the limitation can't be removed, Grindle recommends making the classifications "as broad as possible." That's a conversation for the trade and its broker.
 4. **Scope changes mid-job.** If a change order adds work outside the trade's classification, recheck. See [reading a COI against requirements](/reports/reading-a-coi-against-requirements/).

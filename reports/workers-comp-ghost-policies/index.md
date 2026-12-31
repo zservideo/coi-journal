@@ -2,7 +2,7 @@
 
 White paper R-56, COI Journal Resource Center. A one-person trade hands over a workers comp certificate with a real policy number. The policy may cover no one at all. If the trade brings a helper to your job, that worker's injury can land on the GC.
 
-A ghost policy is a minimum premium workers comp policy for a business with no employees, usually excluding the owner. It produces a certificate but pays no one's benefits. If the trade uses workers anyway, some states, Michigan among them, make the GC responsible for them, and the GC's own insurer may charge premium for the uninsured subcontract at audit.
+A ghost policy is a minimum premium workers comp policy for a business with no employees besides owners who are excluded. It produces a certificate but pays no one's benefits. If the trade uses workers, some states, Michigan among them, make the GC responsible for them, and the GC's own insurer may charge premium for the uninsured subcontract at audit.
 
 Question: What is a workers comp ghost policy, why do trades buy them, and what happens to the GC if a ghost-policy trade turns out to have workers?
 
@@ -27,14 +27,14 @@ Nobody, by design. [Simply Business](https://www.simplybusiness.com/resource/wha
 | | Ghost policy | Standard policy |
 |---|---|---|
 | Employees covered | None | All employees, per state law |
-| Owner covered | Usually excluded | Depends on election |
+| Owner covered | Excluded, per Insurance Business | Depends on election |
 | Premium | Carrier minimum, per Insurance Business | Based on payroll and class |
 | Certificate | Looks the same | Looks the same |
 | If the trade adds workers | Audit may add premium, per Insurance Business; ask the broker whether they're covered | Covered; audit adjusts premium |
 
 ## Who pays when a ghost-policy trade's worker gets hurt?
 
-Often the GC. Michigan's [Bulletin 89-03](https://www.michigan.gov/difs/legal/bulletins/insurance-bulletins-1984---1989/bulletin-no-89-03) states "a contractor is responsible for the payment of compensation benefits to employees of its uninsured subcontractors," and "This statutory responsibility is automatically insured by the Standard Policy issued to the contractor." Michigan's [2026 employer guide](https://www.michigan.gov/-/media/Project/Websites/leo/Documents/WDCA-RESOURCES-AND-REPORTS/Publications/wca_WCPUB002.pdf) describes "the workers' compensation liability to transfer from an uninsured subcontractor to the general contractor," while "the general contractor retains the right to sue the uninsured subcontractor for reimbursement."
+In Michigan, the GC. Michigan's [Bulletin 89-03](https://www.michigan.gov/difs/legal/bulletins/insurance-bulletins-1984---1989/bulletin-no-89-03) states "a contractor is responsible for the payment of compensation benefits to employees of its uninsured subcontractors," and "This statutory responsibility is automatically insured by the Standard Policy issued to the contractor." Michigan's [2026 employer guide](https://www.michigan.gov/-/media/Project/Websites/leo/Documents/WDCA-RESOURCES-AND-REPORTS/Publications/wca_WCPUB002.pdf) describes "the workers' compensation liability to transfer from an uninsured subcontractor to the general contractor," while "the general contractor retains the right to sue the uninsured subcontractor for reimbursement."
 
 ## Can the GC's own premium go up?
 
@@ -55,7 +55,7 @@ No. Simply Business notes some states require coverage "even for one-person oper
 
 ### What is a workers comp ghost policy?
 
-A minimum premium workers comp policy issued to a business with no employees, usually with the owner excluded. Insurance Business describes it as a policy issued for a business when there are no additional employees, solely intended to allow the business to get a certificate of insurance. Simply Business says it provides a document of insurance without actually insuring any workers.
+A minimum premium workers comp policy issued to a business with no employees besides its owners, who are excluded. Insurance Business describes it as a policy issued for a business when there are no additional employees, solely intended to allow the business to get a certificate of insurance. Simply Business says it provides a document of insurance without actually insuring any workers.
 
 ### Why do trades buy ghost policies?
 
@@ -79,7 +79,7 @@ It depends on the state. Simply Business tells buyers to confirm whether their s
 
 ### How can a GC spot a ghost policy?
 
-The certificate alone won't say. Ask the trade directly whether it has employees and whether the owner is excluded, ask its broker to confirm the covered payroll, and compare crew size on site with what the trade reported. Michigan's guidance notes a GC may require a workers comp certificate by contract, but reasonable proof at audit is still the GC's job.
+The certificate alone won't say. Ask the trade directly whether it has employees and whether the owner is excluded, ask its broker to confirm the covered payroll, and compare crew size on site with what the trade reported. Michigan's guidance says reasonable proof at audit is the GC's job, and lists proofs such as the trade's federal ID number and the written contract.
 
 ## How we wrote this
 

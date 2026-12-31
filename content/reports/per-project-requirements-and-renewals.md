@@ -26,9 +26,9 @@
 ---
 ## Why requirements differ by project
 
-A GC's standard subcontract sets a baseline. Each prime contract can raise it. Public owners in particular publish detailed insurance exhibits, and the GC has to flow those requirements down to every trade.
+A GC's standard subcontract sets a baseline. Each prime contract can raise it. Some public owners publish detailed insurance exhibits, and the GC has to flow those requirements down to its trades. Oregon DOT's exhibit, for one, tells the grantee to require it in its subcontracts.
 
-The differences are real. Sonoma County's construction template scales general liability limits by project size, from $1 million per occurrence on jobs under $1 million to $10 million on jobs of $10 million and up, and sets completed operations durations from one to five years by the same tiers. Oregon DOT's subcontractor exhibit names specific additional insured forms and a 30-day notice requirement. Neither matches a typical private job.
+The differences are real. Sonoma County's construction template scales general liability limits by project size, from $1 million per occurrence on jobs under $1 million to $10 million on jobs of $10 million and up, and sets completed operations durations from one to five years by the same tiers. Oregon DOT's subcontractor exhibit names specific additional insured forms and a 30-day notice requirement.
 
 ## Requirements as data
 
@@ -42,14 +42,14 @@ With that in place, each certificate is checked against the right list automatic
 
 ## Coverage at the policy level
 
-A trade working three of your jobs has one general liability policy, not three. When that policy renews, it affects all three projects at once. When it lapses, all three are exposed.
+A trade working three of your jobs may carry one general liability policy for all three. If so, when that policy renews, it affects all three projects at once. When it lapses, all three are exposed.
 
 So track renewals at the policy level: each trade's policies, their expiration dates, and every project that depends on them. Then a single renewal request covers every job, and a single lapse flags every job.
 
 ## A renewal calendar that works
 
 1. **Diary every expiration date** for every policy of every trade.
-2. **Request renewals 30 days out**, certificate plus endorsements, because endorsements don't automatically carry over.
+2. **Request renewals 30 days out**, certificate plus endorsements.
 3. **Re-check the renewal against every project** the trade works on, since the new policy may differ.
 4. **Escalate on the date.** No renewal in hand means no coverage. See our white paper on [lapses mid-project](/reports/coverage-lapse-mid-project/).
 5. **Keep the diary after close-out.** Completed operations requirements can run for years. See [completed operations](/dictionary/completed-operations/).

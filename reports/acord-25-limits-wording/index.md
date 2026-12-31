@@ -10,14 +10,14 @@ By COI Journal News Staff. November 13, 2026. Docket COIJ-26-0015. Published by 
 
 - The ACORD 25 (2025/12) adds a sentence saying limits shown are inclusive of amounts requested by the certificate holder and may not reflect policy limits above those amounts.
 - ACORD told IIABA the sentence clarifies existing industry practice, is permissive rather than mandatory, and does not change any producer's standard of care. It doesn't apply in Wyoming.
-- Big I New York and the national Big I still recommend that agencies show the limits in the policy declarations.
+- Big I New York and the national Big I still recommend that agencies show the policy limits rather than those required by a contract.
 - For GCs: a limit at or above your requirement still passes. Just don't treat it as the policy's ceiling.
 
 ## What changed
 
-The ACORD 25, the standard certificate of liability insurance in the United States, has a new edition dated 2025/12. Both Big I New York and IIABA describe it as in use now.
+The ACORD 25, which Big I New York calls ACORD's "most popular evidence of insurance form," has a new edition dated 2025/12. Both Big I New York and IIABA describe it as in use now.
 
-The change is in the "This is to certify" box near the top of the form. The old edition ended with a warning that limits shown may have been reduced by paid claims. The new edition adds an asterisk to that sentence and a new one after it: limits shown are inclusive of amounts requested by the certificate holder and may not reflect policy limit amounts in excess of those requested, [Big I New York reported](https://www.biginy.org/news/ask-tim-news/acord-changes-limits-wording-on-certificate-of-insurance/). The asterisk marks language that ACORD says does not apply in Wyoming.
+The change is in the "This is to certify" box near the top of the form. The old edition ended with a warning that limits shown may have been reduced by paid claims. The new edition adds an asterisk to that sentence and a new one after it: limits shown are inclusive of amounts requested by the certificate holder and may not reflect policy limit amounts in excess of those requested, [Big I New York reported](https://www.biginy.org/news/ask-tim-news/acord-changes-limits-wording-on-certificate-of-insurance/). Big I New York says the asterisk indicates that the last two sentences do not apply in Wyoming.
 
 ## What ACORD says about it
 
@@ -25,7 +25,7 @@ According to [IIABA](https://www.independentagent.com/vu_resource/input-from-aco
 
 ## What agent groups recommend
 
-Big I New York called showing the policy limits, regardless of contract requirements, a good errors and omissions loss prevention practice. IIABA reports that the national Big I and Big I New York both still recommend listing policy limits, and suggests agencies check state law and their own counsel or E&O carrier.
+Big I New York called showing the policy limits, regardless of contract requirements, a good errors and omissions loss prevention practice. IIABA reports that the national Big I and Big I New York both still recommend listing policy limits, and suggests agencies ask their state Big I about any state legislation that may affect the practice. ACORD's own response adds that an agency's certificate practices and E&O questions are best run by its own counsel or E&O carrier.
 
 ## What it means for general contractors
 
@@ -42,10 +42,10 @@ Pick one agency practice for limits on certificates, apply it consistently, and 
 
 ## How we wrote this
 
-Based on the ACORD 25 (2025/12) as posted by the New York State Department of Financial Services and reporting by Big I New York (March 10, 2026) and IIABA (July 7, 2026). We could not retrieve ACORD's own December 2025 forms notice. General information, not legal or insurance advice. Updated Nov 17, 2026: added ACORD's statement that the limits sentence clarifies existing practice.
+Based on the ACORD 25 (2025/12) as filed with the Texas Department of Insurance and reporting by Big I New York (March 10, 2026) and IIABA (July 7, 2026). We could not retrieve ACORD's own December 2025 forms notice. General information, not legal or insurance advice. Updated Nov 17, 2026: added ACORD's statement that the limits sentence clarifies existing practice.
 
 ## Sources
 
 - [ACORD Changes Limits Wording on Certificate of Insurance](https://www.biginy.org/news/ask-tim-news/acord-changes-limits-wording-on-certificate-of-insurance/), Big I New York, Timothy Dodge, March 10, 2026
 - [Input from ACORD Regarding Recent Changes to the ACORD 25](https://www.independentagent.com/vu_resource/input-from-acord-regarding-recent-changes-to-the-acord-25/), Independent Insurance Agents & Brokers of America, Nancy Germond, July 7, 2026
-- [ACORD 25 Certificate of Liability Insurance (2025/12), as posted by the New York State Department of Financial Services](https://www.dfs.ny.gov/system/files/documents/2025/12/acord-25-2025-12-liability.pdf), ACORD / NY DFS
+- [ACORD 25 Certificate of Liability Insurance (2025/12), as filed with the Texas Department of Insurance](https://www.tdi.texas.gov/certificates/documents/s735694.pdf), ACORD / Texas Department of Insurance

@@ -40,14 +40,19 @@
     },
     {
       "q": "Do older California subcontract templates need updating?",
-      "a": "Often. Requirements written before 2013 may ask for indemnity and insurance that the amended statute now voids. Have counsel review California subcontract insurance and indemnity clauses against sections 2782 and 2782.05 and Insurance Code 11580.04, and keep project requirements current with the result."
+      "a": "They may. Requirements written before 2013 may ask for indemnity and insurance that the amended statute now voids. Have counsel review California subcontract insurance and indemnity clauses against sections 2782 and 2782.05 and Insurance Code 11580.04, and keep project requirements current with the result."
     }
   ],
-  "method": "Based on the text of Insurance Code 11580.04 (via California.Public.Law) and a 2012 Construction Defect Journal analysis of the 2011 amendment to Civil Code 2782 by Michael D. Worthing. The statutes have exceptions and later case law. Ask counsel about your contracts. General information, not legal advice.",
+  "method": "Based on the text of Civil Code 2782.05 and Insurance Code 11580.04 (via California.Public.Law) and a 2012 Construction Defect Journal analysis of the 2011 amendment to Civil Code 2782 by Michael D. Worthing. The statutes have exceptions and later case law. Ask counsel about your contracts. General information, not legal advice.",
   "sources": [
     {
       "title": "California Insurance Code section 11580.04",
       "url": "https://california.public.law/codes/ca_ins_code_section_11580.04",
+      "publisher": "California.Public.Law"
+    },
+    {
+      "title": "California Civil Code section 2782.05",
+      "url": "https://california.public.law/codes/ca_civ_code_section_2782.05",
       "publisher": "California.Public.Law"
     },
     {
@@ -60,7 +65,7 @@
 ---
 ## Why does California's anti-indemnity law matter for certificates?
 
-GCs ask for [additional insured](/dictionary/additional-insured/) status partly to back up the subcontract's indemnity. In California, the indemnity a contract can require is limited by statute. The insurance requirement is limited along with it.
+[Additional insured](/dictionary/additional-insured/) requirements and indemnity clauses sit in the same subcontract. In California, the statute limits both: section 2782.05 voids certain provisions that purport to "insure or indemnify" a contractor.
 
 ## What does California Civil Code 2782 limit?
 

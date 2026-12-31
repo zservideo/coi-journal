@@ -2,7 +2,7 @@
 
 Analyst brief R-28, COI Journal Resource Center. In four states, workers comp comes only from a state fund. That changes what a trade can show you, and it opens a gap your standard requirements may not catch.
 
-In Ohio, North Dakota, Washington and Wyoming, employers must buy workers comp from the state fund unless they're authorized to self-insure. State fund coverage doesn't include employer's liability, so trades there add stop gap coverage, often on their general liability policy. A GC should ask for state fund proof plus the stop gap endorsement.
+In Ohio, North Dakota, Washington and Wyoming, employers must buy workers comp from the state fund unless they're authorized to self-insure. State fund coverage doesn't include employer's liability, so trades there add stop gap coverage, which can be added to a general liability policy. A GC should ask for state fund proof plus the stop gap endorsement.
 
 Question: How do workers comp and employer's liability requirements work for trades in Ohio, North Dakota, Washington and Wyoming?
 
@@ -11,41 +11,40 @@ By COI Journal News Staff. November 24, 2026. Docket COIJ-26-0029. Published by 
 ## Key findings
 
 - North Dakota, Ohio, Washington and Wyoming are the four monopolistic states. Employers there, except those authorized to self-insure, must buy workers comp from the state fund.
-- Workers comp in those states doesn't include employer's liability. Contractors usually add it as stop gap coverage, often on their general liability policy.
-- A certificate for a trade in a monopolistic state may show no private workers comp policy at all. That's normal. A missing stop gap endorsement isn't.
+- Workers comp from those state funds doesn't include employer's liability. The Hartford says employers there will likely need to add it to their general liability policy, as stop gap coverage.
+- A certificate for a trade in a monopolistic state may show no private workers comp policy at all. That's expected. A missing stop gap endorsement is a gap.
 - Federal contracts recognize this: FAR's $100,000 employer's liability minimum doesn't apply in states with exclusive or monopolistic funds.
 
 ## Which states are monopolistic for workers comp?
 
-In most states, employers buy workers comp from private insurers. In four, they can't. [IRMI](https://www.irmi.com/articles/expert-commentary/navigating-the-workers-compensation-residual-market) puts it plainly: in North Dakota, Ohio, Washington and Wyoming, all employers except those authorized to self-insure must buy workers comp from the state fund. [The Hartford's guide](https://www.thehartford.com/workers-compensation/monopolistic-states) adds that Puerto Rico and the U.S. Virgin Islands also have state funds.
+In four states, employers can't buy workers comp from private insurers. [IRMI](https://www.irmi.com/articles/expert-commentary/navigating-the-workers-compensation-residual-market) puts it plainly: in North Dakota, Ohio, Washington and Wyoming, all employers except those authorized to self-insure must buy workers comp from the state fund. [The Hartford's guide](https://www.thehartford.com/workers-compensation/monopolistic-states) adds that Puerto Rico and the U.S. Virgin Islands also have state funds.
 
 ## Does state fund coverage include employer's liability?
 
-A standard workers comp policy has two parts: Part One pays statutory benefits to injured workers, and Part Two, employer's liability, defends the employer against lawsuits related to those injuries. Most subcontracts require limits for both.
+Per [InsuranceXDate's summary of the standard NCCI policy, WC 00 00 00,](https://insurancexdate.com/insurance-forms/WC/WC-00-00-00/) Part One pays the statutory benefits of the listed states and Part Two covers employer's liability suits.
 
-State fund coverage in monopolistic states doesn't include employer's liability, per The Hartford. Contractors there typically add it as **stop gap** coverage, often by endorsement to their general liability policy.
+State fund coverage in monopolistic states doesn't include employer's liability, per The Hartford, which says employers will likely need to add it to their general liability policy as **stop gap** coverage. InsuranceXDate notes private policies in those states are limited to employer's liability, through WC 00 03 03.
 
 ## Why does stop gap coverage matter to a GC?
 
-Employer's liability is what responds when an injured worker's claim turns into a third-party suit, including claims that come back to the GC through indemnity. If a trade working in Ohio or Washington shows you only a state fund certificate, there may be no employer's liability coverage at all.
+Part Two pays damages the employer legally owes for employee injuries outside the comp system, including third-party-over actions, per InsuranceXDate. If a trade working in Ohio or Washington shows you only state fund proof, there may be no employer's liability coverage at all.
 
 ## What does workers comp proof look like in a monopolistic state?
 
-- **No private workers comp policy on the [ACORD 25](https://coijournal.com/dictionary/certificate-of-insurance/).** The trade's state fund coverage is proved by the fund's own certificate or lookup, not the ACORD form.
+- **No private workers comp policy on the [ACORD 25](https://coijournal.com/dictionary/certificate-of-insurance/).** Statutory coverage comes from the state fund, so check proof with the fund itself.
 - **Stop gap on the general liability policy.** Look for an employer's liability or stop gap endorsement with limits that match your requirement.
-- **Multi-state trades.** A trade based in Indiana working on your Ohio job needs Ohio state fund coverage for that work. Its Indiana policy's other states coverage may not reach a monopolistic state.
+- **Multi-state trades.** A trade based in Indiana working on your Ohio job needs Ohio state fund coverage for that work. The state fund writes Part One in Ohio, so the Indiana policy can't supply it.
 
 *Workers comp proof in monopolistic states and everywhere else*
 | Item | Most states | Ohio, North Dakota, Washington, Wyoming |
 |---|---|---|
 | Who writes workers comp | Private insurers | The state fund, unless the employer is authorized to self-insure |
 | Employer's liability | Part Two of the workers comp policy | Not in state fund coverage; bought as stop gap |
-| Where the proof is | The ACORD 25 | The fund's own certificate or lookup, plus a stop gap endorsement |
-| NCCI waiver of subrogation | Available | Doesn't apply; the fund sets its own rules |
+| Where the proof is | The ACORD 25 and the policy | The state fund, plus a stop gap endorsement |
 
 ## Can a trade give a workers comp waiver of subrogation in a monopolistic state?
 
-Many subcontracts require a workers comp waiver of subrogation. The NCCI form most GCs know doesn't apply to state funds, which set their own rules. Check what the fund allows before you require it, and don't hold up a trade over a form that doesn't exist in that state. See our brief on [waivers of subrogation](https://coijournal.com/reports/waiver-of-subrogation-endorsements/).
+The NCCI waiver form, WC 00 03 13, is an endorsement to a private NCCI policy, and in these four states the state fund writes Part One. Ask the fund what it offers before you require a waiver, so a trade isn't held up over a form the fund doesn't issue. See our brief on [waivers of subrogation](https://coijournal.com/reports/waiver-of-subrogation-endorsements/).
 
 ## What employer's liability does FAR require in monopolistic states?
 
@@ -67,26 +66,27 @@ North Dakota, Ohio, Washington and Wyoming. In those four states, all employers 
 
 ### What is stop gap coverage?
 
-Stop gap coverage is employer's liability insurance bought separately in a monopolistic state, because state fund workers comp doesn't include it. It defends the employer against lawsuits related to workplace injuries, the role Part Two of a standard workers comp policy plays elsewhere. Contractors often add it by endorsement to their general liability policy.
+Stop gap coverage is employer's liability insurance bought separately in a monopolistic state, because state fund workers comp doesn't include it. Elsewhere, Part Two of the standard workers comp policy covers employer's liability suits. The Hartford says employers in monopolistic states will likely need to add it to their general liability policy.
 
 ### Why does a GC need to see stop gap coverage?
 
-Employer's liability is what responds when an injured worker's claim becomes a third-party suit, including claims that come back to the GC through indemnity. If a trade working in Ohio or Washington shows only a state fund certificate, it may have no employer's liability coverage at all. Ask for the stop gap endorsement and check its limits.
+Employer's liability pays damages the employer legally owes for employee injuries outside the comp system, including third-party-over actions, per InsuranceXDate's summary of the NCCI policy. If a trade working in Ohio or Washington shows only state fund proof, it may have no employer's liability coverage at all. Ask for the stop gap endorsement and check its limits.
 
 ### Does an out-of-state trade's workers comp policy cover work in Ohio?
 
-Not necessarily. A trade based in Indiana working on your Ohio job needs Ohio state fund coverage for that work. Its Indiana policy's other states coverage may not reach a monopolistic state. Ask for proof from the Ohio fund for any trade crossing into one of the four states.
+Not for statutory benefits. Per InsuranceXDate's summary of the NCCI policy, the state fund writes Part One in the monopolistic states, and private policies there are limited to employer's liability. A trade based in Indiana working on your Ohio job needs Ohio state fund coverage. Ask for proof from the Ohio fund for any trade crossing into one of the four states.
 
 ### Can a trade provide a workers comp waiver of subrogation in a monopolistic state?
 
-The NCCI waiver form most GCs know doesn't apply to state funds, which set their own rules. Check what the fund allows before you require a waiver, and write requirements for those projects that match what's available. Don't hold up a trade over a form that doesn't exist in that state.
+The NCCI waiver form, WC 00 03 13, is an endorsement to a private NCCI policy, and the state fund writes Part One in those four states. Ask the fund what it offers before you require a waiver, and write requirements for those projects that match what's available, so a trade isn't held up over a form the fund doesn't issue.
 
 ## How we wrote this
 
-Based on IRMI commentary (Christine Fuge, 2024), The Hartford's guide to monopolistic states, and FAR 28.307-2. State fund rules and proof of coverage tools differ; check each fund's current site. General information, not legal or insurance advice.
+Based on IRMI commentary (Christine Fuge, 2024), The Hartford's guide to monopolistic states, an InsuranceXDate summary of the NCCI WC 00 00 00 policy, and FAR 28.307-2. State fund rules and proof of coverage tools differ; check each fund's current site. General information, not legal or insurance advice.
 
 ## Sources
 
 - [Workers Compensation Residual Market](https://www.irmi.com/articles/expert-commentary/navigating-the-workers-compensation-residual-market), IRMI
 - [Monopolistic States for Workers' Compensation](https://www.thehartford.com/workers-compensation/monopolistic-states), The Hartford
+- [WC 00 00 00: Workers Compensation and Employers Liability Insurance Policy](https://insurancexdate.com/insurance-forms/WC/WC-00-00-00/), InsuranceXDate
 - [FAR Subpart 28.3: Insurance](https://www.acquisition.gov/far/subpart-28.3), Acquisition.gov

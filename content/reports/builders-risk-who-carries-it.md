@@ -4,8 +4,8 @@
   "short": "Builders risk",
   "question": "Who should carry builders risk insurance on a construction project, which parties should it insure, and what evidence should a GC collect to prove it?",
   "description": "A COI Journal white paper on builders risk: who buys it under AIA A201-2017, naming trades as insureds, waivers, deductibles and the evidence a GC needs.",
-  "dek": "Builders risk covers the work itself while it's being built. It is usually the owner's policy, but the GC and every trade depend on it, and a certificate alone rarely shows whether they're protected.",
-  "answer": "Under AIA A201-2017, the owner usually buys builders risk and pays its premiums and deductibles. The policy should insure the owner, contractor and subcontractors of every tier, with waivers of subrogation among them. A GC should collect a certificate with coverage dates, then the policy itself, and check limits, deductibles and who is named.",
+  "dek": "Builders risk covers the work itself while it's being built. Owners typically buy it, but the GC and every trade depend on it, and a certificate alone can't show the policy terms that decide whether they're protected.",
+  "answer": "Under AIA A201-2017, the owner buys builders risk and pays its premiums and deductibles. The policy should insure the owner, contractor and subcontractors of every tier, with waivers of subrogation among them. A GC should collect a certificate with coverage dates, then the policy itself, and check limits, deductibles and who is named.",
   "kind": "White paper",
   "number": "R-52",
   "date": "2026-12-24T06:30:00-05:00",
@@ -24,7 +24,7 @@
   "faq": [
     {
       "q": "Who usually buys builders risk insurance?",
-      "a": "The owner, on most projects using AIA documents. Steven Coombs wrote for IRMI that owners typically secure and maintain the required builders risk insurance, and that under A201-2017 the owner remains responsible for procuring it and paying the premiums and deductibles. Contractors can buy it too. AGC's 2025 checklist notes that some owners want the contractor to assume the risk of loss to the project."
+      "a": "Typically the owner. Steven Coombs wrote for IRMI that owners typically secure and maintain the required builders risk insurance, and that under A201-2017 the owner remains responsible for procuring it and paying the premiums and deductibles. Contractors can buy it too. AGC's 2025 checklist notes that some owners want the contractor to assume the risk of loss to the project."
     },
     {
       "q": "What does AIA A201-2017 require for builders risk?",
@@ -44,7 +44,7 @@
     },
     {
       "q": "What evidence proves builders risk coverage?",
-      "a": "Start with a certificate, then get the policy. AGC's checklist advises requesting a certificate of insurance with coverage dates and following up for the actual policy when available. Gorenberg notes A201-2017 requires the owner to provide evidence of coverage, most likely in the form of a certificate. Only the policy shows who is insured, the deductibles, sublimits and exclusions."
+      "a": "Start with a certificate, then get the policy. AGC's checklist advises requesting a certificate of insurance with coverage dates and following up for the actual policy when available. Gorenberg notes A201-2017 requires the owner to provide evidence of coverage, most likely in the form of a certificate. The policy is where the insureds, deductibles, sublimits and exclusions are written."
     },
     {
       "q": "What gaps should a GC look for in builders risk?",
@@ -121,9 +121,9 @@ Under A201-2017, the owner. Gorenberg writes, "The owner is responsible for paym
 
 ## What evidence should a GC collect?
 
-A certificate first, then the policy. AGC advises: "request a certificate of insurance with coverage dates and follow up for the actual policy when available." Gorenberg notes the owner's evidence will come "most likely in the form of a certificate of insurance," which can't show who is insured, the deductibles or the exclusions. See [a certificate is not coverage](/reports/certificate-is-not-coverage/).
+A certificate first, then the policy. AGC advises: "request a certificate of insurance with coverage dates and follow up for the actual policy when available." Gorenberg notes the owner's evidence will come "most likely in the form of a certificate of insurance." The policy itself sets out who is insured, the deductibles and the exclusions. See [a certificate is not coverage](/reports/certificate-is-not-coverage/).
 
-## What gaps show up most?
+## What gaps should a GC look for?
 
 1. **An operational property policy in place of builders risk.** AGC asks whether coverage is "part of an owner's operational property policy (where coverage may be limited)."
 2. **Delay and soft costs.** AGC asks, "Are there adequate limits for delay costs."
