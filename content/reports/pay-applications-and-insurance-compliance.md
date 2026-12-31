@@ -4,8 +4,8 @@
   "short": "Pay apps and insurance compliance",
   "question": "Can a general contractor hold payment to a trade contractor until its insurance is compliant, and how do GCs build that into the pay application process?",
   "description": "A COI Journal white paper on linking trade pay applications to insurance compliance: contract terms, the review step before payment, and keeping it fair.",
-  "dek": "Nothing gets a missing endorsement faster than a held check. That pressure works only if the subcontract allows it and the process runs the same way every month.",
-  "answer": "A general contractor can usually hold payment until a trade's insurance is compliant if the subcontract makes current certificates and endorsements a condition of payment, subject to state prompt payment laws. The control works best as a routine check before each pay application is approved, with specific notices and fast release once the gap is fixed.",
+  "dek": "Tying pay applications to insurance compliance is a control EPIC recommends. It works only if the subcontract allows it and the process runs the same way every month.",
+  "answer": "A subcontract can make current certificates and endorsements a condition of payment, and EPIC recommends provisions allowing payment to be withheld when coverage is incomplete or misaligned. State prompt payment laws may limit holds. The control works best as a routine check before each pay application is approved, with specific notices and fast release once the gap is fixed.",
   "kind": "White paper",
   "number": "R-38",
   "date": "2026-11-25T06:30:00-05:00",
@@ -17,14 +17,14 @@
   ],
   "takeaways": [
     "EPIC's 2026 guidance recommends contract provisions that allow payment to be withheld when insurance coverage is incomplete or misaligned.",
-    "Put the right in the subcontract first. Holding payment without it invites a dispute.",
+    "Put the right in the subcontract first, drafted by counsel for each state you work in.",
     "Run the compliance check as a step before each pay application is approved, not as a separate project.",
-    "Apply it evenly and say so in advance. A rule enforced only on the trades you're unhappy with is hard to defend."
+    "Apply it evenly and say so in advance, at award and in writing."
   ],
   "faq": [
     {
       "q": "Can a GC withhold payment for missing insurance?",
-      "a": "Usually, if the subcontract makes current certificates and endorsements that meet the project requirements a condition of payment. State prompt payment statutes and public contract rules may limit what you can hold and for how long, so have counsel review the clause. EPIC recommends contract provisions that allow withholding when coverage is incomplete or misaligned."
+      "a": "Only if the subcontract allows it, for example by making current certificates and endorsements that meet the project requirements a condition of payment. State prompt payment statutes and public contract rules may limit what you can hold and for how long, so have counsel review the clause. EPIC recommends contract provisions that allow withholding when coverage is incomplete or misaligned."
     },
     {
       "q": "What should a payment-hold clause cover?",
@@ -36,7 +36,7 @@
     },
     {
       "q": "How do you keep payment holds fair to trades?",
-      "a": "Apply the same rule to every trade and announce it at award, in writing. Make each notice specific, naming the missing endorsement, the policy and the date. Release payment as soon as the gap closes. A specific notice gets fixed. A vague one gets an argument and a slower fix."
+      "a": "Apply the same rule to every trade and announce it at award, in writing. Make each notice specific, naming the missing endorsement, the policy and the date. Release payment as soon as the gap closes. A specific notice tells the trade and its broker exactly what to fix."
     },
     {
       "q": "Do prompt payment laws limit holding payment for insurance?",
@@ -46,8 +46,8 @@
   "method": "Based on guidance from EPIC Insurance Brokers & Consultants (2026) and IRMI (Cheri Hanes, 2019) on payment-related controls. Prompt payment laws and contract terms vary by state and project. Ask counsel before withholding any payment. General information, not legal advice.",
   "sources": [
     {
-      "title": "Aligning Subcontractor Risk: What You Don't Know Can Hurt You",
-      "url": "https://www.epicbrokers.com/insights/aligning-subcontractor-risk/",
+      "title": "Aligning Subcontractor Risk (PDF)",
+      "url": "https://www.epicbrokers.com/wp-content/uploads/2026/06/epic_aligning-subcontractor-risk.pdf",
       "publisher": "EPIC Insurance Brokers & Consultants, Brian Donald and Wilson Long",
       "date": "June 2, 2026"
     },
@@ -68,7 +68,7 @@
 ---
 ## Why tie payment to insurance compliance?
 
-A deficiency notice asks a trade to call its broker. A held payment makes the trade call today. [EPIC's 2026 guidance on trade risk](https://www.epicbrokers.com/insights/aligning-subcontractor-risk/) recommends contract provisions that allow payment to be withheld when insurance coverage is incomplete or misaligned with the contract.
+A deficiency notice asks a trade to call its broker. A payment condition gives that call a deadline. [EPIC's 2026 guidance on trade risk](https://www.epicbrokers.com/wp-content/uploads/2026/06/epic_aligning-subcontractor-risk.pdf) says firms should include provisions addressing noncompliance with insurance requirements, "including the ability to withhold payment when coverage is incomplete or misaligned."
 
 ## What does the subcontract need to say?
 
@@ -77,7 +77,7 @@ The control is only as good as the subcontract language behind it. The pieces to
 - **The condition.** Current certificates and endorsements meeting the [project requirements](/reports/reading-a-coi-against-requirements/) are a condition of payment.
 - **The scope.** Whether a gap holds the whole payment or only part of it.
 - **The cure.** How a trade fixes it, and how fast payment follows.
-- **The law.** State prompt payment statutes ([AGC keeps a state-by-state map](https://agc.org/prompt-payment-state-state-map), and [IRMI explains how they interact with pay-when-paid clauses](https://www.irmi.com/articles/expert-commentary/pay-when-paid-clauses-and-prompt-payment-acts)) and public contract rules may limit what you can hold and for how long. This is where counsel earns their fee.
+- **The law.** State prompt payment statutes ([AGC keeps a state-by-state map](https://agc.org/prompt-payment-state-state-map), and [IRMI explains how they interact with pay-when-paid clauses](https://www.irmi.com/articles/expert-commentary/pay-when-paid-clauses-and-prompt-payment-acts)) and public contract rules may limit what you can hold and for how long. Have counsel review the clause.
 
 ## How does an insurance check fit the monthly pay application cycle?
 
@@ -99,11 +99,11 @@ The point is to make compliance a routine step, not an escalation. When it's rou
 ## How do you keep a payment hold fair?
 
 - **Same rule for every trade.** Announce it at award, in writing.
-- **Specific notices.** "Missing CG 20 37 for policy GL-123, expired 10/1" gets fixed. See [completed operations](/dictionary/completed-operations/) and our paper on [fixing gaps between brokers and GCs](/reports/fixing-gaps-brokers-gcs/). "Insurance noncompliant" gets an argument.
+- **Specific notices.** "Missing CG 20 37 for policy GL-123, expired 10/1" tells the trade what to fix. See [completed operations](/dictionary/completed-operations/) and our paper on [fixing gaps between brokers and GCs](/reports/fixing-gaps-brokers-gcs/). "Insurance noncompliant" doesn't.
 - **Fast release.** Hold no longer than the gap lasts.
 
 ## What other payment controls do GCs use?
 
-[IRMI's guidance on struggling trades](https://irmi.com/articles/expert-commentary/tackling-subcontractor-performance-issues-from-the-ground-up) lists other payment-side tools, including joint checks, payroll support, direct purchase of materials and more frequent pay applications. Those address financial risk. Insurance compliance is a separate condition and works best kept separate.
+[IRMI's guidance on struggling trades](https://irmi.com/articles/expert-commentary/tackling-subcontractor-performance-issues-from-the-ground-up) lists other payment-side tools, including joint checks, payroll support, direct purchase of materials and more frequent pay applications. IRMI lists those as mitigation strategies for financial issues. Insurance compliance is a separate condition.
 
 Pair this with a [defensible COI file](/reports/defensible-coi-file/), so every hold has a documented reason.

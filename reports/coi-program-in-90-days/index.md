@@ -1,8 +1,8 @@
 # Building a COI program from scratch in 90 days
 
-White paper R-41, COI Journal Resource Center. Plenty of GCs collect certificates. Fewer run a program: written requirements, the same review every time, follow-up that closes gaps, and renewals nobody has to remember. Here's a 90-day plan.
+White paper R-41, COI Journal Resource Center. Collecting certificates isn't the same as running a program: written requirements, the same review every time, follow-up that closes gaps, and renewals nobody has to remember. Here's a 90-day plan.
 
-A GC can build a contractor COI program in about 90 days. Spend the first 30 writing requirements down by project and trade tier. Spend days 31 to 60 running every active trade through one intake and review. Use days 61 to 90 to close gaps, set a renewal diary, tie compliance to pay applications and report.
+This plan builds a contractor COI program in about 90 days. Spend the first 30 writing requirements down by project and trade tier. Spend days 31 to 60 running every active trade through one intake and review. Use days 61 to 90 to close gaps, set a renewal diary, tie compliance to pay applications and report.
 
 Question: How should a general contractor with no formal process set up a contractor COI compliance program, step by step?
 
@@ -21,7 +21,7 @@ By COI Journal News Staff. December 7, 2026. Docket COIJ-26-0042. Published by F
 
 **Requirements.** For each project, write the insurance requirements as data: lines, limits, endorsements, parties, durations, carrier floor, each with its source clause. See our [data model for project requirements](https://coijournal.com/reports/project-requirements-data-model/).
 
-**Standard subcontract.** Have counsel review the insurance article in your template. [EPIC's 2026 guidance](https://www.epicbrokers.com/insights/aligning-subcontractor-risk/) recommends an annual contract language review and a standard template.
+**Standard subcontract.** Have counsel review the insurance article in your template. [EPIC's 2026 guidance](https://www.epicbrokers.com/wp-content/uploads/2026/06/epic_aligning-subcontractor-risk.pdf) recommends consistent use of a standard subcontract template and an annual review of contract language.
 
 **Owner.** Name one person who owns the program. A shared inbox isn't an owner.
 
@@ -33,7 +33,7 @@ By COI Journal News Staff. December 7, 2026. Docket COIJ-26-0042. Published by F
 
 **Log.** Every gap, by trade and project, with the date found. This becomes your baseline.
 
-**Lower tiers.** [ABC Carolinas' 2026 guidance](https://abccarolinas.org/subcontractor-management-strategic-risk-and-competitive-advantage-for-carolinas-commercial-contractors-in-2026/) calls for flowing compliance obligations down to lower-tier trades. Ask each trade for its list. See [lower-tier trades](https://coijournal.com/reports/lower-tier-trades-compliance/).
+**Lower tiers.** [ABC Carolinas' 2026 guidance](https://abccarolinas.org/subcontractor-management-strategic-risk-and-competitive-advantage-for-carolinas-commercial-contractors-in-2026/) calls for vetting the quality of a trade's own subcontractor management for lower-tier work, and for flowing wage and labor compliance requirements down. Ask each trade for its list. See [lower-tier trades](https://coijournal.com/reports/lower-tier-trades-compliance/).
 
 ## How does a GC close the gaps in days 61 to 90?
 
@@ -74,7 +74,7 @@ Treat your first month's numbers as your baseline and measure against yourself. 
 
 ### How long does it take to set up a COI compliance program?
 
-A GC with no formal process can stand one up in about 90 days, though timing varies with the number of active projects and trades. The plan has three phases: write the requirements down, run every active trade through one intake and review, then close gaps and set the renewal diary and reporting.
+Our plan stands one up in about 90 days for a GC with no formal process, though timing varies with the number of active projects and trades. The plan has three phases: write the requirements down, run every active trade through one intake and review, then close gaps and set the renewal diary and reporting.
 
 ### What is the first step in building a COI program?
 
@@ -90,7 +90,7 @@ Trades with a complete file, by project. Open gaps, by type and age. Days from r
 
 ### Why do COI compliance programs fail?
 
-The common breaks are requirements that live in one person's head, endorsements filed apart from certificates, renewals tracked in someone's calendar, and exceptions granted by phone with nothing written down. Each one means the next reviewer can't see what was decided, so the same gap opens again on the next project.
+Four breaks to watch for: requirements that live in one person's head, endorsements filed apart from certificates, renewals tracked in someone's calendar, and exceptions granted by phone with nothing written down. Each one means the next reviewer can't see what was decided, so the same gap opens again on the next project.
 
 ## How we wrote this
 
@@ -99,5 +99,5 @@ A practical plan from COI Journal News Staff, drawing on guidance from Munich Re
 ## Sources
 
 - [Proactively evaluating subcontractors: a key to mitigating risk](https://www.munichre.com/specialty/north-america/en/insights/construction-and-engineering/proactively-evaluating-subcontractors-a-key-to-mitigating-risk.html), Munich Re Specialty North America, October 3, 2025
-- [Aligning Subcontractor Risk: What You Don't Know Can Hurt You](https://www.epicbrokers.com/insights/aligning-subcontractor-risk/), EPIC Insurance Brokers & Consultants, Brian Donald and Wilson Long, June 2, 2026
+- [Aligning Subcontractor Risk (PDF)](https://www.epicbrokers.com/wp-content/uploads/2026/06/epic_aligning-subcontractor-risk.pdf), EPIC Insurance Brokers & Consultants, Brian Donald and Wilson Long, June 2, 2026
 - [Subcontractor Management: Strategic Risk and Competitive Advantage for Carolinas Commercial Contractors in 2026](https://abccarolinas.org/subcontractor-management-strategic-risk-and-competitive-advantage-for-carolinas-commercial-contractors-in-2026/), ABC Carolinas, April 15, 2026

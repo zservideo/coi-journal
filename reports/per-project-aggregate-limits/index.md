@@ -2,7 +2,7 @@
 
 Analyst brief R-26, COI Journal Resource Center. A trade's general liability policy has one aggregate limit for the year. Every claim on every job draws it down. A per project aggregate gives your job its own, but only if your project is on the schedule.
 
-A per project aggregate endorsement, usually ISO's CG 25 03, gives each scheduled project its own general aggregate limit on a trade contractor's general liability policy, so a large claim on another job can't use up the limit on yours. A GC can tell only from the endorsement and its schedule, never from the certificate alone.
+A per project aggregate endorsement, such as ISO's CG 25 03, gives each scheduled project its own general aggregate limit on a trade contractor's general liability policy, so a large claim on another job can't use up the limit on yours. A GC can tell only from the endorsement and its schedule, never from the certificate alone.
 
 Question: What is a per project aggregate endorsement, and how can a GC tell whether a trade contractor's general liability limit is shared across every job?
 
@@ -21,7 +21,7 @@ A general liability policy usually carries a per occurrence limit and a general 
 
 ## What does the CG 25 03 endorsement do?
 
-ISO's CG 25 03, Designated Construction Project(s) General Aggregate Limit, gives each scheduled project its own general aggregate. Per [InsuranceXDate's summary](https://insurancexdate.com/insurance-forms/CG/CG-25-03/), each project aggregate equals the general aggregate shown in the declarations, and ongoing operations losses that can be attributed to a scheduled project reduce only that project's aggregate.
+ISO's CG 25 03, Designated Construction Project(s) General Aggregate Limit, gives each scheduled project its own general aggregate. Per [InsuranceXDate's summary](https://insurancexdate.com/insurance-forms/CG/CG-25-03/), each project aggregate equals the general aggregate shown in the declarations, and ongoing operations losses that can be attributed only to a single scheduled project reduce that project's aggregate.
 
 [IRMI describes the purpose](https://www.irmi.com/term/insurance-definitions/designated-construction-project-general-aggregate-limit-endorsement) plainly: the endorsement enables a contractor to meet contract requirements to keep a specified amount of insurance for a specific project. ISO's companion form, [CG 25 04](https://insurancexdate.com/insurance-forms/CG/CG-25-04/), does the same for designated locations rather than projects.
 
@@ -41,7 +41,7 @@ ISO's CG 25 03, Designated Construction Project(s) General Aggregate Limit, give
 
 ## Why do project requirements ask for a per project aggregate?
 
-Owners, public agencies especially, often require the trade's aggregate to apply per project. A GC passing that requirement down needs proof that it applies to this project, not just that the trade owns some version of the endorsement. See [per project aggregate](https://coijournal.com/dictionary/per-project-aggregate/) in the Dictionary and our paper on [tracking per project requirements](https://coijournal.com/reports/per-project-requirements-and-renewals/).
+Owners and GCs commonly demand "per project aggregate" on certificates, InsuranceXDate notes, and IRMI says the endorsement lets a contractor meet a contract requirement for insurance applicable to a specific project. A GC passing that requirement down needs proof that it applies to this project, not just that the trade owns some version of the endorsement. See [per project aggregate](https://coijournal.com/dictionary/per-project-aggregate/) in the Dictionary and our paper on [tracking per project requirements](https://coijournal.com/reports/per-project-requirements-and-renewals/).
 
 ## How does a GC check a per project aggregate?
 
@@ -50,7 +50,7 @@ Owners, public agencies especially, often require the trade's aggregate to apply
 3. **Check the completed operations requirement separately.** If the owner wants dedicated completed operations limits, CG 25 03 alone won't meet it.
 4. **Re-check at renewal.** A new policy may carry a different schedule.
 
-A per project aggregate is one of the cheaper protections in a trade's program. It's also one of the easiest to claim on a certificate without actually having it for your job.
+A certificate can say per project aggregate applies. Only the endorsement's schedule shows whether your project is on it.
 
 ## Common questions
 
@@ -72,7 +72,7 @@ A certificate can say a per project aggregate applies, but it can't show which p
 
 ### What is the difference between CG 25 03 and CG 25 04?
 
-CG 25 03 gives a separate general aggregate to each designated construction project. CG 25 04 is ISO's companion form, which does the same for designated locations. Construction requirements usually ask for the project version, because a trade's exposure follows its jobs, not a fixed premises.
+CG 25 03 gives a separate general aggregate to each designated construction project. CG 25 04 is ISO's companion form, which does the same for designated locations. For construction work, InsuranceXDate lists general contractors and subcontractors with several projects at once as the ones who need CG 25 03.
 
 ## How we wrote this
 

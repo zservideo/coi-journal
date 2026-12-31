@@ -15,7 +15,7 @@ By COI Journal News Staff. November 13, 2026. Docket COIJ-26-0022. Published by 
 
 ## What a wrap-up is
 
-A wrap-up is a single insurance program bought for a whole project. In an owner controlled insurance program, or OCIP, the owner buys it. In a contractor controlled program, or CCIP, the GC or construction manager does, [according to IRMI](https://www.irmi.com/articles/expert-commentary/navigating-wrap-up-programs-in-construction-overcoming-challenges-with-best-practices). A wrap-up administrator usually handles enrollment and paperwork.
+A wrap-up is a single insurance program bought for a whole project. In an owner controlled insurance program, or OCIP, the owner buys it. In a contractor controlled program, or CCIP, the GC or construction manager does, [according to IRMI](https://www.irmi.com/articles/expert-commentary/navigating-wrap-up-programs-in-construction-overcoming-challenges-with-best-practices). The program is managed by a wrap-up administrator who handles enrollment and documentation, IRMI says.
 
 The usual lines are general liability, workers' comp and employer's liability, excess or umbrella and builder's risk, according to an [AGC continuing education paper](https://www.agc.org/sites/default/files/Files/RiskManagement/CLE%20Final_The%20Wonderful%20World%20of%20Wrap-Ups_OCIPs%20versus%20CCIPs.pdf). Enrolled trades get a certificate confirming enrollment and don't need their own policies for the covered project work.
 

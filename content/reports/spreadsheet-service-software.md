@@ -31,7 +31,7 @@
 
 **Software.** A system stores certificates and requirements, sends renewal requests and flags problems. Some products read the documents and compare them with each project's requirements automatically. Others mainly store and remind.
 
-Many companies end up with a mix: software plus a person, or a service that uses software.
+Models can also be mixed: software plus a person, or a service that uses software.
 
 ## What each does well, and where it breaks
 
@@ -56,7 +56,7 @@ Score each option from 0 to 3 on each line, weighted for your company.
 
 ## On cost
 
-Published cost estimates for manual tracking are scarce and mostly come from vendors. One, from BCS, puts it at $36,400 a year, based on 20 hours a week at $35 an hour. That is a self-reported estimate from a company that sells tracking software, and it measures only labor.
+The published estimate we found for the cost of manual tracking comes from a vendor. BCS puts it at $36,400 a year, based on 20 hours a week at $35 an hour. That is a self-reported estimate from a company that sells tracking software, and it measures only labor.
 
 The bigger cost doesn't appear in any time sheet: the claim that lands on your policy because a gap went unnoticed. When you compare models, weigh how likely each is to catch the gaps that matter, not only the hours it saves. Our white paper [A certificate is not coverage](/reports/certificate-is-not-coverage/) lists the gaps to test for.
 

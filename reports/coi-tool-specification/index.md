@@ -72,4 +72,4 @@ This is a vendor-neutral specification. It names no products and makes no claims
 
 ## Sources
 
-- [ACORD 25 Certificate of Liability Insurance (2025/12), as posted by the New York State Department of Financial Services](https://www.dfs.ny.gov/system/files/documents/2025/12/acord-25-2025-12-liability.pdf), ACORD / NY DFS
+- [ACORD 25 Certificate of Liability Insurance (2025/12), as filed with the Texas Department of Insurance](https://www.tdi.texas.gov/certificates/documents/s735694.pdf), ACORD / Texas Department of Insurance

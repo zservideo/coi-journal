@@ -4,7 +4,7 @@
   "short": "Additional insured endorsements, explained",
   "question": "What is an additional insured endorsement like CG 20 10, and why does a construction project need it?",
   "description": "A COI Journal white paper on additional insured endorsements: what CG 20 10, CG 20 37, CG 20 38 and the automatic forms do, and how to check them.",
-  "dek": "Additional insured status is one of the most commonly required pieces of a contractor's coverage, and a Y in a certificate's ADDL INSD column doesn't prove it. This is what the endorsements do, which ones matter on a construction job, and how to tell them apart.",
+  "dek": "Additional insured status is a key piece of a contractor's coverage for a GC, and a Y in a certificate's ADDL INSD column doesn't prove it. This is what the endorsements do, which ones matter on a construction job, and how to tell them apart.",
   "kind": "White paper",
   "number": "R-05",
   "date": "2026-11-13T00:00:00-05:00",
@@ -14,16 +14,19 @@
   "about": ["additional-insured", "completed-operations", "certificate-of-insurance"],
   "takeaways": [
     "An additional insured endorsement extends a contractor's general liability policy to protect someone else, usually the GC and the owner, for liability caused by the contractor's work.",
-    "CG 20 10 covers ongoing operations. CG 20 37 covers completed operations. A project usually needs both.",
+    "CG 20 10 covers ongoing operations. CG 20 37 covers completed operations, and is usually issued alongside CG 20 10.",
     "Automatic, or blanket, forms grant status to anyone the contractor agreed in a written contract to add, so the contract wording becomes part of the coverage.",
     "Since the 2013 ISO edition, additional insured coverage generally can't be broader than the contract requires. A weak requirement makes for weak coverage."
   ],
-  "method": "This paper draws on the ACORD 25 form and published analysis of ISO's additional insured endorsements by IRMI, the Independent Insurance Agents & Brokers of America and the Construction Defect Journal. Carriers also file their own forms, which can differ. General information, not legal or insurance advice. Updated Nov 17, 2026: removed an unsupported claim that additional insured status is the most often missing item.",
+  "method": "This paper draws on the ACORD 25 form and published analysis of ISO's additional insured endorsements by IRMI, Insurance Xdate and the Construction Defect Journal. Carriers also file their own forms, which can differ. General information, not legal or insurance advice. Updated Nov 17, 2026: removed an unsupported claim that additional insured status is the most often missing item.",
   "sources": [
     { "title": "Today's Additional Insured Endorsements: Revisiting the Impact of ISO Form Changes", "url": "https://www.irmi.com/articles/expert-commentary/todays-additional-insured-endorsements-revisiting-the-impact-of-iso-form-changes", "publisher": "IRMI, Gregory Podolak", "date": "March 1, 2015" },
-    { "title": "Chris Boggs on the 2019 ISO additional insured endorsements", "url": "https://na.iiaba.net/vu/Insurance/Commercial-Lines/CGL/Endorsements/Boggs2019AIEndorsements.aspx", "publisher": "Independent Insurance Agents & Brokers of America, Chris Boggs", "date": "December 20, 2019" },
+    { "title": "CG 20 10: Additional Insured, Owners, Lessees or Contractors, Scheduled Person or Organization", "url": "https://insurancexdate.com/insurance-forms/CG/CG-20-10/", "publisher": "Insurance Xdate" },
+    { "title": "CG 20 37: Additional Insured, Owners, Lessees or Contractors, Completed Operations", "url": "https://insurancexdate.com/insurance-forms/CG/CG-20-37/", "publisher": "Insurance Xdate" },
+    { "title": "CG 20 38: Additional Insured, Automatic Status for Other Parties When Required in Written Construction Agreement", "url": "https://insurancexdate.com/insurance-forms/CG/CG-20-38/", "publisher": "Insurance Xdate" },
+    { "title": "Making Your Bed: Blanket Additional Insured Endorsements and the Underlying Agreement", "url": "https://www.irmi.com/articles/expert-commentary/making-your-bed-blanket-additional-insured-endorsements-and-the-underlying-agreement", "publisher": "IRMI" },
     { "title": "The 2019 ISO Forms: Additions, Revisions, and Pitfalls", "url": "https://www.constructiondefectjournal.com/archives/inside-issue/2020/02/2019-iso-forms-additions-revisions-and-pitfalls", "publisher": "Construction Defect Journal, Saxe Doernberger & Vita", "date": "February 24, 2020" },
-    { "title": "ACORD 25 Certificate of Liability Insurance (2025/12), as posted by the New York State Department of Financial Services", "url": "https://www.dfs.ny.gov/system/files/documents/2025/12/acord-25-2025-12-liability.pdf", "publisher": "ACORD / NY DFS" }
+    { "title": "ACORD 25 Certificate of Liability Insurance (2025/12), as filed with the Texas Department of Insurance", "url": "https://www.tdi.texas.gov/certificates/documents/s735694.pdf", "publisher": "ACORD / Texas Department of Insurance" }
   ]
 }
 ---
@@ -37,26 +40,26 @@ That only works if the endorsement exists. The ACORD 25 says so in its own words
 
 ## The forms that matter on a construction job
 
-ISO, which writes the standard policy forms most carriers start from, publishes dozens of additional insured endorsements. On construction projects, a handful do most of the work.
+ISO writes standard policy forms, including a family of additional insured endorsements. On construction projects, these are the ones that come up.
 
-- **CG 20 10, ongoing operations, scheduled.** Covers the people named in its schedule for liability arising during the contractor's ongoing work.
-- **CG 20 37, completed operations, scheduled.** Covers the people named in its schedule for liability that arises after the work is finished. As the [Construction Defect Journal noted](https://www.constructiondefectjournal.com/archives/inside-issue/2020/02/2019-iso-forms-additions-revisions-and-pitfalls), it requires each additional insured to be listed in its schedule.
-- **CG 20 33 and CG 20 38, ongoing operations, automatic.** Grant status to parties the contractor agreed in a written construction contract to add, without naming each one. CG 20 38 reaches further up the contract chain, to parties the contractor's direct client is required to add.
-- **CG 20 39 and CG 20 40, completed operations, automatic.** Added in ISO's 2019 filing as the completed operations counterparts to CG 20 33 and CG 20 38, [according to IIABA](https://na.iiaba.net/vu/Insurance/Commercial-Lines/CGL/Endorsements/Boggs2019AIEndorsements.aspx).
+- **CG 20 10, ongoing operations, scheduled.** Covers the people named in its schedule for injury or damage caused by the contractor in the performance of ongoing operations, per [Insurance Xdate](https://insurancexdate.com/insurance-forms/CG/CG-20-10/).
+- **CG 20 37, completed operations, scheduled.** Covers the people named in its schedule for the period after the job is finished, per [Insurance Xdate](https://insurancexdate.com/insurance-forms/CG/CG-20-37/). As the [Construction Defect Journal noted](https://www.constructiondefectjournal.com/archives/inside-issue/2020/02/2019-iso-forms-additions-revisions-and-pitfalls), it requires each additional insured to be listed in its schedule.
+- **CG 20 33 and CG 20 38, ongoing operations, automatic.** Grant status to parties the contractor agreed in a written construction contract to add, without naming each one. CG 20 33 covers only the party in direct contract with the insured; [CG 20 38](https://insurancexdate.com/insurance-forms/CG/CG-20-38/) also reaches other parties the contractor is required to add under that contract.
+- **CG 20 39 and CG 20 40, completed operations, automatic.** New in ISO's 12 19 edition as the completed operations counterparts to CG 20 33 and CG 20 38, [according to the Construction Defect Journal](https://www.constructiondefectjournal.com/archives/inside-issue/2020/02/2019-iso-forms-additions-revisions-and-pitfalls).
 
 Carriers also write their own versions under their own form numbers. When the endorsement isn't an ISO form, read what it says rather than assuming it matches one.
 
 ## Ongoing and completed: you usually need both
 
-The most expensive mistake on this list is having one without the other. An ongoing operations endorsement stops responding when the work is done. Construction defect and many injury claims arrive later. See [completed operations](/dictionary/completed-operations/).
+CG 20 10 excludes injury or damage occurring after all work on the project is completed. Completed operations is the period when, in Insurance Xdate's words, "construction defect and post-completion injury claims typically arise." See [completed operations](/dictionary/completed-operations/).
 
 If the contract requires completed operations coverage for a number of years after completion, the endorsement has to exist and the contractor's policy has to keep being renewed with it for that whole time.
 
 ## Scheduled or automatic
 
-A scheduled form names you. An automatic form describes you, usually as anyone the contractor has agreed in a written contract to add.
+A scheduled form names you. An automatic form describes you, as a party the contractor agreed in a written contract to add.
 
-Automatic forms save paperwork and avoid missed names. They also make the subcontract part of the coverage. If the contract wasn't signed before the work started, wasn't in writing, or doesn't require additional insured status in the right terms, an automatic endorsement may not reach you.
+Automatic forms save paperwork and avoid missed names. They also make the subcontract part of the coverage. If the contract isn't in writing or doesn't require additional insured status in the right terms, an automatic endorsement may not reach you. [IRMI notes](https://www.irmi.com/articles/expert-commentary/making-your-bed-blanket-additional-insured-endorsements-and-the-underlying-agreement) that some blanket endorsements also require the contract to be executed before the loss.
 
 ## The contract sets the ceiling
 
@@ -68,8 +71,8 @@ The practical effect: what your subcontract asks for is now, in large part, what
 
 1. Ask for the endorsement itself, with its form number and edition date.
 2. Confirm it covers both ongoing and completed operations, or that you have one of each.
-3. On a scheduled form, confirm your exact legal name is in the schedule. On an automatic form, confirm your subcontract's wording and signature date fit its conditions.
+3. On a scheduled form, confirm your exact legal name is in the schedule. On an automatic form, confirm your subcontract's wording and execution date fit its conditions.
 4. Confirm the limits available meet what your contract requires.
-5. Check again at renewal. Endorsements don't automatically carry over.
+5. Check again at renewal, and ask for the renewal endorsements, not just a renewal certificate.
 
 See [additional insured](/dictionary/additional-insured/) in the COI Dictionary, and our brief on [how the ISO editions changed](/reports/iso-additional-insured-editions/).

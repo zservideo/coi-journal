@@ -19,7 +19,7 @@
   ],
   "method": "This is a vendor-neutral specification. It names no products and makes no claims about any. COI Journal is published by Forsured, which sells COI compliance software; this paper is written so it can be applied to Forsured's product as easily as to any other. General information, not legal or insurance advice.",
   "sources": [
-    { "title": "ACORD 25 Certificate of Liability Insurance (2025/12), as posted by the New York State Department of Financial Services", "url": "https://www.dfs.ny.gov/system/files/documents/2025/12/acord-25-2025-12-liability.pdf", "publisher": "ACORD / NY DFS" }
+    { "title": "ACORD 25 Certificate of Liability Insurance (2025/12), as filed with the Texas Department of Insurance", "url": "https://www.tdi.texas.gov/certificates/documents/s735694.pdf", "publisher": "ACORD / Texas Department of Insurance" }
   ]
 }
 ---

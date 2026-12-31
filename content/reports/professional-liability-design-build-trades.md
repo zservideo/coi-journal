@@ -4,7 +4,7 @@
   "short": "Design-build trade liability",
   "question": "When a trade contractor takes on design work, such as delegated design or design-build, why doesn't its general liability policy cover the design risk, and what should the GC require?",
   "description": "A COI Journal analyst brief on professional liability for design-build and delegated design trades: CG 22 79, CG 22 80 and what GCs should require.",
-  "dek": "Fire sprinkler layouts, curtain wall engineering, mechanical design. Trades take on design every day, often without calling it that. Their general liability policies are usually written to exclude it.",
+  "dek": "Fire sprinkler layouts, curtain wall engineering, mechanical design. Trades can take on design without calling it that. Victor notes general liability policies typically exclude it.",
   "answer": "Many contractors' general liability policies carry a professional services exclusion, such as ISO's CG 22 79 or CG 22 80, which removes coverage for design errors. A trade that does design-build or delegated design work needs contractors professional liability insurance. A GC should require it for any scope that includes design.",
   "kind": "Analyst brief",
   "number": "R-55",
@@ -31,15 +31,15 @@
     },
     {
       "q": "Which trades take on design work?",
-      "a": "More than most GCs track. Steven Davis and Ray Bustamante, in a 2012 article republished by RT Specialty, list fire protection, life safety and lighting, signage, roofing, mechanical, electrical and curtain walls as areas where design liability is assumed indirectly. Delegated design clauses, shop drawings stamped by a trade's engineer and performance specifications can all move design onto a trade."
+      "a": "Several. Steven Davis and Ray Bustamante, in a 2012 article republished by RT Specialty, list fire protection, life safety and lighting, signage, roofing, mechanical, electrical and curtain walls as areas where design liability is assumed indirectly. Delegated design clauses, shop drawings stamped by a trade's engineer and performance specifications can all move design onto a trade."
     },
     {
       "q": "What does contractors professional liability insurance cover?",
-      "a": "Errors and omissions in design or other professional services the contractor provides or arranges. Victor writes that a professional liability policy clearly covers this exposure, and that many include rectification expense coverage, which requires insurer approval before the expense is incurred. Todaro describes forms that cover the contractor's indirect design exposure, where a hired designer makes the error."
+      "a": "Errors and omissions in design or other professional services the contractor provides or arranges. Victor writes that a professional liability policy clearly covers this exposure, and that rectification expense coverage is often a supplementary coverage in those policies, which requires insurer approval before the expense is incurred. Todaro describes forms that cover the contractor's indirect design exposure, where a hired designer makes the error."
     },
     {
       "q": "Is the trade liable for a designer it hires?",
-      "a": "Generally, yes. Todaro wrote that the contractor is liable for the performance of that design professional's services, and that both the contractual and tort liability risks still belong to the contractor. So a mechanical trade that subcontracts its design to an engineer still answers to the GC for design errors, which is why its own professional coverage matters."
+      "a": "In most situations, yes. Todaro wrote that the contractor is liable for the performance of that design professional's services, and that both the contractual and tort liability risks still belong to the contractor. So a mechanical trade that subcontracts its design to an engineer still answers to the GC for design errors, which is why its own professional coverage matters."
     },
     {
       "q": "What should a GC require of a design-build trade?",
@@ -73,7 +73,7 @@
 ---
 ## Why does a trade's design work matter to a GC?
 
-Design moves onto trades all the time, through delegated design clauses, performance specifications and design-build subcontracts. Gene Todaro wrote in a [2009 NASBP article](https://www.nasbp.org/wp-content/uploads/2024/11/Contractor_Design_Exposures.pdf) that "Contractors who take on design responsibilities also take on design liability exposures." If the trade's insurance doesn't follow, the GC may be left holding a design claim. Our white paper on [exclusions that gut a trade's coverage](/reports/exclusions-that-gut-trade-coverage/) covers other limiting forms.
+Design can move onto trades through delegated design clauses, performance specifications and design-build subcontracts. Gene Todaro wrote in a [2009 NASBP article](https://www.nasbp.org/wp-content/uploads/2024/11/Contractor_Design_Exposures.pdf) that "Contractors who take on design responsibilities also take on design liability exposures." If the trade's insurance doesn't follow, the GC may be left holding a design claim. Our white paper on [exclusions that gut a trade's coverage](/reports/exclusions-that-gut-trade-coverage/) covers other limiting forms.
 
 ## Why won't the general liability policy cover it?
 

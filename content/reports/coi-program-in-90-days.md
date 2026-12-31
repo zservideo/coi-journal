@@ -4,8 +4,8 @@
   "short": "A COI program in 90 days",
   "question": "How should a general contractor with no formal process set up a contractor COI compliance program, step by step?",
   "description": "A COI Journal white paper laying out a 90-day plan for a GC to build a contractor COI program: requirements, intake, review, follow-up, renewals and reporting.",
-  "dek": "Plenty of GCs collect certificates. Fewer run a program: written requirements, the same review every time, follow-up that closes gaps, and renewals nobody has to remember. Here's a 90-day plan.",
-  "answer": "A GC can build a contractor COI program in about 90 days. Spend the first 30 writing requirements down by project and trade tier. Spend days 31 to 60 running every active trade through one intake and review. Use days 61 to 90 to close gaps, set a renewal diary, tie compliance to pay applications and report.",
+  "dek": "Collecting certificates isn't the same as running a program: written requirements, the same review every time, follow-up that closes gaps, and renewals nobody has to remember. Here's a 90-day plan.",
+  "answer": "This plan builds a contractor COI program in about 90 days. Spend the first 30 writing requirements down by project and trade tier. Spend days 31 to 60 running every active trade through one intake and review. Use days 61 to 90 to close gaps, set a renewal diary, tie compliance to pay applications and report.",
   "kind": "White paper",
   "number": "R-41",
   "date": "2026-12-07T06:30:00-05:00",
@@ -26,7 +26,7 @@
   "faq": [
     {
       "q": "How long does it take to set up a COI compliance program?",
-      "a": "A GC with no formal process can stand one up in about 90 days, though timing varies with the number of active projects and trades. The plan has three phases: write the requirements down, run every active trade through one intake and review, then close gaps and set the renewal diary and reporting."
+      "a": "Our plan stands one up in about 90 days for a GC with no formal process, though timing varies with the number of active projects and trades. The plan has three phases: write the requirements down, run every active trade through one intake and review, then close gaps and set the renewal diary and reporting."
     },
     {
       "q": "What is the first step in building a COI program?",
@@ -42,7 +42,7 @@
     },
     {
       "q": "Why do COI compliance programs fail?",
-      "a": "The common breaks are requirements that live in one person's head, endorsements filed apart from certificates, renewals tracked in someone's calendar, and exceptions granted by phone with nothing written down. Each one means the next reviewer can't see what was decided, so the same gap opens again on the next project."
+      "a": "Four breaks to watch for: requirements that live in one person's head, endorsements filed apart from certificates, renewals tracked in someone's calendar, and exceptions granted by phone with nothing written down. Each one means the next reviewer can't see what was decided, so the same gap opens again on the next project."
     }
   ],
   "method": "A practical plan from COI Journal News Staff, drawing on guidance from Munich Re Specialty (2025), EPIC (2026) and ABC Carolinas (2026), and on our earlier reports. Timing will vary with the number of active projects and trades. General information, not legal or insurance advice.",
@@ -54,8 +54,8 @@
       "date": "October 3, 2025"
     },
     {
-      "title": "Aligning Subcontractor Risk: What You Don't Know Can Hurt You",
-      "url": "https://www.epicbrokers.com/insights/aligning-subcontractor-risk/",
+      "title": "Aligning Subcontractor Risk (PDF)",
+      "url": "https://www.epicbrokers.com/wp-content/uploads/2026/06/epic_aligning-subcontractor-risk.pdf",
       "publisher": "EPIC Insurance Brokers & Consultants, Brian Donald and Wilson Long",
       "date": "June 2, 2026"
     },
@@ -74,7 +74,7 @@
 
 **Requirements.** For each project, write the insurance requirements as data: lines, limits, endorsements, parties, durations, carrier floor, each with its source clause. See our [data model for project requirements](/reports/project-requirements-data-model/).
 
-**Standard subcontract.** Have counsel review the insurance article in your template. [EPIC's 2026 guidance](https://www.epicbrokers.com/insights/aligning-subcontractor-risk/) recommends an annual contract language review and a standard template.
+**Standard subcontract.** Have counsel review the insurance article in your template. [EPIC's 2026 guidance](https://www.epicbrokers.com/wp-content/uploads/2026/06/epic_aligning-subcontractor-risk.pdf) recommends consistent use of a standard subcontract template and an annual review of contract language.
 
 **Owner.** Name one person who owns the program. A shared inbox isn't an owner.
 
@@ -86,7 +86,7 @@
 
 **Log.** Every gap, by trade and project, with the date found. This becomes your baseline.
 
-**Lower tiers.** [ABC Carolinas' 2026 guidance](https://abccarolinas.org/subcontractor-management-strategic-risk-and-competitive-advantage-for-carolinas-commercial-contractors-in-2026/) calls for flowing compliance obligations down to lower-tier trades. Ask each trade for its list. See [lower-tier trades](/reports/lower-tier-trades-compliance/).
+**Lower tiers.** [ABC Carolinas' 2026 guidance](https://abccarolinas.org/subcontractor-management-strategic-risk-and-competitive-advantage-for-carolinas-commercial-contractors-in-2026/) calls for vetting the quality of a trade's own subcontractor management for lower-tier work, and for flowing wage and labor compliance requirements down. Ask each trade for its list. See [lower-tier trades](/reports/lower-tier-trades-compliance/).
 
 ## How does a GC close the gaps in days 61 to 90?
 

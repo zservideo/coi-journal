@@ -8,7 +8,7 @@ By COI Journal News Staff. November 13, 2026. Docket COIJ-26-0003. Published by 
 
 - In each of the four cases, the problem sat behind the certificate: who the policy really covered, who wrote it, what it excluded, or who could sue whom.
 - Two Florida prosecutions allege certificates were rented to uncovered crews and that falsified certificates were issued by unlicensed companies. The defendants are presumed innocent.
-- An Illinois ruling shows how a general liability policy can leave a worker's death with almost nowhere to land when workers' comp isn't in force.
+- In an Illinois ruling, a general liability policy's employee injury exclusion barred coverage for a worker's death, and the contractor had no workers' comp in force.
 - The checks that would have mattered are simple: carrier license, the named insured, workers' comp in force, and the endorsements themselves.
 
 ## Why these four
@@ -19,7 +19,7 @@ We read each one for a single question. If you were the general contractor, what
 
 ## Case 1: certificates for rent
 
-**What was reported.** Florida authorities charged seven people in an alleged $100 million workers' comp scheme, [Insurance Journal reported](https://www.insurancejournal.com/magazines/mag-features/2026/09/07/883922.htm) in September. Prosecutors say shell companies bought thin coverage by underreporting payroll, then rented their certificates of insurance to subcontractors for a fee while crews were paid in cash. Ten insurers are named as alleged victims, and more than $2.4 million was seized.
+**What was reported.** Florida authorities charged seven people in an alleged $100 million workers' comp scheme, [Insurance Journal reported](https://www.insurancejournal.com/magazines/mag-features/2026/09/07/883922.htm) in September. The defendants allegedly created shell companies that obtained minimal coverage by greatly underreporting payroll, then "rented" their certificates of insurance to subcontractors for a fee, while workers were paid in cash. Ten insurers are listed as allegedly defrauded, and law enforcement seized more than $2.4 million.
 
 **What the certificate could show.** A real policy, a real carrier and real policy numbers. In the scheme prosecutors describe, the certificate may well be genuine. The problem is that the policy behind it was sized for a payroll that didn't include the people on your site.
 
@@ -27,17 +27,17 @@ We read each one for a single question. If you were the general contractor, what
 
 ## Case 2: coverage from a company that couldn't write it
 
-**What was reported.** A federal grand jury indicted two Destin, Florida men tied to The Wave Insurance and Hydrogen Deep, [according to Insurance Journal](https://www.insurancejournal.com/news/southeast/2026/10/29/890770.htm). Neither company was licensed to write property and casualty coverage in Florida. Prosecutors allege the men collected more than $651,000 in premiums and issued falsified certificates of insurance. Both pleaded not guilty, and trial is set for December 14.
+**What was reported.** A federal grand jury indicted two Destin, Florida men tied to The Wave Insurance and Hydrogen Deep, [according to Insurance Journal](https://www.insurancejournal.com/news/southeast/2026/10/29/890770.htm). Neither company was licensed to operate as a property-casualty insurer in Florida. The indictment alleges the men accepted more than $651,000 in premium payments and provided falsified certificates of insurance. Both pleaded not guilty, and trial is set for December 14.
 
 **What the certificate could show.** A carrier name. A certificate doesn't tell you whether that carrier is allowed to write the coverage in your state.
 
-**The check that matters.** Look up the carrier with your state insurance department or the NAIC's [Consumer Insurance Search](https://content.naic.org/cis_consumer_information.htm) before you accept the certificate. It takes a few minutes, once per carrier, and you can reuse the answer across trades.
+**The check that matters.** Look up the carrier with your state insurance department before you accept the certificate. It takes a few minutes, once per carrier, and you can reuse the answer across trades.
 
 ## Case 3: the exclusion that left nothing to pay
 
-**What was reported.** An Illinois appellate court ruled that Mt. Hawley owes Stone Development no indemnity for a carpenter killed on his first day at a Waukegan hotel site, [Business Insurance reported](https://www.businessinsurance.com/insurer-prevails-in-coverage-dispute-over-carpenters-death/). The policy's employee injury exclusion applied, and Stone had no workers' comp in force. The estate holds a $2.65 million agreed judgment. Mt. Hawley paid $250,000 toward it.
+**What was reported.** An Illinois appeals court ruled that Mt. Hawley owes Stone Development no indemnity for a carpenter killed on his first day at a Waukegan hotel site, [Business Insurance reported](https://www.businessinsurance.com/insurer-prevails-in-coverage-dispute-over-carpenters-death/). The policy's employee injury exclusion barred coverage, and Stone had no workers compensation coverage in effect. The estate sought coverage for a $2.65 million agreed judgment. Mt. Hawley agreed to pay $250,000 toward it while the coverage fight continued.
 
-**What the certificate could show.** A general liability policy with real limits. General liability usually excludes injuries to the insured's own employees, because workers' comp is meant to cover them.
+**What the certificate could show.** A general liability policy with real limits. It can't show how the policy's employee injury exclusion will apply to a worker on your site.
 
 **The check that matters.** Treat workers' comp as its own requirement, not a line to skim. If a trade's certificate shows general liability but no workers' comp, or workers' comp that has lapsed, stop and ask before the crew starts.
 
@@ -51,7 +51,7 @@ We read each one for a single question. If you were the general contractor, what
 
 ## The market backdrop
 
-Carriers are leaning into construction. Zurich said its U.S. construction premiums grew 17% in the first nine months of 2026, while North American rates held flat, [Business Insurance reported](https://www.businessinsurance.com/zurich-north-american-premiums-rise-5-as-construction-business-grows/). When carriers compete for construction business on flat rates, brokers have more room to ask for the endorsements project requirements call for. It's a good time to ask.
+Zurich said its U.S. construction premiums grew 17% in the first nine months of 2026, while North American rates held flat, [Business Insurance reported](https://www.businessinsurance.com/zurich-north-american-premiums-rise-5-as-construction-business-grows/).
 
 ## What the four cases have in common
 
@@ -59,7 +59,7 @@ None of these stories is about a sloppy certificate. Each turns on a question th
 
 1. **Who does the policy actually cover?** The named insured, and whether it's the company on your site.
 2. **Who wrote it?** A carrier licensed for that coverage in your state.
-3. **What does it leave out?** Employee injuries under general liability, which is why workers' comp has to be in force.
+3. **What does it leave out?** In the Illinois case, injuries to employees, and no workers' comp was in force to pick them up.
 4. **Will it respond when trades collide?** The endorsements themselves, not the boxes that summarize them.
 
 All four questions can be answered before work starts. That's the practical lesson: the certificate is where verification begins, not where it ends.
@@ -75,4 +75,3 @@ This brief is based entirely on published reporting by Insurance Journal and Bus
 - [Insurer prevails in coverage dispute over carpenter's death](https://www.businessinsurance.com/insurer-prevails-in-coverage-dispute-over-carpenters-death/), Business Insurance, Louise Esola, October 2, 2026
 - [Idaho high court revives injured worker's lawsuit against contractor](https://www.businessinsurance.com/idaho-high-court-revives-injured-workers-lawsuit-against-contractor/), Business Insurance, Gavin Souter, October 22, 2026
 - [Zurich North American premiums rise 5% as construction business grows](https://www.businessinsurance.com/zurich-north-american-premiums-rise-5-as-construction-business-grows/), Business Insurance, Gavin Souter, November 12, 2026
-- [Consumer Insurance Search](https://content.naic.org/cis_consumer_information.htm), National Association of Insurance Commissioners

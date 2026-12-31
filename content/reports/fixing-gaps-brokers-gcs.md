@@ -4,7 +4,7 @@
   "short": "Closing a gap without the email chain",
   "question": "How can brokers and general contractors fix contractor coverage gaps faster, without endless email back-and-forth?",
   "description": "A COI Journal white paper on a deficiency workflow that helps GCs, trades and brokers close contractor coverage gaps in one pass instead of an email chain.",
-  "dek": "Most coverage gaps take weeks to close not because they're hard, but because the request is vague, goes to the wrong person, or arrives without the requirement it's measured against. Here is a workflow that fixes that.",
+  "dek": "A coverage gap can take weeks to close, not because it's hard, but because the request is vague, goes to the wrong person, or arrives without the requirement it's measured against. Here is a workflow that fixes that.",
   "kind": "White paper",
   "number": "R-12",
   "date": "2026-11-13T00:00:00-05:00",
@@ -19,13 +19,13 @@
   ],
   "method": "This qualitative paper describes a workflow built from the structure of the ACORD 25 and common subcontract requirements. It does not measure how long gaps take to close; the COI Gap Index broker panel will. General information, not legal or insurance advice.",
   "sources": [
-    { "title": "ACORD 25 Certificate of Liability Insurance (2025/12), as posted by the New York State Department of Financial Services", "url": "https://www.dfs.ny.gov/system/files/documents/2025/12/acord-25-2025-12-liability.pdf", "publisher": "ACORD / NY DFS" }
+    { "title": "ACORD 25 Certificate of Liability Insurance (2025/12), as filed with the Texas Department of Insurance", "url": "https://www.tdi.texas.gov/certificates/documents/s735694.pdf", "publisher": "ACORD / Texas Department of Insurance" }
   ]
 }
 ---
 ## Why gaps take so long
 
-A typical deficiency email says "Your COI is not compliant, please send a corrected certificate." It goes to the trade's office manager, who forwards it to the broker, who doesn't know which requirement failed, who asks, who waits. Three rounds later, someone sends the same certificate again.
+Picture a deficiency email that says "Your COI is not compliant, please send a corrected certificate." It goes to the trade's office manager, who forwards it to the broker, who doesn't know which requirement failed, who asks, who waits. Three rounds later, someone sends the same certificate again.
 
 The fix isn't faster email. It's a better first message.
 
@@ -45,14 +45,14 @@ A broker can answer that message without a single follow-up question.
 
 Classify each gap before you send it.
 
-- **Paper fix.** The coverage almost certainly exists; the proof is missing. A Y in the ADDL INSD column with no endorsement attached is the classic case. These should close in days.
-- **Coverage fix.** The policy itself has to change: a higher umbrella, a completed operations endorsement the policy doesn't carry, a waiver on workers' comp. These take a carrier, a premium and longer. Some can't be done.
+- **Paper fix.** The coverage may well exist; the proof is missing. A Y in the ADDL INSD column with no endorsement attached is the classic case.
+- **Coverage fix.** The policy itself has to change: a higher umbrella, a completed operations endorsement the policy doesn't carry, a waiver on workers' comp. These can take a carrier, a premium and more time. Some may not be available.
 
 Paper fixes and coverage fixes need different people and different deadlines. Mixing them in one email slows both.
 
 ## Who gets it
 
-Send the notice to the person who can fix it: the trade's broker, whose name is in the producer box on the certificate. Copy the trade. Brokers are the ones who can issue endorsements, ask carriers for changes and explain what's possible.
+Send the notice to the person who can fix it: the trade's broker, whose name is in the producer box on the certificate. Copy the trade. Brokers can request endorsements and carrier changes and explain what's possible.
 
 ## The loop
 
@@ -64,8 +64,8 @@ Send the notice to the person who can fix it: the trade's broker, whose name is 
 
 ## What brokers can do from their side
 
-The same loop works in reverse. A broker who reads the GC's exhibit before issuing the certificate, and sends the endorsements with it, prevents most notices from being sent at all. See [The broker's side of the COI](/reports/broker-coi-request-load/).
+The same loop works in reverse. A broker who reads the GC's exhibit before issuing the certificate, and sends the endorsements with it, can head off notices before they're sent. See [The broker's side of the COI](/reports/broker-coi-request-load/).
 
 ## The shared record
 
-The email chain exists because nobody shares one record of what's required, what's been received and what's still open. Whatever tool you use, a spreadsheet, a portal or software, the goal is the same: one record both sides can see, where each gap has a requirement, a status and a date.
+Email chains grow when nobody shares one record of what's required, what's been received and what's still open. Whatever tool you use, a spreadsheet, a portal or software, the goal is the same: one record both sides can see, where each gap has a requirement, a status and a date.

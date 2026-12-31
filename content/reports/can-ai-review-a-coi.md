@@ -12,7 +12,7 @@
   "docket": "COIJ-26-0011",
   "about": ["certificate-of-insurance", "additional-insured", "completed-operations"],
   "takeaways": [
-    "Most of a COI review is extraction and comparison: read the certificate and endorsements, read the requirements, match line by line. That is work AI does well.",
+    "Most of a COI review is extraction and comparison: read the certificate and endorsements, read the requirements, match line by line. That is the part software can be built to do.",
     "AI review is only as good as the documents it gets. It can't check an endorsement nobody sent.",
     "Some calls need a person: whether a carrier's own form is equivalent to an ISO form, whether to accept a shortfall, and what to do about it.",
     "Insurers' own AI use is now under regulator scrutiny; the NAIC's model bulletin on AI governance has been adopted by 24 states and D.C. Buyers can ask vendors similar governance questions."
@@ -33,9 +33,9 @@ A certificate review has four steps.
 3. **Compare** them line by line and mark what passes and what fails.
 4. **Decide** what to do about each failure.
 
-Steps one to three are reading and matching. They are the kind of structured document work current AI systems handle well, at a speed and consistency no person on a deadline can match across hundreds of certificates. Step four is a judgment call.
+Steps one to three are reading and matching, the kind of structured document work software can be built to do. Step four is a judgment call.
 
-## Where AI does well
+## What AI can be asked to do
 
 - **Extraction.** Pulling limits, dates, names and form numbers from certificates and endorsements, including scanned ones.
 - **Matching.** Checking each requirement against what the documents show, and doing it the same way every time.
@@ -68,4 +68,4 @@ The bulletin applies to insurers, not to GCs or their software. But its question
 
 ## The bottom line
 
-AI can do most of the reading and matching in a COI review, faster and more consistently than people can. People still own the exceptions and the decisions. The best setup lets machines find the gaps and lets people decide what to do about them. See our brief on [what insurance regulators say about AI](/reports/naic-ai-bulletin-and-coi-review/).
+AI can be asked to do the reading and matching in a COI review. People still own the exceptions and the decisions. A sensible setup lets software flag the gaps and lets people decide what to do about them. See our brief on [what insurance regulators say about AI](/reports/naic-ai-bulletin-and-coi-review/).

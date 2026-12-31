@@ -26,7 +26,7 @@
 ---
 ## Why public exhibits are worth reading
 
-Private subcontract insurance exhibits are rarely published. Public owners post theirs. That makes them a useful benchmark for anyone writing or reviewing requirements. We compared two: Oregon DOT's exhibit for its grantees' subcontractors, and Sonoma County's template for construction and public works.
+Some public owners post their insurance exhibits online. That makes them a useful benchmark for anyone writing or reviewing requirements. We compared two: Oregon DOT's exhibit for its grantees' subcontractors, and Sonoma County's template for construction and public works.
 
 ## Line by line
 
@@ -38,7 +38,7 @@ Private subcontract insurance exhibits are rarely published. Public owners post 
 
 **Umbrella and excess.** Both let primary and excess combine to meet the minimums. Oregon DOT requires the excess to be true following form or broader.
 
-**Additional insured.** Oregon DOT names the state, the Transportation Commission and ODOT on general liability and auto, specifies CG 20 10 07 04 for ongoing and CG 20 37 07 04 for completed operations, or equivalent, and requires the endorsements with the certificates. Sonoma names the county and its people for ongoing and completed operations, without form numbers in its standard language.
+**Additional insured.** Oregon DOT names the state, the Transportation Commission and ODOT on general liability and auto, specifies CG 20 10 07 04 for ongoing and CG 20 37 07 04 for completed operations, or equivalent, and requires the endorsements with the certificates. Sonoma names the owner and its people as additional insureds for ongoing and completed operations.
 
 **Primary and noncontributory.** Both require it.
 
@@ -58,6 +58,6 @@ Private subcontract insurance exhibits are rarely published. Public owners post 
 
 1. **Flow-down is real work.** A GC on an ODOT-funded job and a Sonoma job is running two different rule sets for the same trades. See [One set of rules per project](/reports/per-project-requirements-and-renewals/).
 2. **Specificity helps everyone.** Oregon DOT's named forms make review a yes or no. Unnamed forms require judgment about equivalence.
-3. **Both owners distrust the certificate alone.** That's the strongest signal in either document.
+3. **Both owners ask for more than the certificate.** Oregon DOT wants the endorsements with the certificates, and Sonoma says a certificate statement is not sufficient.
 
 Our [field guide to subcontract insurance requirements](/reports/subcontract-insurance-requirements/) uses both exhibits as worked examples.

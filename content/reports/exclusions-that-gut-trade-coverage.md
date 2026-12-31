@@ -5,7 +5,7 @@
   "question": "Which general liability exclusions and limitation endorsements can leave a trade contractor, and the GC relying on it, without coverage even when the certificate looks fine?",
   "description": "A COI Journal white paper on general liability exclusions that hollow out a trade's coverage: residential, EIFS, height, subsidence, action over, CG 22 94 and more.",
   "dek": "A certificate shows a policy, a limit and dates. It doesn't show the endorsements that remove whole categories of work. For some trades, those endorsements are the difference between coverage and none.",
-  "answer": "Common culprits include residential exclusions, EIFS exclusions, height limits, subsidence exclusions, action over and injury to employee exclusions, CG 22 94 for subcontracted work and total pollution exclusions. None shows on an ACORD 25. A GC finds them only by asking for the trade's endorsement list and comparing it to the trade's actual scope.",
+  "answer": "Culprits include residential exclusions, EIFS exclusions, height limits, subsidence exclusions, action over and injury to employee exclusions, CG 22 94 for subcontracted work and total pollution exclusions. None shows on an ACORD 25. A GC finds them only by asking for the trade's endorsement list and comparing it to the trade's actual scope.",
   "kind": "White paper",
   "number": "R-47",
   "date": "2026-12-17T06:30:00-05:00",
@@ -18,7 +18,7 @@
   ],
   "takeaways": [
     "Broker Gary Grindle's 2024 Amwins list of common contractor limitation endorsements includes residential, subsidence, action over, cross suits, prior work and total pollution exclusions.",
-    "IRMI describes ISO's CG 21 86 EIFS exclusion as removing coverage for injury or damage connected in any way to the presence of an EIFS on the building.",
+    "IRMI describes EIFS exclusions as removing coverage for injury or damage connected in any way to the presence of an EIFS on the building. ISO's version is CG 21 86.",
     "CFMA notes these exclusions are generally not spelled out on the certificate. They sit in the policy's endorsements.",
     "The fix is a scope match: ask each trade for its forms and endorsements list and compare it to the work in the subcontract."
   ],
@@ -33,7 +33,7 @@
     },
     {
       "q": "What does an EIFS exclusion do?",
-      "a": "IRMI describes ISO's CG 21 86 as removing coverage for injury or damage connected in any way to the presence of an exterior insulation and finish system on the building. IRMI notes the standard form can reach work on other exterior fixtures of a building with EIFS. Many insurers now offer carve-backs for drainage EIFS systems."
+      "a": "IRMI describes an EIFS exclusion as removing coverage for injury or damage connected in any way to the presence of an exterior insulation and finish system on the building, and ISO's CG 21 86 as broad. IRMI says EIFS exclusions are common for installers and for other trades whose work could be tied to moisture, such as roofers, HVAC, window and plumbing contractors. Jencap says to negotiate a carve-back for drainage systems."
     },
     {
       "q": "What is an action over or injury to employee exclusion?",
@@ -90,7 +90,7 @@ Table: Exclusions that can remove a trade's coverage for the work
 | Exclusion | What it removes | Who should worry |
 |---|---|---|
 | Residential | Residential work, sometimes broad enough to include apartments | Trades on multifamily, mixed-use and condo jobs |
-| EIFS (ISO CG 21 86) | Injury or damage connected to an EIFS on the building | Exterior, stucco, window and roofing trades |
+| EIFS (ISO CG 21 86) | Injury or damage connected to an EIFS on the building | EIFS installers, and per IRMI roofers, HVAC, window and plumbing contractors |
 | Height | Work above a set height, such as three stories or 35 feet in CFMA's example | Roofing, glazing, steel and exterior trades |
 | Subsidence or earth movement | Damage from earth movement | Excavation, foundation and site work trades |
 | Action over or injury to employee | Claims that come back through indemnity when the trade's own worker is hurt | Every GC relying on a trade's indemnity, especially in New York |
@@ -102,7 +102,7 @@ Table: Exclusions that can remove a trade's coverage for the work
 ## How do residential, EIFS and height exclusions work?
 
 - **Residential.** Per Amwins, some residential exclusions are broad, including apartments, while others are narrower, covering condos, multi-unit buildings or tract homes, sometimes with annual caps on starts or units. Coverage for such work "may be excluded entirely."
-- **EIFS.** [Ann Hickman's IRMI commentary](https://www.irmi.com/articles/expert-commentary/construction-defect-trend-produces-coverage-restricting-endorsements) describes ISO's CG 21 86 as removing coverage for injury or damage "connected in any way to the presence of an EIFS on the building," which can reach a trade's work on other exterior fixtures. [Jencap's 2026 guidance](https://jencapgroup.com/insights/construction/understanding-eifs-contractors-insurance/) warns that without a carve-back for drainage systems, an EIFS contractor can be "effectively uninsured for their core business."
+- **EIFS.** [Ann Hickman's IRMI commentary](https://www.irmi.com/articles/expert-commentary/construction-defect-trend-produces-coverage-restricting-endorsements) describes EIFS exclusions as removing coverage for injury or damage "connected in any way to the presence of an EIFS on the building," and calls ISO's CG 21 86 broad. IRMI says these exclusions are common not only for EIFS installers but for other contractors whose work could be tied to moisture infiltration, such as roofers, HVAC, window and plumbing contractors. [Jencap's 2026 guidance](https://jencapgroup.com/insights/construction/understanding-eifs-contractors-insurance/) warns that without a carve-back for drainage systems, an EIFS contractor can be "effectively uninsured for their core business."
 - **Height.** CFMA cites exclusions for work on buildings above three stories or 35 feet.
 
 ## Which exclusions hit the GC directly?
