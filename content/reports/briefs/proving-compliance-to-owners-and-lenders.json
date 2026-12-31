@@ -1,0 +1,53 @@
+{
+  "slug": "proving-compliance-to-owners-and-lenders",
+  "type": "evergreen",
+  "reader": "GC compliance lead or risk manager",
+  "questions": [
+    "What do project owners and construction lenders require a GC to show about insurance, and what evidence beyond a certificate do they ask for?"
+  ],
+  "target_keywords": [
+    "proof of insurance construction lender",
+    "AIA Exhibit A certificates of insurance",
+    "Fannie Mae builders risk requirements",
+    "lender loss payable builders risk",
+    "certificate of insurance not acceptable evidence"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://www.millernash.com/industry-news/why-you-need-more-than-just-a-certificate-of-insurance",
+      "title": "Why You Need More Than Just a Certificate of Insurance (Miller Nash)",
+      "notes": "Collected from search results Dec 31, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://enr.com/articles/11852-insurance-certificates-must-be-read-to-be-understood",
+      "title": "Insurance Certificates Must Be Read To Be Understood (ENR)",
+      "notes": "Collected from search results Dec 31, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.insurancejournal.com/blogs/big-i-insights/2021/07/23/624182.htm",
+      "title": "Can a certificate of insurance limit protection? (Insurance Journal)",
+      "notes": "Collected from search results Dec 31, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Compares what owners and three construction lenders ask a GC to show, beyond certificates.",
+  "plan": {
+    "table": "What three lenders ask for on construction loans, per their published requirements",
+    "internal_links": [
+      "/reports/certificate-is-not-coverage/",
+      "/reports/subcontract-insurance-requirements/",
+      "/reports/builders-risk-who-carries-it/",
+      "/reports/acord-28-vs-acord-25/",
+      "/reports/primary-and-noncontributory-proof/",
+      "/reports/defensible-coi-file/"
+    ],
+    "external_links": [
+      "https://acord.org/docs/default-source/forms/acordcertificatesfaq",
+      "https://www.natlawreview.com/article/hot-topic-new-aia-terms-insurance-construction-contracts",
+      "https://mfguide.fanniemae.com/fnmf-pdf/download/4231",
+      "https://www.nj.gov/dca/hmfa/developers/docs/insurance/ins_constr_loan_mf_res_properties.pdf",
+      "https://mfguide.fanniemae.com/fnmf-pdf/download/4226",
+      "https://www.hud.gov/sites/dfiles/Housing/documents/Ch14_Insurance_DT2_Final_Redline.pdf",
+      "https://www.rmmagazine.com/articles/article/2021/10/01/the-limitations-of-certificates-of-insurance"
+    ]
+  }
+}

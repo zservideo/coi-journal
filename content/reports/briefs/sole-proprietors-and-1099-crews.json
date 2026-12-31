@@ -1,0 +1,52 @@
+{
+  "slug": "sole-proprietors-and-1099-crews",
+  "type": "evergreen",
+  "reader": "GC compliance lead or risk manager",
+  "questions": [
+    "When a GC hires a sole proprietor or a crew paid on 1099s, who is responsible for workers' compensation, and what should the GC collect?"
+  ],
+  "target_keywords": [
+    "sole proprietor workers comp",
+    "1099 subcontractor workers comp audit",
+    "uninsured subcontractor general contractor liable",
+    "statutory employer workers comp",
+    "independent contractor construction misclassification"
+  ],
+  "competing_sources": [
+    {
+      "url": "https://www.fisherphillips.com/en/insights/insights/do-your-contractors-carry-workers-compensation-coverage-how-it-can-impact-your-policy-and-5-ways-to-prepare-for-insurance-audits-and-disputes",
+      "title": "Do Your Contractors Carry Workers' Compensation Coverage? (Fisher Phillips)",
+      "notes": "Collected from search results Dec 31, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://insurancebusinessmag.com/us/news/workers-comp/what-is-a-ghost-workers-compensation-policy-224675.aspx",
+      "title": "What is a ghost workers' compensation policy? (Insurance Business)",
+      "notes": "Collected from search results Dec 31, 2026; read for coverage, not quoted."
+    },
+    {
+      "url": "https://www.jlconline.com/business/keeping-a-lid-on-workers-comp-costs_o",
+      "title": "Keeping a Lid on Workers' Comp Costs (JLC)",
+      "notes": "Collected from search results Dec 31, 2026; read for coverage, not quoted."
+    }
+  ],
+  "adds": "Shows how a one-person or 1099 trade's missing coverage can fall on the GC by statute and at premium audit.",
+  "plan": {
+    "table": "How four states treat one-person trades and uninsured subs, per state sources",
+    "internal_links": [
+      "/reports/workers-comp-ghost-policies/",
+      "/reports/florida-construction-officer-exemptions/",
+      "/reports/workers-comp-premium-fraud/",
+      "/reports/workers-comp-coverage-lookups/",
+      "/reports/state-contractor-license-lookups/"
+    ],
+    "external_links": [
+      "https://www.mass.gov/info-details/who-is-covered-by-workers-compensation-insurance",
+      "https://www.wcb.ny.gov/content/main/coverage-requirements-wc/sole-proprietorships.jsp",
+      "https://www.flsenate.gov/Laws/Statutes/2026/440.10",
+      "https://oci.georgia.gov/node/5671",
+      "https://www.statefundca.com/policyholder/independent-contractor/employment-status-and-your-audit/",
+      "https://www.irs.gov/taxtopics/tc762",
+      "https://www.labor.ca.gov/employmentstatus/faq/"
+    ]
+  }
+}
