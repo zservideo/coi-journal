@@ -16,7 +16,7 @@ We write for general contractors, the brokers who insure their trade contractors
 
 COI Journal is published by [Forsured](https://forsured.ai/?utm_source=coijournal&utm_medium=referral&utm_campaign=about). Forsured makes software that checks contractor COIs and endorsements against project requirements.
 
-We publish COI Journal because the category has almost no reporting of its own, and because we learn a lot about where coverage breaks. Sharing what we learn, with our ownership in plain view, is better for everyone than another vendor blog.
+We publish COI Journal because we learn a lot about where coverage breaks. Sharing what we learn, with our ownership in plain view, is better for everyone than another vendor blog.
 
 ## How we keep it separate
 

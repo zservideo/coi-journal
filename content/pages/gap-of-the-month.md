@@ -15,7 +15,7 @@
 
 ## When picks run
 
-The first Gap of the Month runs in The COI Digest in December, with the launch. Until then, [Spot the Gap](/spot-the-gap/) shows the kinds of gaps we cover, on specimen certificates.
+Picks run in The COI Digest. Meanwhile, [Spot the Gap](/spot-the-gap/) shows the kinds of gaps we cover, on specimen certificates.
 
 ## What makes a good submission
 

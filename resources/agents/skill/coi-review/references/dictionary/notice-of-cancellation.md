@@ -6,7 +6,7 @@ Forms: ACORD 25
 
 ## Definition
 
-Advance notice that a contractor's policy is being cancelled. The certificate itself doesn't promise to tell you.
+Advance notice that a contractor's policy is being canceled. The certificate itself doesn't promise to tell you.
 
 ## On the certificate
 
@@ -16,9 +16,9 @@ The current ACORD 25 says notice will be delivered in accordance with the policy
 
 If your contract requires notice to you, an endorsement on the policy that names you to receive it, and a process to recheck certificates before they expire.
 
-## The common gap
+## The gap to watch
 
-Relying on a certificate from the start of the job. A policy can be cancelled for nonpayment mid-project and the certificate in your file still looks fine.
+Relying on a certificate from the start of the job. A policy can be canceled for nonpayment mid-project and the certificate in your file still looks fine.
 
 ## Related
 

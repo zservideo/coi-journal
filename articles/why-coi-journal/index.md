@@ -1,6 +1,6 @@
 # Why we're starting COI Journal
 
-Contractor certificates of insurance decide who pays when a job goes wrong. Almost nobody reports on them. We're going to.
+Contractor certificates of insurance decide who pays when a job goes wrong. We're going to report on them.
 
 By Zach Servideo, COI Journal. November 13, 2026. Published by Forsured.
 
@@ -11,7 +11,7 @@ By Zach Servideo, COI Journal. November 13, 2026. Published by Forsured.
 - We don't rank or review software vendors, including Forsured. Original reporting, public records and research only.
 - The weekly email, The COI Digest, goes out Tuesday mornings.
 
-Every construction project runs on a stack of paper that most people only read when something breaks. The certificate of insurance says a contractor is covered. The endorsements say who else is covered and how. The project requirements say what everyone agreed to. When those three don't line up, the gap shows up later, usually after an injury, a claim or a denied tender.
+Every construction project runs on a stack of paper that most people only read when something breaks. The certificate of insurance says a contractor is covered. The endorsements say who else is covered and how. The project requirements say what everyone agreed to. When those three don't line up, the gap can surface later, after an injury, a claim or a denied tender.
 
 That gap is our beat.
 
