@@ -8,6 +8,7 @@
 
 ## Reports and white papers (Resource Center, https://coijournal.com/resources/)
 
+- [R-58: Additional insured status for architects and engineers: CG 20 32, CG 20 07 and the design team on a trade's policy](https://coijournal.com/reports/additional-insured-architects-engineers/index.md): A COI Journal white paper on naming architects and engineers as additional insureds: CG 20 32, CG 20 07, the professional services exclusion and blanket gaps.
 - [R-57: Auto liability symbols and hired and non-owned autos: what a trade's business auto policy really covers](https://coijournal.com/reports/auto-symbols-hired-non-owned/index.md): A COI Journal analyst brief on business auto symbols for GCs: symbol 1 any auto, symbol 7 scheduled autos, and hired and non-owned auto gaps.
 - [R-56: Workers comp ghost policies: the certificate that insures no one, and what it means for the GC](https://coijournal.com/reports/workers-comp-ghost-policies/index.md): A COI Journal white paper on workers comp ghost policies: minimum premium policies that cover no one, statutory employer risk and the GC's audit exposure.
 - [R-55: Professional liability for design-build trades: the design risk a general liability policy won't carry](https://coijournal.com/reports/professional-liability-design-build-trades/index.md): A COI Journal analyst brief on professional liability for design-build and delegated design trades: CG 22 79, CG 22 80 and what GCs should require.
